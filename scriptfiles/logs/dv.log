@@ -1,0 +1,741 @@
+[2015/8/29 - 15:21:39] Pee has created a dynamic vehicle.
+[2015/8/29 - 15:21:39] Pee's DV Creation query has returned - attempting to spawn vehicle - SQL ID 396
+[2015/8/29 - 15:21:43] Pee has created a dynamic vehicle.
+[2015/8/29 - 15:21:43] Pee's DV Creation query has returned - attempting to spawn vehicle - SQL ID 401
+[2015/8/29 - 15:22:34] Pee has edited DV Slot 401 - 612 groupid 1.
+[2015/8/29 - 15:22:37] Pee has edited DV Slot 396 - 611 groupid 1.
+[2015/8/29 - 15:48:30] Pee has edited DV Slot 281 - 526 objmodel 526 1.
+[2015/8/29 - 15:48:32] Pee has edited DV Slot 281 - 526 objmodel 526 .
+[2015/8/29 - 15:48:34] Pee has edited DV Slot 281 - 526 objmodel 1.
+[2015/8/29 - 15:48:35] Pee has edited DV Slot 281 - 526 objmodel 2.
+[2015/8/29 - 15:48:37] Pee has edited DV Slot 281 - 526 objmodel 4.
+[2016/10/27 - 22:20:35] King has created a dynamic vehicle.
+[2016/10/27 - 22:20:35] King's DV Creation query has returned - attempting to spawn vehicle - SQL ID 82
+[2016/10/27 - 22:20:55] King has edited DV Slot 82 - 353 groupid 1.
+[2016/10/27 - 22:21:15] King has edited DV Slot 82 - 353 maxhealth 2000.
+[2016/10/27 - 22:21:38] King has edited DV Slot 82 - 353 rank 6.
+[2016/10/27 - 22:25:33] King has edited DV Slot 82 - 353 objectmodel 19419 1.
+[2016/10/27 - 22:25:43] King has edited DV Slot 82 - 353 objmodel 19419 1.
+[2016/10/27 - 22:26:15] King has edited DV Slot 82 - 353 objz 0.6.
+[2016/10/27 - 22:26:19] King has edited DV Slot 82 - 353 objz 0.6 1.
+[2016/10/27 - 22:26:23] King has edited DV Slot 82 - 353 objz 0.62 1.
+[2016/10/27 - 22:26:26] King has edited DV Slot 82 - 353 objz 0.63 1.
+[2016/10/27 - 22:26:37] King has edited DV Slot 82 - 353 objz 0.64 1.
+[2016/10/27 - 22:34:37] King has edited DV Slot 82 - 353 objmodel 1185 2.
+[2016/10/27 - 22:34:54] King has edited DV Slot 82 - 353 objx 0 2 .
+[2016/10/27 - 22:34:59] King has edited DV Slot 82 - 353 objx 1 2 .
+[2016/10/27 - 22:35:06] King has edited DV Slot 82 - 353 objy 1 2 .
+[2016/10/27 - 22:35:10] King has edited DV Slot 82 - 353 objy 2 2 .
+[2016/10/27 - 22:35:16] King has edited DV Slot 82 - 353 objy 2.5 2.
+[2016/10/27 - 22:35:29] King has edited DV Slot 82 - 353 objy 2.6 2.
+[2016/10/27 - 22:35:44] King has edited DV Slot 82 - 353 objz 0.2 2.
+[2016/10/27 - 22:35:49] King has edited DV Slot 82 - 353 objz -0.2 2.
+[2016/10/27 - 22:35:53] King has edited DV Slot 82 - 353 objz -0.3 2.
+[2016/10/27 - 22:36:02] King has edited DV Slot 82 - 353 objz -0.35 2.
+[2016/10/27 - 22:36:08] King has edited DV Slot 82 - 353 objy 2.7 2.
+[2016/10/27 - 22:37:05] King has edited DV Slot 82 - 353 objy 2.75 2.
+[2016/10/27 - 22:37:15] King has edited DV Slot 82 - 353 objy 2.78 2.
+[2016/10/27 - 22:50:55] King has created a dynamic vehicle.
+[2016/10/27 - 22:50:56] King's DV Creation query has returned - attempting to spawn vehicle - SQL ID 83
+[2016/10/27 - 22:53:00] King has edited DV Slot 83 - 354 objmodel 18646 1.
+[2016/10/27 - 22:55:55] King has edited DV Slot 83 - 354 ojbz 0.6 1.
+[2016/10/27 - 22:56:07] King has edited DV Slot 83 - 354 objz 0.6 1.
+[2016/10/27 - 22:56:25] King has edited DV Slot 83 - 354 objy 0.6 1.
+[2016/10/27 - 22:56:39] King has edited DV Slot 83 - 354 objy -0.6 1.
+[2016/10/27 - 22:56:43] King has edited DV Slot 83 - 354 objy -0.9 1.
+[2016/10/27 - 22:56:48] King has edited DV Slot 83 - 354 objy -1 1.
+[2016/10/27 - 22:57:03] King has edited DV Slot 83 - 354 rank 5.
+[2016/10/27 - 23:01:12] King has edited DV Slot 83 - 354 ojbmodel 19370 1.
+[2016/10/27 - 23:01:16] King has edited DV Slot 83 - 354 ojbmodel 19370 1.
+[2016/10/27 - 23:01:20] King has edited DV Slot 83 - 354 ojbmodel 19370 2.
+[2016/10/27 - 23:01:40] King has edited DV Slot 83 - 354 objmodel 19307 1.
+[2016/10/27 - 23:01:56] King has edited DV Slot 83 - 354 objrx 90 1.
+[2016/10/27 - 23:02:00] King has edited DV Slot 83 - 354 objrx 0 1.
+[2016/10/27 - 23:02:02] King has edited DV Slot 83 - 354 objry 0 1.
+[2016/10/27 - 23:02:05] King has edited DV Slot 83 - 354 objry 0 1.
+[2016/10/27 - 23:02:09] King has edited DV Slot 83 - 354 objry 90 1.
+[2016/10/27 - 23:02:14] King has edited DV Slot 83 - 354 objry 0 1.
+[2016/10/27 - 23:02:16] King has edited DV Slot 83 - 354 objrz 0 1.
+[2016/10/27 - 23:02:19] King has edited DV Slot 83 - 354 objrz 90 1.
+[2016/10/27 - 23:02:24] King has edited DV Slot 83 - 354 objrz 180 1.
+[2016/10/27 - 23:02:32] King has edited DV Slot 83 - 354 objrz -90 1.
+[2016/10/27 - 23:02:44] King has edited DV Slot 83 - 354 objz 0.5 1.
+[2016/10/27 - 23:06:06] King has edited DV Slot 83 - 354 objmodel 19143 1.
+[2016/10/27 - 23:06:17] King has edited DV Slot 83 - 354 objmodel 19144 1.
+[2016/10/27 - 23:06:25] King has edited DV Slot 83 - 354 objmodel 19145 1.
+[2016/10/27 - 23:06:30] King has edited DV Slot 83 - 354 objmodel 19146 1.
+[2016/10/27 - 23:06:52] King has edited DV Slot 83 - 354 objmodel 19147 1.
+[2016/10/27 - 23:06:56] King has edited DV Slot 83 - 354 objmodel 19148 1.
+[2016/10/27 - 23:07:01] King has edited DV Slot 83 - 354 objmodel 19149 1.
+[2016/10/27 - 23:07:06] King has edited DV Slot 83 - 354 objmodel 19150 1.
+[2016/10/27 - 23:07:25] King has edited DV Slot 83 - 354 objmodel 19151 1.
+[2016/10/27 - 23:07:35] King has edited DV Slot 83 - 354 objmodel 19152 1.
+[2016/10/27 - 23:07:46] King has edited DV Slot 83 - 354 objmodel 19153 1.
+[2016/10/27 - 23:08:09] King has edited DV Slot 83 - 354 objz 90 1.
+[2016/10/27 - 23:08:14] King has edited DV Slot 83 - 354 objz 0 1.
+[2016/10/27 - 23:08:19] King has edited DV Slot 83 - 354 objz 0.6 1.
+[2016/10/27 - 23:08:24] King has edited DV Slot 83 - 354 objrz 0.6 1.
+[2016/10/27 - 23:08:35] King has edited DV Slot 83 - 354 objy 0.6 1.
+[2016/10/27 - 23:08:41] King has edited DV Slot 83 - 354 objy 0.7 1.
+[2016/10/27 - 23:08:47] King has edited DV Slot 83 - 354 objx 0.7 1.
+[2016/10/27 - 23:08:51] King has edited DV Slot 83 - 354 objx 0.2 1.
+[2016/10/27 - 23:08:55] King has edited DV Slot 83 - 354 objx 0.3 1.
+[2016/10/27 - 23:08:58] King has edited DV Slot 83 - 354 objx 0.35 1.
+[2016/10/27 - 23:09:10] King has edited DV Slot 83 - 354 objz 0.4 1.
+[2016/10/27 - 23:09:40] King has edited DV Slot 83 - 354 objrx  90 1.
+[2016/10/27 - 23:09:44] King has edited DV Slot 83 - 354 objrx  0 1.
+[2016/10/27 - 23:09:48] King has edited DV Slot 83 - 354 objry 9 0 1.
+[2016/10/27 - 23:09:52] King has edited DV Slot 83 - 354 objry 90 1.
+[2016/10/27 - 23:09:58] King has edited DV Slot 83 - 354 objry 180 1.
+[2016/10/27 - 23:10:11] King has edited DV Slot 83 - 354 objry -90 1.
+[2016/10/27 - 23:10:21] King has edited DV Slot 83 - 354 objry 0 1.
+[2016/10/27 - 23:10:37] King has edited DV Slot 83 - 354 objx 0.4 1.
+[2016/10/27 - 23:10:42] King has edited DV Slot 83 - 354 objx 0.33 1.
+[2016/10/27 - 23:11:23] King has edited DV Slot 83 - 354 objmodel 19151 2.
+[2016/10/27 - 23:11:39] King has edited DV Slot 83 - 354 objz 0.4 2.
+[2016/10/27 - 23:11:46] King has edited DV Slot 83 - 354 objx 0.6 2.
+[2016/10/27 - 23:11:53] King has edited DV Slot 83 - 354 objx -0.33 2.
+[2016/10/27 - 23:12:03] King has edited DV Slot 83 - 354 objz 0.6 2.
+[2016/10/27 - 23:12:09] King has edited DV Slot 83 - 354 objz 0.4 2.
+[2016/10/27 - 23:12:14] King has edited DV Slot 83 - 354 objy 0.6 2.
+[2016/10/27 - 23:12:27] King has edited DV Slot 83 - 354 objy 0.64 2.
+[2016/10/27 - 23:12:34] King has edited DV Slot 83 - 354 objy 0.68 2.
+[2016/10/28 - 9:10:26] King has edited DV Slot 83 - 354 maxhealth 2000.
+[2016/10/28 - 9:45:40] King has created a dynamic vehicle.
+[2016/10/28 - 9:45:40] King's DV Creation query has returned - attempting to spawn vehicle - SQL ID 84
+[2016/10/28 - 9:46:11] King has edited DV Slot 84 - 355 objmodel 19219.
+[2016/10/28 - 9:46:13] King has edited DV Slot 84 - 355 objmodel 19219 1.
+[2016/10/28 - 9:46:20] King has edited DV Slot 84 - 355 objmodel 19218 1.
+[2016/10/28 - 9:46:27] King has edited DV Slot 84 - 355 objmodel 19419 1.
+[2016/10/28 - 9:46:36] King has edited DV Slot 84 - 355 objz 0.6 1.
+[2016/10/28 - 9:46:40] King has edited DV Slot 84 - 355 objz 0.66 1.
+[2016/10/28 - 9:46:53] King has edited DV Slot 84 - 355 groupid 1 1.
+[2016/10/28 - 9:47:02] King has edited DV Slot 84 - 355 rank 6.
+[2016/10/28 - 9:48:08] King has edited DV Slot 84 - 355 objmodel 1185 1.
+[2016/10/28 - 9:48:40] King has edited DV Slot 84 - 355 objmodel 1185 2.
+[2016/10/28 - 9:48:45] King has edited DV Slot 84 - 355 objmodel 19419 2.
+[2016/10/28 - 9:48:59] King has edited DV Slot 84 - 355 objmodel 19419 1.
+[2016/10/28 - 9:49:02] King has edited DV Slot 84 - 355 objmodel 1185 2.
+[2016/10/28 - 9:49:14] King has edited DV Slot 84 - 355 objz -0.6 2.
+[2016/10/28 - 9:49:20] King has edited DV Slot 84 - 355 objz 0.3 2.
+[2016/10/28 - 9:49:24] King has edited DV Slot 84 - 355 objz 0.2 2.
+[2016/10/28 - 9:49:28] King has edited DV Slot 84 - 355 objy 0.8 2.
+[2016/10/28 - 9:49:36] King has edited DV Slot 84 - 355 objx 1 2.
+[2016/10/28 - 9:49:41] King has edited DV Slot 84 - 355 objy 1 2.
+[2016/10/28 - 9:49:46] King has edited DV Slot 84 - 355 objy 2 2.
+[2016/10/28 - 9:49:50] King has edited DV Slot 84 - 355 objy 3 2.
+[2016/10/28 - 9:49:56] King has edited DV Slot 84 - 355 objy 2.8 2.
+[2016/10/28 - 9:50:05] King has edited DV Slot 84 - 355 objz 0.2 2.
+[2016/10/28 - 9:50:09] King has edited DV Slot 84 - 355 objz -0.2 2.
+[2016/10/28 - 9:50:14] King has edited DV Slot 84 - 355 objz -0.3 2.
+[2016/10/28 - 9:50:18] King has edited DV Slot 84 - 355 objz -0.33 2.
+[2016/10/28 - 9:58:11] King has edited DV Slot 84 - 355 maxhealth 2000.
+[2016/10/28 - 10:21:40] King has created a dynamic vehicle.
+[2016/10/28 - 10:21:40] King's DV Creation query has returned - attempting to spawn vehicle - SQL ID 85
+[2016/10/28 - 10:22:07] King has edited DV Slot 85 - 356 delete.
+[2016/10/28 - 10:22:13] King has created a dynamic vehicle.
+[2016/10/28 - 10:22:13] King's DV Creation query has returned - attempting to spawn vehicle - SQL ID 85
+[2016/10/28 - 10:24:02] King has edited DV Slot 85 - 356 objmodel 19151 1.
+[2016/10/28 - 10:24:08] King has edited DV Slot 85 - 356 objmodel 19152 2.
+[2016/10/28 - 10:24:22] King has edited DV Slot 85 - 356 objx 0.31.
+[2016/10/28 - 10:24:24] King has edited DV Slot 85 - 356 objx 0.3 1.
+[2016/10/28 - 10:24:32] King has edited DV Slot 85 - 356 objz 0.3 1.
+[2016/10/28 - 10:24:41] King has edited DV Slot 85 - 356 objy 0.3 1.
+[2016/10/28 - 10:24:46] King has edited DV Slot 85 - 356 objy 0.5 1.
+[2016/10/28 - 10:25:11] King has edited DV Slot 85 - 356 objmodel 19150 2.
+[2016/10/28 - 10:25:24] King has edited DV Slot 85 - 356 objz 0.5 2.
+[2016/10/28 - 10:25:42] King has edited DV Slot 85 - 356 objz 0.3 2.
+[2016/10/28 - 10:25:47] King has edited DV Slot 85 - 356 objx -0.3 2.
+[2016/10/28 - 10:25:58] King has edited DV Slot 85 - 356 objy 0.5 2.
+[2016/10/28 - 10:26:17] King has edited DV Slot 85 - 356 maxhealth 2000.
+[2016/10/28 - 10:26:44] King has edited DV Slot 85 - 356 rank 5.
+[2016/10/28 - 10:30:48] King has edited DV Slot 85 - 356 groupid 1.
+[2016/10/28 - 22:39:09] King has edited DV Slot 85 - 356 objx 1 1.
+[2016/10/28 - 22:39:24] King has edited DV Slot 85 - 356 objx 0.3 1.
+[2016/10/28 - 22:40:11] King has edited DV Slot 85 - 356 objmodel 19153 2.
+[2016/10/28 - 22:40:19] King has edited DV Slot 85 - 356 objmodel 19153 2.
+[2016/10/29 - 9:05:41] King has created a dynamic vehicle.
+[2016/10/29 - 9:05:41] King's DV Creation query has returned - attempting to spawn vehicle - SQL ID 12
+[2016/10/29 - 9:05:54] King has created a dynamic vehicle.
+[2016/10/29 - 9:05:54] King's DV Creation query has returned - attempting to spawn vehicle - SQL ID 13
+[2016/10/29 - 9:06:23] King has edited DV Slot 12 - 355 delete.
+[2016/12/4 - 9:49:31] ISS King has edited DV Slot 9 - 348 objectmodel 19620 1.
+[2016/12/4 - 9:49:44] ISS King has edited DV Slot 9 - 348 objmodel 19620 1.
+[2016/12/4 - 9:50:03] ISS King has edited DV Slot 9 - 348 objz 1 1.
+[2016/12/4 - 9:50:22] ISS King has edited DV Slot 9 - 348 objz 0.7 1.
+[2016/12/4 - 9:50:34] ISS King has edited DV Slot 9 - 348 objz 0.68 1.
+[2016/12/4 - 9:50:38] ISS King has edited DV Slot 9 - 348 objz 0.69 1.
+[2016/12/12 - 19:58:57] ISS King has created a dynamic vehicle.
+[2016/12/12 - 19:58:57] ISS King's DV Creation query has returned - attempting to spawn vehicle - SQL ID 24
+[2016/12/12 - 19:59:32] ISS King has edited DV Slot 24 - 364 objmodel 1171 1.
+[2016/12/12 - 19:59:49] ISS King has edited DV Slot 24 - 364 objx 1 1.
+[2016/12/12 - 19:59:56] ISS King has edited DV Slot 24 - 364 objy 1 1.
+[2016/12/12 - 20:00:04] ISS King has edited DV Slot 24 - 364 objy 1.2 1.
+[2016/12/12 - 20:00:11] ISS King has edited DV Slot 24 - 364 objy 1.4 1.
+[2016/12/12 - 20:00:21] ISS King has edited DV Slot 24 - 364 objy 2 1.
+[2016/12/12 - 20:00:29] ISS King has edited DV Slot 24 - 364 objx 0 1.
+[2016/12/12 - 20:00:36] ISS King has edited DV Slot 24 - 364 objx -1 1.
+[2016/12/12 - 20:00:44] ISS King has edited DV Slot 24 - 364 objx -1.1 1.
+[2016/12/12 - 20:00:49] ISS King has edited DV Slot 24 - 364 objx -1.05 1.
+[2016/12/12 - 20:01:00] ISS King has edited DV Slot 24 - 364 objy 2.2 1.
+[2016/12/12 - 20:01:09] ISS King has edited DV Slot 24 - 364 objy 2.15 1.
+[2016/12/12 - 20:01:24] ISS King has edited DV Slot 24 - 364 objy 2.13 1.
+[2016/12/12 - 20:01:46] ISS King has edited DV Slot 24 - 364 vcol 0.
+[2016/12/12 - 20:01:53] ISS King has edited DV Slot 24 - 364 vcol1 0.
+[2016/12/12 - 20:01:56] ISS King has edited DV Slot 24 - 364 vcol2 0.
+[2016/12/12 - 20:02:42] ISS King has edited DV Slot 24 - 364 objz 0 1.
+[2016/12/12 - 20:02:54] ISS King has edited DV Slot 24 - 364 objz -0.2 1.
+[2016/12/12 - 20:03:00] ISS King has edited DV Slot 24 - 364 objz -0.1 1.
+[2016/12/12 - 20:04:27] ISS King has edited DV Slot 24 - 364 objmodel 1170 1.
+[2016/12/12 - 20:05:55] ISS King has edited DV Slot 24 - 364 objmodel 1160 1.
+[2016/12/12 - 20:06:16] ISS King has edited DV Slot 24 - 364 objy 2 1.
+[2016/12/12 - 20:06:24] ISS King has edited DV Slot 24 - 364 objy 2.1 1.
+[2016/12/12 - 20:06:30] ISS King has edited DV Slot 24 - 364 objy 2 1.
+[2016/12/12 - 20:06:38] ISS King has edited DV Slot 24 - 364 objy 1.9 1.
+[2016/12/12 - 20:06:45] ISS King has edited DV Slot 24 - 364 objy 1.94 1.
+[2016/12/12 - 20:07:08] ISS King has edited DV Slot 24 - 364 objx 0 1.
+[2016/12/12 - 20:07:14] ISS King has edited DV Slot 24 - 364 objx -0.5 1.
+[2016/12/12 - 20:07:18] ISS King has edited DV Slot 24 - 364 objx -0.7 1.
+[2016/12/12 - 20:07:29] ISS King has edited DV Slot 24 - 364 objx -0.7 1.
+[2016/12/12 - 20:07:34] ISS King has edited DV Slot 24 - 364 objx -0.9 1.
+[2016/12/12 - 20:07:42] ISS King has edited DV Slot 24 - 364 objx -1.2 1.
+[2016/12/12 - 20:07:46] ISS King has edited DV Slot 24 - 364 objx -1 1.
+[2016/12/12 - 20:07:53] ISS King has edited DV Slot 24 - 364 objx -1 1.
+[2016/12/12 - 20:07:58] ISS King has edited DV Slot 24 - 364 objx -1.1 1.
+[2016/12/12 - 20:08:30] ISS King has edited DV Slot 24 - 364 objz -0.2 1.
+[2016/12/12 - 20:08:35] ISS King has edited DV Slot 24 - 364 objz -0.2 1.
+[2016/12/12 - 20:08:41] ISS King has edited DV Slot 24 - 364 objz -0.1 1.
+[2016/12/12 - 20:08:50] ISS King has edited DV Slot 24 - 364 objz -0.15 1.
+[2016/12/12 - 20:10:10] ISS King has edited DV Slot 24 - 364 objmodel 1147 2.
+[2016/12/12 - 20:10:21] ISS King has edited DV Slot 24 - 364 objz 1 2.
+[2016/12/12 - 20:10:25] ISS King has edited DV Slot 24 - 364 objz 0 2.
+[2016/12/12 - 20:10:31] ISS King has edited DV Slot 24 - 364 objz 0.4 2.
+[2016/12/12 - 20:10:40] ISS King has edited DV Slot 24 - 364 objy -1 2.
+[2016/12/12 - 20:10:44] ISS King has edited DV Slot 24 - 364 objy -2 2.
+[2016/12/12 - 20:10:49] ISS King has edited DV Slot 24 - 364 objy -2 2.
+[2016/12/12 - 20:10:57] ISS King has edited DV Slot 24 - 364 objy -2.7 2.
+[2016/12/12 - 20:11:02] ISS King has edited DV Slot 24 - 364 objy -2.5 2.
+[2016/12/12 - 20:11:13] ISS King has edited DV Slot 24 - 364 objy -2.4 2.
+[2016/12/12 - 20:11:24] ISS King has edited DV Slot 24 - 364 objy -2.4 2.
+[2016/12/12 - 20:11:39] ISS King has edited DV Slot 24 - 364 objz 0.3 2.
+[2016/12/12 - 20:11:56] ISS King has edited DV Slot 24 - 364 objz 0.2 2.
+[2016/12/12 - 20:12:05] ISS King has edited DV Slot 24 - 364 objz 0.35 2.
+[2016/12/12 - 20:12:45] ISS King has edited DV Slot 24 - 364 maxhealth 3000.
+[2016/12/12 - 20:15:11] ISS King has edited DV Slot 24 - 364 vtype 1.
+[2016/12/12 - 20:15:18] ISS King has edited DV Slot 24 - 364 vtype 2.
+[2016/12/12 - 20:16:28] ISS King has edited DV Slot 24 - 364 groupid 18.
+[2016/12/12 - 20:16:35] ISS King has edited DV Slot 24 - 364 rank 6.
+[2016/12/27 - 0:14:06] ISS King has edited DV Slot 24 - 364 vcol2 226.
+[2016/12/27 - 0:14:20] ISS King has edited DV Slot 24 - 364 vcol1 226.
+[2016/12/27 - 0:14:38] ISS King has edited DV Slot 24 - 364 vcol1 211.
+[2016/12/27 - 0:19:39] ISS King has edited DV Slot 8 - 348 objmodel 65535 2.
+[2016/12/27 - 0:19:58] ISS King has edited DV Slot 8 - 348 objz 1 2.
+[2016/12/27 - 0:20:17] ISS King has edited DV Slot 8 - 348 objmodel 1147 2.
+[2016/12/27 - 0:20:31] ISS King has edited DV Slot 8 - 348 objmodel 1160 2.
+[2016/12/27 - 0:20:41] ISS King has edited DV Slot 8 - 348 objz 0.3 2.
+[2016/12/27 - 0:20:45] ISS King has edited DV Slot 8 - 348 objz -0.3 2.
+[2016/12/27 - 0:20:51] ISS King has edited DV Slot 8 - 348 objx -0 2.
+[2016/12/27 - 0:20:56] ISS King has edited DV Slot 8 - 348 objx -0.3 2.
+[2016/12/27 - 0:21:00] ISS King has edited DV Slot 8 - 348 objx -0.5 2.
+[2016/12/27 - 0:21:05] ISS King has edited DV Slot 8 - 348 objx -0.1 2.
+[2016/12/27 - 0:21:12] ISS King has edited DV Slot 8 - 348 objx -0.2 2.
+[2016/12/27 - 0:21:18] ISS King has edited DV Slot 8 - 348 objx -0.5 2.
+[2016/12/27 - 0:21:23] ISS King has edited DV Slot 8 - 348 objx -1 2.
+[2016/12/27 - 0:21:29] ISS King has edited DV Slot 8 - 348 objx -1.2 2.
+[2016/12/27 - 0:21:33] ISS King has edited DV Slot 8 - 348 objx -1.1 2.
+[2016/12/27 - 0:21:42] ISS King has edited DV Slot 8 - 348 objy 0.6 2.
+[2016/12/27 - 0:21:47] ISS King has edited DV Slot 8 - 348 objy 1 2.
+[2016/12/27 - 0:21:53] ISS King has edited DV Slot 8 - 348 objy 2 2.
+[2016/12/27 - 0:22:11] ISS King has edited DV Slot 8 - 348 objz 0.4 2.
+[2016/12/27 - 0:22:16] ISS King has edited DV Slot 8 - 348 objz 0 2.
+[2016/12/27 - 0:22:25] ISS King has edited DV Slot 8 - 348 objz -0.3 2.
+[2016/12/27 - 0:22:29] ISS King has edited DV Slot 8 - 348 objz -0.2 2.
+[2016/12/27 - 0:23:07] ISS King has edited DV Slot 8 - 348 objz -0.15 2.
+[2016/12/27 - 0:23:13] ISS King has edited DV Slot 8 - 348 objz -0.25 2.
+[2016/12/27 - 0:23:21] ISS King has edited DV Slot 8 - 348 objz -0.22 2.
+[2016/12/27 - 0:23:30] ISS King has edited DV Slot 8 - 348 objz -0.21 2.
+[2016/12/27 - 0:23:49] ISS King has edited DV Slot 8 - 348 vcol1 0.
+[2016/12/27 - 0:24:02] ISS King has edited DV Slot 23 - 363 vcol1 0.
+[2016/12/27 - 0:24:42] ISS King has edited DV Slot 23 - 363 objmodel 1160 2.
+[2016/12/27 - 0:24:58] ISS King has edited DV Slot 23 - 363 objx -1 2.
+[2016/12/27 - 0:25:02] ISS King has edited DV Slot 23 - 363 objx -1.1 2.
+[2016/12/27 - 0:25:12] ISS King has edited DV Slot 23 - 363 objy 1.2 2.
+[2016/12/27 - 0:25:19] ISS King has edited DV Slot 23 - 363 objy 2.2 2.
+[2016/12/27 - 0:25:22] ISS King has edited DV Slot 23 - 363 objy 2 2.
+[2016/12/27 - 0:25:59] ISS King has edited DV Slot 23 - 363 objz -0.21 2.
+[2017/1/5 - 22:04:51] ISS King has edited DV Slot 24 - 364 objmodel 1168 1.
+[2017/1/5 - 22:05:01] ISS King has edited DV Slot 24 - 364 objz 1 1.
+[2017/1/5 - 22:05:14] ISS King has edited DV Slot 24 - 364 objmodel 1068 1.
+[2017/1/5 - 22:05:27] ISS King has edited DV Slot 24 - 364 objz 0.5 1.
+[2017/1/5 - 22:05:35] ISS King has edited DV Slot 24 - 364 objy 0.5 1.
+[2017/1/5 - 22:05:41] ISS King has edited DV Slot 24 - 364 objy 0 1.
+[2017/1/5 - 22:05:46] ISS King has edited DV Slot 24 - 364 objmodel 1068 1.
+[2017/1/5 - 22:05:54] ISS King has edited DV Slot 24 - 364 objy -0.5 1.
+[2017/1/5 - 22:06:04] ISS King has edited DV Slot 24 - 364 objx -0 1.
+[2017/1/5 - 22:06:24] ISS King has edited DV Slot 24 - 364 objz 0.6 1.
+[2017/1/5 - 22:06:29] ISS King has edited DV Slot 24 - 364 objz 0.8 1.
+[2017/1/5 - 22:06:33] ISS King has edited DV Slot 24 - 364 objz 0.7 1.
+[2017/1/5 - 22:06:43] ISS King has edited DV Slot 24 - 364 objz 0.75 1.
+[2017/1/5 - 22:07:04] ISS King has edited DV Slot 24 - 364 objz 0.7 1.
+[2017/1/5 - 22:07:15] ISS King has edited DV Slot 24 - 364 objy 0.7 1.
+[2017/1/5 - 22:07:20] ISS King has edited DV Slot 24 - 364 objy 0.6 1.
+[2017/1/5 - 22:07:25] ISS King has edited DV Slot 24 - 364 objy 0.5 1.
+[2017/1/5 - 22:07:32] ISS King has edited DV Slot 24 - 364 objy 0.5 1.
+[2017/1/5 - 22:07:35] ISS King has edited DV Slot 24 - 364 objy 0.3 1.
+[2017/1/5 - 22:07:43] ISS King has edited DV Slot 24 - 364 objy 0.25 1.
+[2017/1/5 - 22:07:52] ISS King has edited DV Slot 24 - 364 objy 0.24 1.
+[2017/1/5 - 22:08:02] ISS King has edited DV Slot 24 - 364 objz 0.66 1.
+[2017/1/5 - 22:08:17] ISS King has edited DV Slot 24 - 364 objy 0.23 1.
+[2017/1/5 - 22:08:24] ISS King has edited DV Slot 24 - 364 objy 0.22 1.
+[2017/1/5 - 22:09:12] ISS King has edited DV Slot 24 - 364 objz 0.67 1.
+[2017/1/5 - 22:38:23] ISS King has edited DV Slot 24 - 364 delete.
+[2017/1/7 - 18:31:05] ISS King has edited DV Slot 51 - 362 delete.
+[2017/1/7 - 19:47:21] ISS King has created a dynamic vehicle.
+[2017/1/7 - 19:47:21] ISS King's DV Creation query has returned - attempting to spawn vehicle - SQL ID 0
+[2017/1/7 - 19:47:52] ISS King has created a dynamic vehicle.
+[2017/1/7 - 19:47:52] ISS King's DV Creation query has returned - attempting to spawn vehicle - SQL ID 0
+[2017/1/7 - 19:59:38] ISS King has edited DV Slot 23 - 363 objy 2 1.
+[2017/1/7 - 20:00:05] ISS King has edited DV Slot 23 - 363 objy 0.6 1.
+[2017/1/7 - 20:00:08] ISS King has edited DV Slot 23 - 363 objy 0.2 1.
+[2017/1/7 - 20:00:15] ISS King has edited DV Slot 23 - 363 objy 0.2 2.
+[2017/1/7 - 20:00:21] ISS King has edited DV Slot 23 - 363 objy 2.2 2.
+[2017/1/7 - 20:00:25] ISS King has edited DV Slot 23 - 363 objy 2 2.
+[2017/1/7 - 20:00:48] ISS King has edited DV Slot 23 - 363 vcol1 1.
+[2017/1/7 - 20:00:52] ISS King has edited DV Slot 23 - 363 objy 2 2.
+[2017/1/7 - 20:01:06] ISS King has edited DV Slot 23 - 363 objy 1.9 2.
+[2017/1/7 - 20:01:15] ISS King has edited DV Slot 23 - 363 objy 1.95 2.
+[2017/1/7 - 20:01:28] ISS King has edited DV Slot 23 - 363 objy 1.97 2.
+[2017/1/7 - 20:01:53] ISS King has edited DV Slot 23 - 363 objy 1.96 2.
+[2017/1/7 - 20:02:05] ISS King has edited DV Slot 23 - 363 objy 1.955 2.
+[2017/1/7 - 20:02:12] ISS King has edited DV Slot 23 - 363 objy 1.95 2.
+[2017/1/7 - 20:03:10] ISS King has edited DV Slot 23 - 363 objy 1.98 2.
+[2017/1/7 - 21:10:41] ISS King has edited DV Slot 23 - 363 vcol1 0.
+[2017/1/7 - 23:49:14] ISS King has created a dynamic vehicle.
+[2017/1/7 - 23:49:14] ISS King's DV Creation query has returned - attempting to spawn vehicle - SQL ID 24
+[2017/1/7 - 23:58:47] ISS King has edited DV Slot 24 - 364 objmodel 1246 1 .
+[2017/1/7 - 23:59:07] ISS King has edited DV Slot 24 - 364 objmodel 1248 1 .
+[2017/1/7 - 23:59:23] ISS King has edited DV Slot 24 - 364 objy -1 1 .
+[2017/1/7 - 23:59:41] ISS King has edited DV Slot 24 - 364 objy -2 1 .
+[2017/1/8 - 0:00:18] ISS King has edited DV Slot 24 - 364 objyr 90 1.
+[2017/1/8 - 0:00:27] ISS King has edited DV Slot 24 - 364 objry 90 1.
+[2017/1/8 - 0:00:32] ISS King has edited DV Slot 24 - 364 objry 0 1.
+[2017/1/8 - 0:00:35] ISS King has edited DV Slot 24 - 364 objrx 90 1.
+[2017/1/8 - 0:00:42] ISS King has edited DV Slot 24 - 364 objrx -90 1.
+[2017/1/8 - 0:00:56] ISS King has edited DV Slot 24 - 364 objz 0.5 1.
+[2017/1/8 - 0:01:01] ISS King has edited DV Slot 24 - 364 objz 0.2 1.
+[2017/1/8 - 0:01:05] ISS King has edited DV Slot 24 - 364 objz 0.1 1.
+[2017/1/8 - 0:01:10] ISS King has edited DV Slot 24 - 364 objz 0.15 1.
+[2017/1/8 - 0:01:21] ISS King has edited DV Slot 24 - 364 objrx -91 1.
+[2017/1/8 - 0:01:25] ISS King has edited DV Slot 24 - 364 objrx -95 1.
+[2017/1/8 - 0:01:32] ISS King has edited DV Slot 24 - 364 objrx -85 1.
+[2017/1/8 - 0:01:56] ISS King has edited DV Slot 24 - 364 objz 0.14 1.
+[2017/1/8 - 0:06:23] ISS King has edited DV Slot 24 - 364 objmodel 1262 1.
+[2017/1/8 - 0:06:34] ISS King has edited DV Slot 24 - 364 objrx  1.
+[2017/1/8 - 0:06:37] ISS King has edited DV Slot 24 - 364 objrx 0 1.
+[2017/1/8 - 0:06:56] ISS King has edited DV Slot 24 - 364 objrx 90 1.
+[2017/1/8 - 0:07:13] ISS King has edited DV Slot 24 - 364 objZ 1 1.
+[2017/1/8 - 0:07:22] ISS King has edited DV Slot 24 - 364 objrx 0 1.
+[2017/1/8 - 0:08:27] ISS King has edited DV Slot 24 - 364 objry 90 1.
+[2017/1/8 - 0:10:04] ISS King has edited DV Slot 24 - 364 objmodel 7900 1.
+[2017/1/8 - 0:10:30] ISS King has edited DV Slot 24 - 364 objmodel 7666 1.
+[2017/1/8 - 0:11:05] ISS King has edited DV Slot 24 - 364 objmodel 19130 1.
+[2017/1/8 - 0:11:36] ISS King has edited DV Slot 24 - 364 objry 0 1.
+[2017/1/8 - 0:11:43] ISS King has edited DV Slot 24 - 364 objry 90 1.
+[2017/1/8 - 0:11:46] ISS King has edited DV Slot 24 - 364 objrx 90 1.
+[2017/1/8 - 0:11:52] ISS King has edited DV Slot 24 - 364 objrx 0 1.
+[2017/1/8 - 0:11:56] ISS King has edited DV Slot 24 - 364 objrz 0 1.
+[2017/1/8 - 0:11:58] ISS King has edited DV Slot 24 - 364 objrz 90 1.
+[2017/1/8 - 0:12:04] ISS King has edited DV Slot 24 - 364 objrz -90 1.
+[2017/1/8 - 0:12:14] ISS King has edited DV Slot 24 - 364 objy 1 1.
+[2017/1/8 - 0:12:28] ISS King has edited DV Slot 24 - 364 objy 0.5 1.
+[2017/1/8 - 0:12:32] ISS King has edited DV Slot 24 - 364 objy 0 1.
+[2017/1/8 - 0:12:38] ISS King has edited DV Slot 24 - 364 objz 0.5 1.
+[2017/1/8 - 0:12:42] ISS King has edited DV Slot 24 - 364 objz 0.6 1.
+[2017/1/8 - 0:12:46] ISS King has edited DV Slot 24 - 364 objz 0.7 1.
+[2017/1/8 - 0:12:55] ISS King has edited DV Slot 24 - 364 objz 0.65 1.
+[2017/1/8 - 0:13:13] ISS King has edited DV Slot 24 - 364 objy -0.5 1.
+[2017/1/8 - 0:13:39] ISS King has edited DV Slot 24 - 364 objy 1.5 1.
+[2017/1/8 - 0:13:44] ISS King has edited DV Slot 24 - 364 objy 1.6 1.
+[2017/1/8 - 0:13:52] ISS King has edited DV Slot 24 - 364 objy 2 1.
+[2017/1/8 - 0:14:02] ISS King has edited DV Slot 24 - 364 objz 0.3 1.
+[2017/1/8 - 0:14:06] ISS King has edited DV Slot 24 - 364 objz 0.2 1.
+[2017/1/8 - 0:14:15] ISS King has edited DV Slot 24 - 364 objrx 90 1.
+[2017/1/8 - 0:14:21] ISS King has edited DV Slot 24 - 364 objrx 0 1.
+[2017/1/8 - 0:14:26] ISS King has edited DV Slot 24 - 364 objry 90 1.
+[2017/1/8 - 0:14:31] ISS King has edited DV Slot 24 - 364 objry 90 1.
+[2017/1/8 - 0:14:40] ISS King has edited DV Slot 24 - 364 objry 40 1.
+[2017/1/8 - 0:14:49] ISS King has edited DV Slot 24 - 364 objry 80 1.
+[2017/1/8 - 0:15:07] ISS King has edited DV Slot 24 - 364 objz 0.1 1.
+[2017/1/8 - 0:15:16] ISS King has edited DV Slot 24 - 364 objz 0.08 1.
+[2017/1/8 - 0:17:11] ISS King has edited DV Slot 24 - 364 objmodel 19150 1.
+[2017/1/8 - 0:17:21] ISS King has edited DV Slot 24 - 364 objmodel 19151 1.
+[2017/1/8 - 0:17:34] ISS King has edited DV Slot 24 - 364 objry 0 1.
+[2017/1/8 - 0:17:47] ISS King has edited DV Slot 24 - 364 objz 0.5 1.
+[2017/1/8 - 0:18:14] ISS King has edited DV Slot 24 - 364 objrz 0 1.
+[2017/1/8 - 0:18:37] ISS King has edited DV Slot 24 - 364 objrx 90 1.
+[2017/1/8 - 0:18:43] ISS King has edited DV Slot 24 - 364 objrx 0 1.
+[2017/1/8 - 0:18:49] ISS King has edited DV Slot 24 - 364 objry 90 1.
+[2017/1/8 - 0:19:05] ISS King has edited DV Slot 24 - 364 objry 80 1.
+[2017/1/8 - 0:19:11] ISS King has edited DV Slot 24 - 364 objry 180 1.
+[2017/1/8 - 0:19:17] ISS King has edited DV Slot 24 - 364 objry 0 1.
+[2017/1/8 - 0:19:36] ISS King has edited DV Slot 24 - 364 objz  0.2 1.
+[2017/1/8 - 0:19:44] ISS King has edited DV Slot 24 - 364 objy  2.2 1.
+[2017/1/8 - 0:19:48] ISS King has edited DV Slot 24 - 364 objy  2.5 1.
+[2017/1/8 - 0:19:53] ISS King has edited DV Slot 24 - 364 objy  2.7 1.
+[2017/1/8 - 0:20:00] ISS King has edited DV Slot 24 - 364 objy  2.8 1.
+[2017/1/8 - 0:20:07] ISS King has edited DV Slot 24 - 364 objz  0.1 1.
+[2017/1/8 - 0:20:14] ISS King has edited DV Slot 24 - 364 objz  -0.1 1.
+[2017/1/8 - 0:20:20] ISS King has edited DV Slot 24 - 364 objz  -0.2 1.
+[2017/1/8 - 0:20:29] ISS King has edited DV Slot 24 - 364 objx  -0.5 1.
+[2017/1/8 - 0:20:35] ISS King has edited DV Slot 24 - 364 objx  -0.6 1.
+[2017/1/8 - 0:20:40] ISS King has edited DV Slot 24 - 364 objx  -0.7 1.
+[2017/1/8 - 0:20:50] ISS King has edited DV Slot 24 - 364 objy  2.7 1.
+[2017/1/8 - 0:21:02] ISS King has edited DV Slot 24 - 364 objy  2.65 1.
+[2017/1/8 - 0:21:38] ISS King has edited DV Slot 24 - 364 objy  2.68 1.
+[2017/1/8 - 0:21:48] ISS King has edited DV Slot 24 - 364 objz  -0 1.
+[2017/1/8 - 0:21:55] ISS King has edited DV Slot 24 - 364 objz  -0.1 1.
+[2017/1/8 - 0:22:03] ISS King has edited DV Slot 24 - 364 objz  -0.2 1.
+[2017/1/8 - 0:22:21] ISS King has edited DV Slot 24 - 364 objx  -0.75 1.
+[2017/1/8 - 0:25:24] ISS King has edited DV Slot 24 - 364 objmodel 19785 1.
+[2017/1/8 - 0:26:03] ISS King has edited DV Slot 24 - 364 objmodel 19797 1.
+[2017/1/8 - 0:26:15] ISS King has edited DV Slot 24 - 364 objz 1 1.
+[2017/1/8 - 0:26:51] ISS King has edited DV Slot 24 - 364 objrz 90 1.
+[2017/1/8 - 0:26:57] ISS King has edited DV Slot 24 - 364 objrz 180 1.
+[2017/1/8 - 0:27:07] ISS King has edited DV Slot 24 - 364 objx 0 1.
+[2017/1/8 - 0:27:14] ISS King has edited DV Slot 24 - 364 objz 0.5 1.
+[2017/1/8 - 0:27:21] ISS King has edited DV Slot 24 - 364 objy 0.5 1.
+[2017/1/8 - 0:27:31] ISS King has edited DV Slot 24 - 364 objy 0.45 1.
+[2017/1/8 - 0:27:42] ISS King has edited DV Slot 24 - 364 objz 0.55 1.
+[2017/1/8 - 0:29:37] ISS King has edited DV Slot 24 - 364 objmodel 19803 1.
+[2017/1/8 - 0:30:04] ISS King has edited DV Slot 24 - 364 objrz 90 1.
+[2017/1/8 - 0:30:15] ISS King has edited DV Slot 24 - 364 objrz 0 1.
+[2017/1/8 - 0:30:24] ISS King has edited DV Slot 24 - 364 objrx 90 1.
+[2017/1/8 - 0:30:33] ISS King has edited DV Slot 24 - 364 objrx 0 1.
+[2017/1/8 - 0:30:39] ISS King has edited DV Slot 24 - 364 objry 9 0 1.
+[2017/1/8 - 0:30:42] ISS King has edited DV Slot 24 - 364 objry 90 1.
+[2017/1/8 - 0:30:52] ISS King has edited DV Slot 24 - 364 objry 0 1.
+[2017/1/8 - 0:31:42] ISS King has edited DV Slot 24 - 364 objmodel 19890 1.
+[2017/1/8 - 0:31:53] ISS King has edited DV Slot 24 - 364 objmodel 1989 1.
+[2017/1/8 - 0:32:02] ISS King has edited DV Slot 24 - 364 objmodel 19893 1.
+[2017/1/8 - 0:32:18] ISS King has edited DV Slot 24 - 364 objz 0.3 1.
+[2017/1/8 - 0:32:23] ISS King has edited DV Slot 24 - 364 objz 0.1 1.
+[2017/1/8 - 0:32:39] ISS King has edited DV Slot 24 - 364 objz -0.1 1.
+[2017/1/8 - 0:33:36] ISS King has edited DV Slot 24 - 364 objz -0.2 1.
+[2017/1/8 - 0:33:59] ISS King has edited DV Slot 24 - 364 objy 0.2 1.
+[2017/1/8 - 0:34:11] ISS King has edited DV Slot 24 - 364 objy 0.5 1.
+[2017/1/8 - 0:41:07] ISS King has edited DV Slot 24 - 364 objmodel 1636 1.
+[2017/1/8 - 0:41:16] ISS King has edited DV Slot 24 - 364 objz 1 1.
+[2017/1/8 - 0:41:31] ISS King has edited DV Slot 24 - 364 objz 0.5 1.
+[2017/1/8 - 0:41:37] ISS King has edited DV Slot 24 - 364 objz 0.6 1.
+[2017/1/8 - 0:41:48] ISS King has edited DV Slot 24 - 364 objy 0.6 1.
+[2017/1/8 - 0:41:52] ISS King has edited DV Slot 24 - 364 objy 0.2 1.
+[2017/1/8 - 0:42:22] ISS King has edited DV Slot 24 - 364 objmodel 2061 1.
+[2017/1/8 - 0:42:35] ISS King has edited DV Slot 24 - 364 objrx 90 1.
+[2017/1/8 - 0:42:44] ISS King has edited DV Slot 24 - 364 objrx 180 1.
+[2017/1/8 - 0:42:54] ISS King has edited DV Slot 24 - 364 objrx -90 1.
+[2017/1/8 - 0:43:07] ISS King has edited DV Slot 24 - 364 objz 0.6 1.
+[2017/1/8 - 0:43:11] ISS King has edited DV Slot 24 - 364 objz 0.7 1.
+[2017/1/8 - 0:43:48] ISS King has edited DV Slot 24 - 364 objmodel 6865 1.
+[2017/1/8 - 0:46:04] ISS King has edited DV Slot 24 - 364 objmodel 19127 1.
+[2017/1/8 - 0:46:25] ISS King has edited DV Slot 24 - 364 objmodel 18646 1.
+[2017/1/8 - 0:46:38] ISS King has edited DV Slot 24 - 364 objrx 0 1.
+[2017/1/8 - 0:46:57] ISS King has edited DV Slot 24 - 364 objz 0 1.
+[2017/1/8 - 0:47:09] ISS King has edited DV Slot 24 - 364 objz -0.2 1.
+[2017/1/8 - 0:47:29] ISS King has edited DV Slot 24 - 364 objz -0.3 1.
+[2017/1/8 - 0:49:21] ISS King has edited DV Slot 24 - 364 objy -0.3 1.
+[2017/1/8 - 0:49:28] ISS King has edited DV Slot 24 - 364 objy -0.5 1.
+[2017/1/8 - 0:49:34] ISS King has edited DV Slot 24 - 364 objy -0.7 1.
+[2017/1/8 - 0:49:44] ISS King has edited DV Slot 24 - 364 objy -0.9 1.
+[2017/1/8 - 0:50:02] ISS King has edited DV Slot 24 - 364 objy -1 1.
+[2017/1/8 - 0:51:48] ISS King has edited DV Slot 24 - 364 objmodel 18749 1.
+[2017/1/8 - 0:52:03] ISS King has edited DV Slot 24 - 364 objz 1 1.
+[2017/1/8 - 0:52:15] ISS King has edited DV Slot 24 - 364 objmodel 18750 1.
+[2017/1/8 - 0:52:35] ISS King has edited DV Slot 24 - 364 objmodel 18749 1.
+[2017/1/8 - 0:52:58] ISS King has edited DV Slot 24 - 364 objy 2 1.
+[2017/1/8 - 0:53:11] ISS King has edited DV Slot 24 - 364 objy 2.5 1.
+[2017/1/8 - 0:53:15] ISS King has edited DV Slot 24 - 364 objy 2.6 1.
+[2017/1/8 - 0:53:27] ISS King has edited DV Slot 24 - 364 objz 0 1.
+[2017/1/8 - 0:53:35] ISS King has edited DV Slot 24 - 364 objy 2.7 1.
+[2017/1/8 - 0:53:41] ISS King has edited DV Slot 24 - 364 objy 2.8 1.
+[2017/1/8 - 0:53:46] ISS King has edited DV Slot 24 - 364 objy 2.9 1.
+[2017/1/8 - 0:54:01] ISS King has edited DV Slot 24 - 364 objrz 180 1.
+[2017/1/8 - 0:54:11] ISS King has edited DV Slot 24 - 364 objy  1.
+[2017/1/8 - 0:54:14] ISS King has edited DV Slot 24 - 364 objy 3 1.
+[2017/1/8 - 0:54:21] ISS King has edited DV Slot 24 - 364 objy 2.8 1.
+[2017/1/8 - 0:54:25] ISS King has edited DV Slot 24 - 364 objy 2.85 1.
+[2017/1/8 - 0:54:38] ISS King has edited DV Slot 24 - 364 objz -0.2 1.
+[2017/1/8 - 0:54:49] ISS King has edited DV Slot 24 - 364 objz -0.1 1.
+[2017/1/8 - 0:55:01] ISS King has edited DV Slot 24 - 364 objz -0.15 1.
+[2017/1/8 - 0:55:27] ISS King has edited DV Slot 24 - 364 objrx 90 1.
+[2017/1/8 - 0:55:33] ISS King has edited DV Slot 24 - 364 objrx 10 1.
+[2017/1/8 - 0:55:41] ISS King has edited DV Slot 24 - 364 objrx 80 1.
+[2017/1/8 - 0:55:52] ISS King has edited DV Slot 24 - 364 objrx -10 1.
+[2017/1/8 - 0:56:15] ISS King has edited DV Slot 24 - 364 objz -0.14 1.
+[2017/1/8 - 0:57:12] ISS King has edited DV Slot 24 - 364 objy 2.8 1.
+[2017/1/8 - 0:57:17] ISS King has edited DV Slot 24 - 364 objy 2.83 1.
+[2017/1/8 - 0:57:22] ISS King has edited DV Slot 24 - 364 objy 2.84 1.
+[2017/1/8 - 0:58:31] ISS King has edited DV Slot 24 - 364 delete.
+[2017/1/8 - 1:32:59] ISS King has created a dynamic vehicle.
+[2017/1/8 - 1:32:59] ISS King's DV Creation query has returned - attempting to spawn vehicle - SQL ID 24
+[2017/1/8 - 1:33:38] ISS King has edited DV Slot 24 - 365 objmodel 1248 1.
+[2017/1/8 - 1:33:51] ISS King has edited DV Slot 24 - 365 objz 1  1.
+[2017/1/8 - 1:34:00] ISS King has edited DV Slot 24 - 365 objz 12 1.
+[2017/1/8 - 1:34:03] ISS King has edited DV Slot 24 - 365 objz 2 1.
+[2017/1/8 - 1:34:13] ISS King has edited DV Slot 24 - 365 objz 0.2 1.
+[2017/1/8 - 1:34:22] ISS King has edited DV Slot 24 - 365 objrz 90 1.
+[2017/1/8 - 1:34:26] ISS King has edited DV Slot 24 - 365 objrz 0 1.
+[2017/1/8 - 1:34:29] ISS King has edited DV Slot 24 - 365 objry 0 1.
+[2017/1/8 - 1:34:31] ISS King has edited DV Slot 24 - 365 objry 90 1.
+[2017/1/8 - 1:34:36] ISS King has edited DV Slot 24 - 365 objry 0 1.
+[2017/1/8 - 1:34:44] ISS King has edited DV Slot 24 - 365 objrx 90 1.
+[2017/1/8 - 1:34:49] ISS King has edited DV Slot 24 - 365 objrx -90 1.
+[2017/1/8 - 1:35:16] ISS King has edited DV Slot 24 - 365 objy -2.2 1.
+[2017/1/8 - 1:35:24] ISS King has edited DV Slot 24 - 365 objy -2.25 1.
+[2017/1/8 - 1:35:38] ISS King has edited DV Slot 24 - 365 objz 0 1.
+[2017/1/8 - 1:35:46] ISS King has edited DV Slot 24 - 365 objz 0.1 1.
+[2017/1/8 - 1:35:56] ISS King has edited DV Slot 24 - 365 objz 0.95 1.
+[2017/1/8 - 1:36:01] ISS King has edited DV Slot 24 - 365 objz 0.095 1.
+[2017/1/8 - 1:37:12] ISS King has edited DV Slot 24 - 365 objmodel 19797 1.
+[2017/1/8 - 1:37:21] ISS King has edited DV Slot 24 - 365 objz 1 1.
+[2017/1/8 - 1:37:38] ISS King has edited DV Slot 24 - 365 objrz 180 1.
+[2017/1/8 - 1:37:52] ISS King has edited DV Slot 24 - 365 objry 180 1.
+[2017/1/8 - 1:38:04] ISS King has edited DV Slot 24 - 365 objry 0 1.
+[2017/1/8 - 1:38:09] ISS King has edited DV Slot 24 - 365 objrx 90 1.
+[2017/1/8 - 1:38:18] ISS King has edited DV Slot 24 - 365 objrx 180 1.
+[2017/1/8 - 1:38:22] ISS King has edited DV Slot 24 - 365 objrx -180 1.
+[2017/1/8 - 1:38:27] ISS King has edited DV Slot 24 - 365 objrx -180 1.
+[2017/1/8 - 1:38:32] ISS King has edited DV Slot 24 - 365 objrx 180 1.
+[2017/1/8 - 1:38:41] ISS King has edited DV Slot 24 - 365 objrz 180 1.
+[2017/1/8 - 1:38:49] ISS King has edited DV Slot 24 - 365 objrz -180 1.
+[2017/1/8 - 1:38:59] ISS King has edited DV Slot 24 - 365 objry -180 1.
+[2017/1/8 - 1:39:03] ISS King has edited DV Slot 24 - 365 objry 180 1.
+[2017/1/8 - 1:39:10] ISS King has edited DV Slot 24 - 365 objry 0 1.
+[2017/1/8 - 1:39:18] ISS King has edited DV Slot 24 - 365 objrx 90 1.
+[2017/1/8 - 1:39:26] ISS King has edited DV Slot 24 - 365 objrx -90 1.
+[2017/1/8 - 1:39:35] ISS King has edited DV Slot 24 - 365 objrx 180 1.
+[2017/1/8 - 1:39:42] ISS King has edited DV Slot 24 - 365 objrx -180 1.
+[2017/1/8 - 1:39:50] ISS King has edited DV Slot 24 - 365 objrx 0 1.
+[2017/1/8 - 1:40:11] ISS King has edited DV Slot 24 - 365 objz 0.44 1.
+[2017/1/8 - 1:40:21] ISS King has edited DV Slot 24 - 365 objy 0.44 1.
+[2017/1/8 - 1:40:28] ISS King has edited DV Slot 24 - 365 objy 0.2 1.
+[2017/1/8 - 1:40:32] ISS King has edited DV Slot 24 - 365 objy 0.1 1.
+[2017/1/8 - 1:40:36] ISS King has edited DV Slot 24 - 365 objy 0 1.
+[2017/1/8 - 1:40:44] ISS King has edited DV Slot 24 - 365 objy -0.05 1.
+[2017/1/8 - 1:40:58] ISS King has edited DV Slot 24 - 365 objz 0.49 1.
+[2017/1/8 - 1:41:02] ISS King has edited DV Slot 24 - 365 objz 0.47 1.
+[2017/1/8 - 1:41:12] ISS King has edited DV Slot 24 - 365 objy -0.08 1.
+[2017/1/8 - 1:41:18] ISS King has edited DV Slot 24 - 365 objz 0.46 1.
+[2017/1/8 - 1:41:47] ISS King has edited DV Slot 24 - 365 objmodel 19893 1.
+[2017/1/8 - 1:42:00] ISS King has edited DV Slot 24 - 365 objrx 0 1.
+[2017/1/8 - 1:42:08] ISS King has edited DV Slot 24 - 365 objry 0 1.
+[2017/1/8 - 1:42:12] ISS King has edited DV Slot 24 - 365 objrz 0 1.
+[2017/1/8 - 1:42:21] ISS King has edited DV Slot 24 - 365 objz 0 1.
+[2017/1/8 - 1:42:37] ISS King has edited DV Slot 24 - 365 objz -0.2 1.
+[2017/1/8 - 1:43:53] ISS King has edited DV Slot 24 - 365 objz -0.3 1.
+[2017/1/8 - 1:44:08] ISS King has edited DV Slot 24 - 365 objz -0.4 1.
+[2017/1/8 - 1:44:15] ISS King has edited DV Slot 24 - 365 objz -0. 1.
+[2017/1/8 - 1:44:17] ISS King has edited DV Slot 24 - 365 objz -0. 1.
+[2017/1/8 - 1:44:19] ISS King has edited DV Slot 24 - 365 objz -0.2 1.
+[2017/1/8 - 1:44:48] ISS King has edited DV Slot 24 - 365 objz -0.3 1.
+[2017/1/8 - 1:44:55] ISS King has edited DV Slot 24 - 365 objz -0.25 1.
+[2017/1/8 - 1:45:03] ISS King has edited DV Slot 24 - 365 objz -0.22 1.
+[2017/1/8 - 1:45:13] ISS King has edited DV Slot 24 - 365 objz -0.27 1.
+[2017/1/8 - 1:45:19] ISS King has edited DV Slot 24 - 365 objz -0.28 1.
+[2017/1/8 - 1:45:24] ISS King has edited DV Slot 24 - 365 objz -0.29 1.
+[2017/1/8 - 1:45:30] ISS King has edited DV Slot 24 - 365 objz -0.28 1.
+[2017/1/8 - 1:45:41] ISS King has edited DV Slot 24 - 365 objy 0 1.
+[2017/1/8 - 1:45:49] ISS King has edited DV Slot 24 - 365 objy 0.2 1.
+[2017/1/8 - 1:45:53] ISS King has edited DV Slot 24 - 365 objy 0.1 1.
+[2017/1/8 - 1:47:15] ISS King has edited DV Slot 24 - 365 vmodel 506 1.
+[2017/1/8 - 1:47:36] ISS King has edited DV Slot 24 - 365 objy 0 1.
+[2017/1/8 - 1:47:47] ISS King has edited DV Slot 24 - 365 objy -0.1 1.
+[2017/1/8 - 1:47:55] ISS King has edited DV Slot 24 - 365 objy -0.05 1.
+[2017/1/8 - 1:49:01] ISS King has edited DV Slot 24 - 365 vmodel 559 1.
+[2017/1/8 - 13:50:10] ISS King has edited DV Slot 24 - 365 objz 0.05 1.
+[2017/1/8 - 13:50:22] ISS King has edited DV Slot 24 - 365 objz -0.1 1.
+[2017/1/8 - 13:50:35] ISS King has edited DV Slot 24 - 365 objz -0.2 1.
+[2017/1/8 - 13:50:42] ISS King has edited DV Slot 24 - 365 objz -0.15 1.
+[2017/1/8 - 13:51:03] ISS King has edited DV Slot 24 - 365 objz -0.12 1.
+[2017/1/8 - 13:51:08] ISS King has edited DV Slot 24 - 365 objz -0.18 1.
+[2017/1/8 - 13:51:13] ISS King has edited DV Slot 24 - 365 objz -0.19 1.
+[2017/1/8 - 13:51:17] ISS King has edited DV Slot 24 - 365 objz -0.18 1.
+[2017/1/8 - 13:51:29] ISS King has edited DV Slot 24 - 365 objy -0.18 1.
+[2017/1/8 - 13:51:34] ISS King has edited DV Slot 24 - 365 objy 0.18 1.
+[2017/1/8 - 13:51:39] ISS King has edited DV Slot 24 - 365 objy 0.1 1.
+[2017/1/8 - 13:52:37] ISS King has edited DV Slot 24 - 365 Vmodel 562 1.
+[2017/1/8 - 13:52:52] ISS King has edited DV Slot 24 - 365 objz -0 1.
+[2017/1/8 - 13:54:43] ISS King has edited DV Slot 24 - 365 objz -0.1 1.
+[2017/1/8 - 13:55:01] ISS King has edited DV Slot 24 - 365 objrx 10 1.
+[2017/1/8 - 13:55:08] ISS King has edited DV Slot 24 - 365 objrx 8 1.
+[2017/1/8 - 13:55:23] ISS King has edited DV Slot 24 - 365 objrx 7 1.
+[2017/1/8 - 13:55:28] ISS King has edited DV Slot 24 - 365 objrx 5 1.
+[2017/1/8 - 13:55:46] ISS King has edited DV Slot 24 - 365 objrx 6 1.
+[2017/1/8 - 13:56:01] ISS King has edited DV Slot 24 - 365 objrx 7 1.
+[2017/1/8 - 13:56:14] ISS King has edited DV Slot 24 - 365 objrx 7.5 1.
+[2017/1/8 - 13:56:19] ISS King has edited DV Slot 24 - 365 objrx 7.2 1.
+[2017/1/8 - 13:56:30] ISS King has edited DV Slot 24 - 365 objz -0.12 1.
+[2017/1/8 - 13:56:38] ISS King has edited DV Slot 24 - 365 objz -0.08 1.
+[2017/1/8 - 13:56:55] ISS King has edited DV Slot 24 - 365 objy -0.08 1.
+[2017/1/8 - 13:57:02] ISS King has edited DV Slot 24 - 365 objy 0.508 1.
+[2017/1/8 - 13:57:07] ISS King has edited DV Slot 24 - 365 objy 0.108 1.
+[2017/1/8 - 13:57:11] ISS King has edited DV Slot 24 - 365 objy 0.18 1.
+[2017/1/8 - 13:57:16] ISS King has edited DV Slot 24 - 365 objy 0.2 1.
+[2017/1/8 - 13:57:22] ISS King has edited DV Slot 24 - 365 objy 0.22 1.
+[2017/1/8 - 13:57:25] ISS King has edited DV Slot 24 - 365 objy 0.25 1.
+[2017/1/8 - 13:57:28] ISS King has edited DV Slot 24 - 365 objy 0.2 1.
+[2017/1/8 - 13:57:31] ISS King has edited DV Slot 24 - 365 objy 0.23 1.
+[2017/1/8 - 13:57:35] ISS King has edited DV Slot 24 - 365 objy 0.22 1.
+[2017/1/8 - 13:57:41] ISS King has edited DV Slot 24 - 365 objy 0.215 1.
+[2017/1/8 - 13:58:49] ISS King has edited DV Slot 24 - 365 objmodel 19797 1.
+[2017/1/8 - 13:59:11] ISS King has edited DV Slot 24 - 365 objz 0.44  1.
+[2017/1/8 - 13:59:16] ISS King has edited DV Slot 24 - 365 objz 0.55 1.
+[2017/1/8 - 13:59:23] ISS King has edited DV Slot 24 - 365 objz 0.6 1.
+[2017/1/8 - 13:59:29] ISS King has edited DV Slot 24 - 365 objz 0.65 1.
+[2017/1/8 - 13:59:36] ISS King has edited DV Slot 24 - 365 objz 0.64 1.
+[2017/1/8 - 13:59:49] ISS King has edited DV Slot 24 - 365 objrz 180 1.
+[2017/1/8 - 14:00:02] ISS King has edited DV Slot 24 - 365 objrx 0 1.
+[2017/1/8 - 14:00:16] ISS King has edited DV Slot 24 - 365 objy 0.3 1.
+[2017/1/8 - 14:00:21] ISS King has edited DV Slot 24 - 365 objy 0.2 1.
+[2017/1/8 - 14:00:26] ISS King has edited DV Slot 24 - 365 objy 0.1 1.
+[2017/1/8 - 14:00:32] ISS King has edited DV Slot 24 - 365 objy 0.15 1.
+[2017/1/8 - 14:00:51] ISS King has edited DV Slot 24 - 365 objz 0.63 1.
+[2017/1/8 - 14:01:17] ISS King has edited DV Slot 24 - 365 objz 0.63 1.
+[2017/1/8 - 14:02:37] ISS King has edited DV Slot 24 - 365 Vmodel 559 1.
+[2017/1/8 - 14:02:45] ISS King has edited DV Slot 24 - 365 objz 0.6 1.
+[2017/1/8 - 14:02:50] ISS King has edited DV Slot 24 - 365 objz 0.58 1.
+[2017/1/8 - 14:03:23] ISS King has edited DV Slot 24 - 365 Vmodel 506 1.
+[2017/1/8 - 14:03:29] ISS King has edited DV Slot 24 - 365 objz 0.5 1.
+[2017/1/8 - 14:03:36] ISS King has edited DV Slot 24 - 365 objz 0.48 1.
+[2017/1/8 - 14:03:42] ISS King has edited DV Slot 24 - 365 objz 0.45 1.
+[2017/1/8 - 14:03:53] ISS King has edited DV Slot 24 - 365 objy 0.58 1.
+[2017/1/8 - 14:03:59] ISS King has edited DV Slot 24 - 365 objy 0.2 1.
+[2017/1/8 - 14:04:03] ISS King has edited DV Slot 24 - 365 objy 0 1.
+[2017/1/8 - 14:04:18] ISS King has edited DV Slot 24 - 365 objz 0.48 1.
+[2017/1/8 - 14:04:25] ISS King has edited DV Slot 24 - 365 objz 0.47 1.
+[2017/1/8 - 14:05:28] ISS King has edited DV Slot 24 - 365 objmodel 1246 1.
+[2017/1/8 - 14:05:36] ISS King has edited DV Slot 24 - 365 objmodel 1264 1.
+[2017/1/8 - 14:05:45] ISS King has edited DV Slot 24 - 365 objmodel 1248 1.
+[2017/1/8 - 14:06:06] ISS King has edited DV Slot 24 - 365 objrx 90 1.
+[2017/1/8 - 14:06:12] ISS King has edited DV Slot 24 - 365 objrx -90 1.
+[2017/1/8 - 14:06:20] ISS King has edited DV Slot 24 - 365 objry -90 1.
+[2017/1/8 - 14:06:25] ISS King has edited DV Slot 24 - 365 objry 180 1.
+[2017/1/8 - 14:06:35] ISS King has edited DV Slot 24 - 365 objy -2.2 1.
+[2017/1/8 - 14:06:40] ISS King has edited DV Slot 24 - 365 objy -2.25 1.
+[2017/1/8 - 14:06:47] ISS King has edited DV Slot 24 - 365 objy -2.22 1.
+[2017/1/8 - 14:06:57] ISS King has edited DV Slot 24 - 365 objz 0.6 1.
+[2017/1/8 - 14:07:01] ISS King has edited DV Slot 24 - 365 objz 0.2 1.
+[2017/1/8 - 14:07:04] ISS King has edited DV Slot 24 - 365 objz 0.1 1.
+[2017/1/8 - 14:07:07] ISS King has edited DV Slot 24 - 365 objz 0.15 1.
+[2017/1/8 - 14:07:25] ISS King has edited DV Slot 24 - 365 objy -2.20 1.
+[2017/1/8 - 14:07:31] ISS King has edited DV Slot 24 - 365 objy -2.18 1.
+[2017/1/8 - 14:07:36] ISS King has edited DV Slot 24 - 365 objy -2.17 1.
+[2017/1/8 - 14:07:45] ISS King has edited DV Slot 24 - 365 objy -2.16 1.
+[2017/1/8 - 14:07:56] ISS King has edited DV Slot 24 - 365 objy -2.15 1.
+[2017/1/8 - 14:08:06] ISS King has edited DV Slot 24 - 365 objy -2.14 1.
+[2017/1/8 - 14:08:09] ISS King has edited DV Slot 24 - 365 objy -2.1 1.
+[2017/1/8 - 14:08:19] ISS King has edited DV Slot 24 - 365 objy -2.11 1.
+[2017/1/8 - 14:08:28] ISS King has edited DV Slot 24 - 365 objz 0.13 1.
+[2017/1/8 - 14:08:36] ISS King has edited DV Slot 24 - 365 objz 0.12 1.
+[2017/1/8 - 14:09:19] ISS King has edited DV Slot 24 - 365 vmodel 559 1.
+[2017/1/8 - 0:30:22] ISS King has created a dynamic vehicle.
+[2017/1/8 - 0:30:22] ISS King's DV Creation query has returned - attempting to spawn vehicle - SQL ID 24
+[2017/1/8 - 0:30:50] ISS King has edited DV Slot 24 - 367 objmodel 1248 1.
+[2017/1/8 - 0:30:59] ISS King has edited DV Slot 24 - 367 objz 0.11 1.
+[2017/1/8 - 0:31:13] ISS King has edited DV Slot 24 - 367 objrx -90 1.
+[2017/1/8 - 0:31:26] ISS King has edited DV Slot 24 - 367 objy -2.12 1.
+[2017/1/8 - 0:31:34] ISS King has edited DV Slot 24 - 367 objz 0.15 1.
+[2017/1/8 - 0:31:43] ISS King has edited DV Slot 24 - 367 objy -2.11 1.
+[2017/1/8 - 0:31:59] ISS King has edited DV Slot 24 - 367 objy -2.1 1.
+[2017/1/8 - 0:32:07] ISS King has edited DV Slot 24 - 367 objz 0.12 1.
+[2017/1/8 - 0:32:27] ISS King has edited DV Slot 24 - 367 delete.
+[2017/7/13 - 13:23:26] Anh Tum has created a dynamic vehicle.
+[2017/7/13 - 13:23:27] Anh Tum's DV Creation query has returned - attempting to spawn vehicle - SQL ID 30
+[2017/7/13 - 13:23:50] Anh Tum has edited DV Slot 30 - 321 objmodel 18651 1.
+[2017/7/13 - 13:24:30] Anh Tum has edited DV Slot 30 - 321 objz -0.5 1.
+[2017/7/13 - 13:24:53] Anh Tum has edited DV Slot 30 - 321 objx -0.5 1.
+[2017/7/13 - 13:24:58] Anh Tum has edited DV Slot 30 - 321 objx -0.7 1.
+[2017/7/13 - 13:26:30] Anh Tum has edited DV Slot 30 - 321 vmodel 411.
+[2017/7/13 - 13:27:28] Anh Tum has edited DV Slot 30 - 321 vmodel .
+[2017/7/13 - 13:27:37] Anh Tum has edited DV Slot 30 - 321 vmodel 451.
+[2017/7/13 - 13:28:13] Anh Tum has edited DV Slot 30 - 321 vmodel 559.
+[2017/7/13 - 13:29:05] Anh Tum has edited DV Slot 30 - 321 objz -0.4 1.
+[2017/7/13 - 13:29:40] Anh Tum has edited DV Slot 30 - 321 vmodel 562.
+[2017/7/13 - 13:31:36] Anh Tum has edited DV Slot 30 - 321 delete.
+[2017/7/13 - 13:34:06] Anh Tum has created a dynamic vehicle.
+[2017/7/13 - 13:34:06] Anh Tum's DV Creation query has returned - attempting to spawn vehicle - SQL ID 30
+[2017/7/13 - 13:34:12] Anh Tum has created a dynamic vehicle.
+[2017/7/13 - 13:34:12] Anh Tum's DV Creation query has returned - attempting to spawn vehicle - SQL ID 31
+[2017/7/13 - 13:34:27] Anh Tum has edited DV Slot 31 - 322 delete.
+[2017/7/13 - 13:34:39] Anh Tum has edited DV Slot 30 - 321 vmodel 522 1.
+[2017/7/13 - 13:34:52] Anh Tum has edited DV Slot 30 - 321 objmodel 18651 1.
+[2017/7/13 - 13:35:06] Anh Tum has edited DV Slot 30 - 321 objz -0.4 1.
+[2017/7/13 - 13:35:15] Anh Tum has edited DV Slot 30 - 321 objx -0 1.
+[2017/7/13 - 13:35:30] Anh Tum has edited DV Slot 30 - 321 objz -0.5 1.
+[2017/7/13 - 13:35:33] Anh Tum has edited DV Slot 30 - 321 objz -0.3 1.
+[2017/7/13 - 13:39:38] Anh Tum has edited DV Slot 30 - 321 delete.
+[2017/7/13 - 14:37:12] A Tum has created a dynamic vehicle.
+[2017/7/13 - 14:37:12] A Tum's DV Creation query has returned - attempting to spawn vehicle - SQL ID 30
+[2017/7/13 - 14:37:18] A Tum has created a dynamic vehicle.
+[2017/7/13 - 14:37:18] A Tum's DV Creation query has returned - attempting to spawn vehicle - SQL ID 31
+[2017/7/13 - 14:37:37] A Tum has edited DV Slot 30 - 323 delete.
+[2017/7/13 - 14:37:39] A Tum has edited DV Slot 31 - 324 delete.
+[2017/7/13 - 14:37:43] A Tum has created a dynamic vehicle.
+[2017/7/13 - 14:37:43] A Tum's DV Creation query has returned - attempting to spawn vehicle - SQL ID 30
+[2017/7/13 - 14:39:21] A Tum has edited DV Slot 30 - 321 objmodel 1248 1.
+[2017/7/13 - 14:39:35] A Tum has edited DV Slot 30 - 321 objz 1 1.
+[2017/7/13 - 14:39:49] A Tum has edited DV Slot 30 - 321 objrx 90 1.
+[2017/7/13 - 14:40:01] A Tum has edited DV Slot 30 - 321 objrx 180 1.
+[2017/7/13 - 14:40:10] A Tum has edited DV Slot 30 - 321 objrx -90 1.
+[2017/7/13 - 14:41:38] A Tum has edited DV Slot 30 - 321 objy -0.8 1.
+[2017/7/13 - 14:41:42] A Tum has edited DV Slot 30 - 321 objy -2 1.
+[2017/7/13 - 14:41:53] A Tum has edited DV Slot 30 - 321 objz 0.5 1.
+[2017/7/13 - 14:41:56] A Tum has edited DV Slot 30 - 321 objz 0.3 1.
+[2017/7/13 - 14:42:00] A Tum has edited DV Slot 30 - 321 objz 0.2 1.
+[2017/7/13 - 14:42:21] A Tum has edited DV Slot 30 - 321 objy -2.1 1.
+[2017/7/13 - 14:42:28] A Tum has edited DV Slot 30 - 321 objy -2.05 1.
+[2017/7/13 - 14:42:37] A Tum has edited DV Slot 30 - 321 objrx -92 1.
+[2017/7/13 - 14:42:46] A Tum has edited DV Slot 30 - 321 objrx -85 1.
+[2017/7/13 - 14:42:56] A Tum has edited DV Slot 30 - 321 objy -2.06 1.
+[2017/7/13 - 14:43:32] A Tum has edited DV Slot 30 - 321 objrx 0 1.
+[2017/7/13 - 14:44:33] A Tum has edited DV Slot 30 - 321 objmodel 19797 1.
+[2017/7/13 - 14:44:43] A Tum has edited DV Slot 30 - 321 objy 2 1.
+[2017/7/13 - 14:44:54] A Tum has edited DV Slot 30 - 321 objz 0.5 1.
+[2017/7/13 - 14:45:02] A Tum has edited DV Slot 30 - 321 objrz 90 1.
+[2017/7/13 - 14:45:08] A Tum has edited DV Slot 30 - 321 objrz 180 1.
+[2017/7/13 - 14:45:41] A Tum has edited DV Slot 30 - 321 objy -0.44 1.
+[2017/7/13 - 14:45:48] A Tum has edited DV Slot 30 - 321 objy 0.44 1.
+[2017/7/13 - 14:45:53] A Tum has edited DV Slot 30 - 321 objy 0.40 1.
+[2017/7/13 - 14:46:03] A Tum has edited DV Slot 30 - 321 objy 0.38 1.
+[2017/7/13 - 14:46:42] A Tum has edited DV Slot 30 - 321 objz 0.55 1.
+[2017/7/13 - 14:46:46] A Tum has edited DV Slot 30 - 321 objz 0.52 1.
+[2017/7/13 - 14:46:48] A Tum has edited DV Slot 30 - 321 objz 0.52 1.
+[2017/7/13 - 14:46:50] A Tum has edited DV Slot 30 - 321 objz 0.51 1.
+[2017/7/13 - 14:47:29] A Tum has edited DV Slot 30 - 321 objmodel 19893 2.
+[2017/7/13 - 14:47:54] A Tum has edited DV Slot 30 - 321 objy 0.5 2.
+[2017/7/13 - 14:48:02] A Tum has edited DV Slot 30 - 321 objy 0.1 2.
+[2017/7/13 - 14:48:12] A Tum has edited DV Slot 30 - 321 objz -0.1 2.
+[2017/7/13 - 14:49:10] A Tum has edited DV Slot 30 - 321 objz -0.2 2.
+[2017/7/13 - 14:49:20] A Tum has edited DV Slot 30 - 321 objz -0.15 2.
+[2017/7/13 - 14:49:30] A Tum has edited DV Slot 30 - 321 objz -0.1 2.
+[2017/7/13 - 14:49:54] A Tum has edited DV Slot 30 - 321 objrx 20 2.
+[2017/7/13 - 14:50:00] A Tum has edited DV Slot 30 - 321 objrx 10 2.
+[2017/7/13 - 14:50:10] A Tum has edited DV Slot 30 - 321 objrx 5 2.
+[2017/7/13 - 14:50:57] A Tum has edited DV Slot 30 - 321 objy 0.4 2.
+[2017/7/13 - 14:51:05] A Tum has edited DV Slot 30 - 321 objy 0.5 2.
+[2017/7/13 - 14:51:09] A Tum has edited DV Slot 30 - 321 objy 0.3 2.
+[2017/7/13 - 14:51:12] A Tum has edited DV Slot 30 - 321 objy 0.1 2.
+[2017/7/13 - 14:51:16] A Tum has edited DV Slot 30 - 321 objy 0.2 2.
+[2017/7/13 - 14:51:57] A Tum has edited DV Slot 30 - 321 objz -0.08 2.
+[2017/7/13 - 14:52:21] A Tum has edited DV Slot 30 - 321 objrx -5 2.
+[2017/7/13 - 14:52:40] A Tum has edited DV Slot 30 - 321 objrx -2 2.
+[2017/7/13 - 14:52:52] A Tum has edited DV Slot 30 - 321 objrx 2 2.
+[2017/7/13 - 14:53:21] A Tum has edited DV Slot 30 - 321 objy 0.22 2.
+[2017/7/13 - 14:53:27] A Tum has edited DV Slot 30 - 321 objy 0.18 2.
+[2017/7/13 - 14:53:45] A Tum has edited DV Slot 30 - 321 objy 0.17 2.
+[2017/7/25 - 18:42:33] y t has created a dynamic vehicle.
+[2017/7/25 - 18:42:33] y t's DV Creation query has returned - attempting to spawn vehicle - SQL ID 30
+[2017/7/25 - 18:43:31] y t has edited DV Slot 30 - 324 objmodel 18647 1.
+[2017/7/25 - 18:43:42] y t has edited DV Slot 30 - 324 objz -0.45 1.
+[2017/7/25 - 18:43:54] y t has edited DV Slot 30 - 324 objx 0 1.
+[2017/7/25 - 18:44:06] y t has edited DV Slot 30 - 324 objz -0.4 1.
+[2017/7/25 - 18:45:31] y t has edited DV Slot 30 - 324 delete.

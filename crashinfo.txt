@@ -1,0 +1,1707 @@
+
+--------------------------
+SA-MP Server: 0.3z-R4
+
+Exception At Address: 0x00401696 Module: (samp-server.exe)
+
+Registers:
+EAX: 0x013CABC0	EBX: 0x00000004	ECX: 0x00000000	EDX: 0x0012E5F8
+ESI: 0x013E5940	EDI: 0x013CABC0	EBP: 0x0012EA54	ESP: 0x0012E5A0
+EFLAGS: 0x00010212
+
+Stack:
++0000: 0x00401726   0x013CABC0   0x0012E5BC   0x013CABC0
++0010: 0x013E5940   0x0012EA54   0x00000004   0x0000009B
++0020: 0x65747449   0x6E4F5F72   0x656D6147   0x65646F4D
++0030: 0x74696E49   0x00740000   0x00000005   0x00472D0C
++0040: 0x00472D8B   0x013CABC0   0x0012E5F8   0x0012EA18
++0050: 0x66666666   0x00472C00   0x435F5346   0x74616572
++0060: 0x74754265   0x006E6F74   0x013E5940   0x013E5940
++0070: 0x1024A668   0x09289FE0   0x0012E64C   0x09288BD0
++0080: 0x01E30000   0x00000000   0x00003BF8   0x000007FF
++0090: 0x08F80000   0x00000200   0x06FDEB00   0x01E30000
++00A0: 0x06FDFB28   0x00001000   0x09288BD0   0x01E30000
++00B0: 0x00000000   0x00000005   0x0012E744   0x00000200
++00C0: 0x01E30000   0x01E30000   0x0929BFE8   0x00000000
++00D0: 0x0929BFE8   0x0012E698   0x778DF053   0x0929BFE8
++00E0: 0x0929BFE0   0x01E30000   0x778DEFD6   0x09299FE8
++00F0: 0x01E30000   0x09299FE0   0x0012E6CC   0x09298BD0
++0100: 0x01E30000   0x00000000   0x00003010   0x00000682
++0110: 0x08F80000   0x00000000   0x00000602   0x01E300C4
++0120: 0x01E32938   0x00000400   0x09298BD0   0x01E30000
++0130: 0x0929BFE0   0x00298BD0   0x00000000   0x01E30000
+
+--------------------------
+
+Loaded Modules:
+samp-server.exe	A: 0x00400000 - 0x004F6000	(C:\Users\Tommy_Phan\Desktop\EGRP\samp-server.exe)
+ntdll.dll	A: 0x77880000 - 0x779BC000	(C:\Windows\SYSTEM32\ntdll.dll)
+kernel32.dll	A: 0x76B90000 - 0x76C64000	(C:\Windows\system32\kernel32.dll)
+KERNELBASE.dll	A: 0x74DF0000 - 0x74E3B000	(C:\Windows\system32\KERNELBASE.dll)
+SHELL32.dll	A: 0x75090000 - 0x75CDA000	(C:\Windows\system32\SHELL32.dll)
+msvcrt.dll	A: 0x768D0000 - 0x7697C000	(C:\Windows\system32\msvcrt.dll)
+SHLWAPI.dll	A: 0x76A90000 - 0x76AE7000	(C:\Windows\system32\SHLWAPI.dll)
+GDI32.dll	A: 0x76590000 - 0x765DE000	(C:\Windows\system32\GDI32.dll)
+USER32.dll	A: 0x75F70000 - 0x76039000	(C:\Windows\system32\USER32.dll)
+LPK.dll	A: 0x75F60000 - 0x75F6A000	(C:\Windows\system32\LPK.dll)
+USP10.dll	A: 0x765E0000 - 0x7667D000	(C:\Windows\system32\USP10.dll)
+WSOCK32.dll	A: 0x67390000 - 0x67397000	(C:\Windows\system32\WSOCK32.dll)
+WS2_32.dll	A: 0x76A50000 - 0x76A85000	(C:\Windows\system32\WS2_32.dll)
+RPCRT4.dll	A: 0x76040000 - 0x760E1000	(C:\Windows\system32\RPCRT4.dll)
+NSI.dll	A: 0x779C0000 - 0x779C6000	(C:\Windows\system32\NSI.dll)
+WINMM.dll	A: 0x6CCF0000 - 0x6CD22000	(C:\Windows\system32\WINMM.dll)
+IMM32.DLL	A: 0x76B20000 - 0x76B3F000	(C:\Windows\system32\IMM32.DLL)
+MSCTF.dll	A: 0x76980000 - 0x76A4C000	(C:\Windows\system32\MSCTF.dll)
+streamer.DLL	A: 0x6E8E0000 - 0x6E91E000	(C:\Users\Tommy_Phan\Desktop\EGRP\plugins\streamer.DLL)
+MSVCP100.dll	A: 0x5B290000 - 0x5B2F9000	(C:\Windows\system32\MSVCP100.dll)
+MSVCR100.dll	A: 0x6D200000 - 0x6D2BF000	(C:\Windows\system32\MSVCR100.dll)
+mysql.DLL	A: 0x5AD30000 - 0x5AE04000	(C:\Users\Tommy_Phan\Desktop\EGRP\plugins\mysql.DLL)
+LIBMYSQL.dll	A: 0x10000000 - 0x1023E000	(C:\Users\Tommy_Phan\Desktop\EGRP\LIBMYSQL.dll)
+ADVAPI32.dll	A: 0x762F0000 - 0x76390000	(C:\Windows\system32\ADVAPI32.dll)
+sechost.dll	A: 0x76E10000 - 0x76E29000	(C:\Windows\SYSTEM32\sechost.dll)
+MSVCP110.dll	A: 0x5B200000 - 0x5B285000	(C:\Users\Tommy_Phan\Desktop\EGRP\MSVCP110.dll)
+MSVCR110.dll	A: 0x5AC50000 - 0x5AD26000	(C:\Users\Tommy_Phan\Desktop\EGRP\MSVCR110.dll)
+NLAapi.dll	A: 0x73960000 - 0x73970000	(C:\Windows\system32\NLAapi.dll)
+napinsp.dll	A: 0x6B5F0000 - 0x6B600000	(C:\Windows\system32\napinsp.dll)
+pnrpnsp.dll	A: 0x6B5D0000 - 0x6B5E2000	(C:\Windows\system32\pnrpnsp.dll)
+mswsock.dll	A: 0x74650000 - 0x7468C000	(C:\Windows\System32\mswsock.dll)
+DNSAPI.dll	A: 0x74510000 - 0x74554000	(C:\Windows\system32\DNSAPI.dll)
+winrnr.dll	A: 0x6B450000 - 0x6B458000	(C:\Windows\System32\winrnr.dll)
+wshbth.dll	A: 0x6B440000 - 0x6B44D000	(C:\Windows\system32\wshbth.dll)
+rasadhlp.dll	A: 0x6B260000 - 0x6B266000	(C:\Windows\system32\rasadhlp.dll)
+sscanf.DLL	A: 0x00500000 - 0x0050C000	(C:\Users\Tommy_Phan\Desktop\EGRP\plugins\sscanf.DLL)
+whirlpool.DLL	A: 0x00520000 - 0x0052C000	(C:\Users\Tommy_Phan\Desktop\EGRP\plugins\whirlpool.DLL)
+urlmon.dll	A: 0x74F70000 - 0x7508F000	(C:\Windows\system32\urlmon.dll)
+api-ms-win-downlevel-ole32-l1-1-0.dll	A: 0x74D00000 - 0x74D04000	(C:\Windows\system32\api-ms-win-downlevel-ole32-l1-1-0.dll)
+api-ms-win-downlevel-shlwapi-l1-1-0.dll	A: 0x74DE0000 - 0x74DE4000	(C:\Windows\system32\api-ms-win-downlevel-shlwapi-l1-1-0.dll)
+api-ms-win-downlevel-advapi32-l1-1-0.dll	A: 0x74DD0000 - 0x74DD5000	(C:\Windows\system32\api-ms-win-downlevel-advapi32-l1-1-0.dll)
+api-ms-win-downlevel-user32-l1-1-0.dll	A: 0x74D10000 - 0x74D14000	(C:\Windows\system32\api-ms-win-downlevel-user32-l1-1-0.dll)
+api-ms-win-downlevel-version-l1-1-0.dll	A: 0x74CC0000 - 0x74CC4000	(C:\Windows\system32\api-ms-win-downlevel-version-l1-1-0.dll)
+version.DLL	A: 0x74110000 - 0x74119000	(C:\Windows\system32\version.DLL)
+api-ms-win-downlevel-normaliz-l1-1-0.dll	A: 0x74F60000 - 0x74F63000	(C:\Windows\system32\api-ms-win-downlevel-normaliz-l1-1-0.dll)
+normaliz.DLL	A: 0x76DB0000 - 0x76DB3000	(C:\Windows\system32\normaliz.DLL)
+iertutil.dll	A: 0x760F0000 - 0x762E8000	(C:\Windows\system32\iertutil.dll)
+WININET.dll	A: 0x76710000 - 0x768C7000	(C:\Windows\system32\WININET.dll)
+MSVCR90.dll	A: 0x6D780000 - 0x6D823000	(C:\Windows\WinSxS\x86_microsoft.vc90.crt_1fc8b3b9a1e18e3b_9.0.30729.4940_none_50916076bcb9a742\MSVCR90.dll)
+api-ms-win-downlevel-shlwapi-l2-1-0.dll	A: 0x6D2D0000 - 0x6D2D4000	(C:\Windows\system32\api-ms-win-downlevel-shlwapi-l2-1-0.dll)
+Secur32.dll	A: 0x74AC0000 - 0x74AC8000	(C:\Windows\system32\Secur32.dll)
+SSPICLI.DLL	A: 0x74AF0000 - 0x74B0B000	(C:\Windows\system32\SSPICLI.DLL)
+profapi.dll	A: 0x74C10000 - 0x74C1B000	(C:\Windows\system32\profapi.dll)
+api-ms-win-downlevel-advapi32-l2-1-0.dll	A: 0x6D1F0000 - 0x6D1F4000	(C:\Windows\system32\api-ms-win-downlevel-advapi32-l2-1-0.dll)
+comctl32.dll	A: 0x73BA0000 - 0x73D3E000	(C:\Windows\WinSxS\x86_microsoft.windows.common-controls_6595b64144ccf1df_6.0.7601.17514_none_41e6975e2bd6f2b2\comctl32.dll)
+wshtcpip.dll	A: 0x741A0000 - 0x741A5000	(C:\Windows\System32\wshtcpip.dll)
+wship6.dll	A: 0x74640000 - 0x74646000	(C:\Windows\System32\wship6.dll)
+IPHLPAPI.DLL	A: 0x72C30000 - 0x72C4C000	(C:\Windows\system32\IPHLPAPI.DLL)
+WINNSI.DLL	A: 0x72F40000 - 0x72F47000	(C:\Windows\system32\WINNSI.DLL)
+OLEAUT32.dll	A: 0x76680000 - 0x7670F000	(C:\Windows\system32\OLEAUT32.dll)
+CRYPTBASE.dll	A: 0x74B60000 - 0x74B6C000	(C:\Windows\system32\CRYPTBASE.dll)
+CLBCatQ.DLL	A: 0x76390000 - 0x76413000	(C:\Windows\system32\CLBCatQ.DLL)
+netprofm.dll	A: 0x69490000 - 0x694EA000	(C:\Windows\System32\netprofm.dll)
+dhcpcsvc6.DLL	A: 0x72C10000 - 0x72C1D000	(C:\Windows\system32\dhcpcsvc6.DLL)
+dhcpcsvc.DLL	A: 0x72BB0000 - 0x72BC2000	(C:\Windows\system32\dhcpcsvc.DLL)
+CRYPTSP.dll	A: 0x74690000 - 0x746A6000	(C:\Windows\system32\CRYPTSP.dll)
+RpcRtRemote.dll	A: 0x74C00000 - 0x74C0E000	(C:\Windows\system32\RpcRtRemote.dll)
+npmproxy.dll	A: 0x690C0000 - 0x690C8000	(C:\Windows\System32\npmproxy.dll)
+
+--------------------------
+SA-MP Server: 0.3z-R4
+
+Exception At Address: 0x00401696 Module: (samp-server.exe)
+
+Registers:
+EAX: 0x013BABC0	EBX: 0x00000004	ECX: 0x00000000	EDX: 0x0012E5F8
+ESI: 0x013D5940	EDI: 0x013BABC0	EBP: 0x0012EA54	ESP: 0x0012E5A0
+EFLAGS: 0x00010212
+
+Stack:
++0000: 0x00401726   0x013BABC0   0x0012E5BC   0x013BABC0
++0010: 0x013D5940   0x0012EA54   0x00000004   0x0000009B
++0020: 0x65747449   0x6E4F5F72   0x656D6147   0x65646F4D
++0030: 0x74696E49   0x00740000   0x00000005   0x00472D0C
++0040: 0x00472D8B   0x013BABC0   0x0012E5F8   0x0012EA18
++0050: 0x66666666   0x00472C00   0x435F5346   0x74616572
++0060: 0x74754265   0x006E6F74   0x013D5940   0x013D5940
++0070: 0x1024A668   0x09209FE0   0x0012E64C   0x09208BD0
++0080: 0x01D60000   0x00000000   0x00003BF8   0x000007FF
++0090: 0x08F00000   0x00000200   0x06F5EB00   0x01D60000
++00A0: 0x06F5FB28   0x00001000   0x09208BD0   0x01D60000
++00B0: 0x00000000   0x00000005   0x0012E744   0x00000200
++00C0: 0x01D60000   0x01D60000   0x0921BFE8   0x00000000
++00D0: 0x0921BFE8   0x0012E698   0x778DF053   0x0921BFE8
++00E0: 0x0921BFE0   0x01D60000   0x778DEFD6   0x09219FE8
++00F0: 0x01D60000   0x09219FE0   0x0012E6CC   0x09218BD0
++0100: 0x01D60000   0x00000000   0x00003010   0x00000682
++0110: 0x08F00000   0x00000000   0x00000602   0x01D600C4
++0120: 0x01D62938   0x00000400   0x09218BD0   0x01D60000
++0130: 0x0921BFE0   0x00218BD0   0x00000000   0x01D60000
+
+--------------------------
+
+Loaded Modules:
+samp-server.exe	A: 0x00400000 - 0x004F6000	(C:\Users\Tommy_Phan\Desktop\EGRP\samp-server.exe)
+ntdll.dll	A: 0x77880000 - 0x779BC000	(C:\Windows\SYSTEM32\ntdll.dll)
+kernel32.dll	A: 0x76B90000 - 0x76C64000	(C:\Windows\system32\kernel32.dll)
+KERNELBASE.dll	A: 0x74DF0000 - 0x74E3B000	(C:\Windows\system32\KERNELBASE.dll)
+SHELL32.dll	A: 0x75090000 - 0x75CDA000	(C:\Windows\system32\SHELL32.dll)
+msvcrt.dll	A: 0x768D0000 - 0x7697C000	(C:\Windows\system32\msvcrt.dll)
+SHLWAPI.dll	A: 0x76A90000 - 0x76AE7000	(C:\Windows\system32\SHLWAPI.dll)
+GDI32.dll	A: 0x76590000 - 0x765DE000	(C:\Windows\system32\GDI32.dll)
+USER32.dll	A: 0x75F70000 - 0x76039000	(C:\Windows\system32\USER32.dll)
+LPK.dll	A: 0x75F60000 - 0x75F6A000	(C:\Windows\system32\LPK.dll)
+USP10.dll	A: 0x765E0000 - 0x7667D000	(C:\Windows\system32\USP10.dll)
+WSOCK32.dll	A: 0x67390000 - 0x67397000	(C:\Windows\system32\WSOCK32.dll)
+WS2_32.dll	A: 0x76A50000 - 0x76A85000	(C:\Windows\system32\WS2_32.dll)
+RPCRT4.dll	A: 0x76040000 - 0x760E1000	(C:\Windows\system32\RPCRT4.dll)
+NSI.dll	A: 0x779C0000 - 0x779C6000	(C:\Windows\system32\NSI.dll)
+WINMM.dll	A: 0x6CCF0000 - 0x6CD22000	(C:\Windows\system32\WINMM.dll)
+IMM32.DLL	A: 0x76B20000 - 0x76B3F000	(C:\Windows\system32\IMM32.DLL)
+MSCTF.dll	A: 0x76980000 - 0x76A4C000	(C:\Windows\system32\MSCTF.dll)
+streamer.DLL	A: 0x58620000 - 0x5865E000	(C:\Users\Tommy_Phan\Desktop\EGRP\plugins\streamer.DLL)
+MSVCP100.dll	A: 0x585B0000 - 0x58619000	(C:\Windows\system32\MSVCP100.dll)
+MSVCR100.dll	A: 0x6D200000 - 0x6D2BF000	(C:\Windows\system32\MSVCR100.dll)
+mysql.DLL	A: 0x584D0000 - 0x585A4000	(C:\Users\Tommy_Phan\Desktop\EGRP\plugins\mysql.DLL)
+LIBMYSQL.dll	A: 0x10000000 - 0x1023E000	(C:\Users\Tommy_Phan\Desktop\EGRP\LIBMYSQL.dll)
+ADVAPI32.dll	A: 0x762F0000 - 0x76390000	(C:\Windows\system32\ADVAPI32.dll)
+sechost.dll	A: 0x76E10000 - 0x76E29000	(C:\Windows\SYSTEM32\sechost.dll)
+MSVCP110.dll	A: 0x58440000 - 0x584C5000	(C:\Users\Tommy_Phan\Desktop\EGRP\MSVCP110.dll)
+MSVCR110.dll	A: 0x58360000 - 0x58436000	(C:\Users\Tommy_Phan\Desktop\EGRP\MSVCR110.dll)
+NLAapi.dll	A: 0x73960000 - 0x73970000	(C:\Windows\system32\NLAapi.dll)
+napinsp.dll	A: 0x6B5F0000 - 0x6B600000	(C:\Windows\system32\napinsp.dll)
+pnrpnsp.dll	A: 0x6B5D0000 - 0x6B5E2000	(C:\Windows\system32\pnrpnsp.dll)
+mswsock.dll	A: 0x74650000 - 0x7468C000	(C:\Windows\System32\mswsock.dll)
+DNSAPI.dll	A: 0x74510000 - 0x74554000	(C:\Windows\system32\DNSAPI.dll)
+winrnr.dll	A: 0x6B450000 - 0x6B458000	(C:\Windows\System32\winrnr.dll)
+wshbth.dll	A: 0x6B440000 - 0x6B44D000	(C:\Windows\system32\wshbth.dll)
+rasadhlp.dll	A: 0x6B260000 - 0x6B266000	(C:\Windows\system32\rasadhlp.dll)
+sscanf.DLL	A: 0x00610000 - 0x0061C000	(C:\Users\Tommy_Phan\Desktop\EGRP\plugins\sscanf.DLL)
+whirlpool.DLL	A: 0x00630000 - 0x0063C000	(C:\Users\Tommy_Phan\Desktop\EGRP\plugins\whirlpool.DLL)
+urlmon.dll	A: 0x74F70000 - 0x7508F000	(C:\Windows\system32\urlmon.dll)
+api-ms-win-downlevel-ole32-l1-1-0.dll	A: 0x74D00000 - 0x74D04000	(C:\Windows\system32\api-ms-win-downlevel-ole32-l1-1-0.dll)
+api-ms-win-downlevel-shlwapi-l1-1-0.dll	A: 0x74DE0000 - 0x74DE4000	(C:\Windows\system32\api-ms-win-downlevel-shlwapi-l1-1-0.dll)
+api-ms-win-downlevel-advapi32-l1-1-0.dll	A: 0x74DD0000 - 0x74DD5000	(C:\Windows\system32\api-ms-win-downlevel-advapi32-l1-1-0.dll)
+api-ms-win-downlevel-user32-l1-1-0.dll	A: 0x74D10000 - 0x74D14000	(C:\Windows\system32\api-ms-win-downlevel-user32-l1-1-0.dll)
+api-ms-win-downlevel-version-l1-1-0.dll	A: 0x74CC0000 - 0x74CC4000	(C:\Windows\system32\api-ms-win-downlevel-version-l1-1-0.dll)
+version.DLL	A: 0x74110000 - 0x74119000	(C:\Windows\system32\version.DLL)
+api-ms-win-downlevel-normaliz-l1-1-0.dll	A: 0x74F60000 - 0x74F63000	(C:\Windows\system32\api-ms-win-downlevel-normaliz-l1-1-0.dll)
+normaliz.DLL	A: 0x76DB0000 - 0x76DB3000	(C:\Windows\system32\normaliz.DLL)
+iertutil.dll	A: 0x760F0000 - 0x762E8000	(C:\Windows\system32\iertutil.dll)
+WININET.dll	A: 0x76710000 - 0x768C7000	(C:\Windows\system32\WININET.dll)
+MSVCR90.dll	A: 0x6D780000 - 0x6D823000	(C:\Windows\WinSxS\x86_microsoft.vc90.crt_1fc8b3b9a1e18e3b_9.0.30729.4940_none_50916076bcb9a742\MSVCR90.dll)
+api-ms-win-downlevel-shlwapi-l2-1-0.dll	A: 0x6D2D0000 - 0x6D2D4000	(C:\Windows\system32\api-ms-win-downlevel-shlwapi-l2-1-0.dll)
+Secur32.dll	A: 0x74AC0000 - 0x74AC8000	(C:\Windows\system32\Secur32.dll)
+SSPICLI.DLL	A: 0x74AF0000 - 0x74B0B000	(C:\Windows\system32\SSPICLI.DLL)
+profapi.dll	A: 0x74C10000 - 0x74C1B000	(C:\Windows\system32\profapi.dll)
+api-ms-win-downlevel-advapi32-l2-1-0.dll	A: 0x6D1F0000 - 0x6D1F4000	(C:\Windows\system32\api-ms-win-downlevel-advapi32-l2-1-0.dll)
+comctl32.dll	A: 0x73BA0000 - 0x73D3E000	(C:\Windows\WinSxS\x86_microsoft.windows.common-controls_6595b64144ccf1df_6.0.7601.17514_none_41e6975e2bd6f2b2\comctl32.dll)
+wshtcpip.dll	A: 0x741A0000 - 0x741A5000	(C:\Windows\System32\wshtcpip.dll)
+wship6.dll	A: 0x74640000 - 0x74646000	(C:\Windows\System32\wship6.dll)
+IPHLPAPI.DLL	A: 0x72C30000 - 0x72C4C000	(C:\Windows\system32\IPHLPAPI.DLL)
+WINNSI.DLL	A: 0x72F40000 - 0x72F47000	(C:\Windows\system32\WINNSI.DLL)
+OLEAUT32.dll	A: 0x76680000 - 0x7670F000	(C:\Windows\system32\OLEAUT32.dll)
+CRYPTBASE.dll	A: 0x74B60000 - 0x74B6C000	(C:\Windows\system32\CRYPTBASE.dll)
+CLBCatQ.DLL	A: 0x76390000 - 0x76413000	(C:\Windows\system32\CLBCatQ.DLL)
+netprofm.dll	A: 0x69490000 - 0x694EA000	(C:\Windows\System32\netprofm.dll)
+dhcpcsvc6.DLL	A: 0x72C10000 - 0x72C1D000	(C:\Windows\system32\dhcpcsvc6.DLL)
+dhcpcsvc.DLL	A: 0x72BB0000 - 0x72BC2000	(C:\Windows\system32\dhcpcsvc.DLL)
+CRYPTSP.dll	A: 0x74690000 - 0x746A6000	(C:\Windows\system32\CRYPTSP.dll)
+RpcRtRemote.dll	A: 0x74C00000 - 0x74C0E000	(C:\Windows\system32\RpcRtRemote.dll)
+npmproxy.dll	A: 0x690C0000 - 0x690C8000	(C:\Windows\System32\npmproxy.dll)
+
+--------------------------
+SA-MP Server: 0.3z-R2
+
+Exception At Address: 0x00401696 Module: (samp-server.exe)
+
+Registers:
+EAX: 0x0130A8D0	EBX: 0x00000004	ECX: 0x00000000	EDX: 0x0012E5F8
+ESI: 0x01325650	EDI: 0x0130A8D0	EBP: 0x0012EA54	ESP: 0x0012E5A0
+EFLAGS: 0x00010212
+
+Stack:
++0000: 0x00401726   0x0130A8D0   0x0012E5BC   0x0130A8D0
++0010: 0x01325650   0x0012EA54   0x00000004   0x0000009B
++0020: 0x65747449   0x6E4F5F72   0x656D6147   0x65646F4D
++0030: 0x74696E49   0x00740000   0x00000005   0x00472C3C
++0040: 0x00472CBB   0x0130A8D0   0x0012E5F8   0x0012EA18
++0050: 0x66666666   0x00472C00   0x435F5346   0x74616572
++0060: 0x74754265   0x006E6F74   0x01325650   0x01325650
++0070: 0x1024A668   0x09209FE0   0x0012E64C   0x09208BD0
++0080: 0x01B80000   0x00000000   0x00003BF8   0x000007FF
++0090: 0x08F00000   0x00000200   0x06F5EB00   0x01B80000
++00A0: 0x06F5FB28   0x00001000   0x09208BD0   0x01B80000
++00B0: 0x00000000   0x00000005   0x0012E744   0x00000200
++00C0: 0x01B80000   0x01B80000   0x0921BFE8   0x00000000
++00D0: 0x0921BFE8   0x0012E698   0x778DF053   0x0921BFE8
++00E0: 0x0921BFE0   0x01B80000   0x778DEFD6   0x09219FE8
++00F0: 0x01B80000   0x09219FE0   0x0012E6CC   0x09218BD0
++0100: 0x01B80000   0x00000000   0x00003010   0x00000682
++0110: 0x08F00000   0x00000000   0x00000602   0x01B800C4
++0120: 0x01B82938   0x00000400   0x09218BD0   0x01B80000
++0130: 0x0921BFE0   0x00218BD0   0x00000000   0x01B80000
+
+--------------------------
+
+Loaded Modules:
+samp-server.exe	A: 0x00400000 - 0x004F5000	(C:\Users\Tommy_Phan\Desktop\EGRP\samp-server.exe)
+ntdll.dll	A: 0x77880000 - 0x779BC000	(C:\Windows\SYSTEM32\ntdll.dll)
+kernel32.dll	A: 0x76B90000 - 0x76C64000	(C:\Windows\system32\kernel32.dll)
+KERNELBASE.dll	A: 0x74DF0000 - 0x74E3B000	(C:\Windows\system32\KERNELBASE.dll)
+SHELL32.dll	A: 0x75090000 - 0x75CDA000	(C:\Windows\system32\SHELL32.dll)
+msvcrt.dll	A: 0x768D0000 - 0x7697C000	(C:\Windows\system32\msvcrt.dll)
+SHLWAPI.dll	A: 0x76A90000 - 0x76AE7000	(C:\Windows\system32\SHLWAPI.dll)
+GDI32.dll	A: 0x76590000 - 0x765DE000	(C:\Windows\system32\GDI32.dll)
+USER32.dll	A: 0x75F70000 - 0x76039000	(C:\Windows\system32\USER32.dll)
+LPK.dll	A: 0x75F60000 - 0x75F6A000	(C:\Windows\system32\LPK.dll)
+USP10.dll	A: 0x765E0000 - 0x7667D000	(C:\Windows\system32\USP10.dll)
+WSOCK32.dll	A: 0x67390000 - 0x67397000	(C:\Windows\system32\WSOCK32.dll)
+WS2_32.dll	A: 0x76A50000 - 0x76A85000	(C:\Windows\system32\WS2_32.dll)
+RPCRT4.dll	A: 0x76040000 - 0x760E1000	(C:\Windows\system32\RPCRT4.dll)
+NSI.dll	A: 0x779C0000 - 0x779C6000	(C:\Windows\system32\NSI.dll)
+WINMM.dll	A: 0x6CCF0000 - 0x6CD22000	(C:\Windows\system32\WINMM.dll)
+IMM32.DLL	A: 0x76B20000 - 0x76B3F000	(C:\Windows\system32\IMM32.DLL)
+MSCTF.dll	A: 0x76980000 - 0x76A4C000	(C:\Windows\system32\MSCTF.dll)
+streamer.DLL	A: 0x585A0000 - 0x585DE000	(C:\Users\Tommy_Phan\Desktop\EGRP\plugins\streamer.DLL)
+MSVCP100.dll	A: 0x58530000 - 0x58599000	(C:\Windows\system32\MSVCP100.dll)
+MSVCR100.dll	A: 0x6D200000 - 0x6D2BF000	(C:\Windows\system32\MSVCR100.dll)
+mysql.DLL	A: 0x58450000 - 0x58524000	(C:\Users\Tommy_Phan\Desktop\EGRP\plugins\mysql.DLL)
+LIBMYSQL.dll	A: 0x10000000 - 0x1023E000	(C:\Users\Tommy_Phan\Desktop\EGRP\LIBMYSQL.dll)
+ADVAPI32.dll	A: 0x762F0000 - 0x76390000	(C:\Windows\system32\ADVAPI32.dll)
+sechost.dll	A: 0x76E10000 - 0x76E29000	(C:\Windows\SYSTEM32\sechost.dll)
+MSVCP110.dll	A: 0x583C0000 - 0x58445000	(C:\Users\Tommy_Phan\Desktop\EGRP\MSVCP110.dll)
+MSVCR110.dll	A: 0x582E0000 - 0x583B6000	(C:\Users\Tommy_Phan\Desktop\EGRP\MSVCR110.dll)
+NLAapi.dll	A: 0x73960000 - 0x73970000	(C:\Windows\system32\NLAapi.dll)
+napinsp.dll	A: 0x6B5F0000 - 0x6B600000	(C:\Windows\system32\napinsp.dll)
+pnrpnsp.dll	A: 0x6B5D0000 - 0x6B5E2000	(C:\Windows\system32\pnrpnsp.dll)
+mswsock.dll	A: 0x74650000 - 0x7468C000	(C:\Windows\System32\mswsock.dll)
+DNSAPI.dll	A: 0x74510000 - 0x74554000	(C:\Windows\system32\DNSAPI.dll)
+winrnr.dll	A: 0x6B450000 - 0x6B458000	(C:\Windows\System32\winrnr.dll)
+wshbth.dll	A: 0x6B440000 - 0x6B44D000	(C:\Windows\system32\wshbth.dll)
+rasadhlp.dll	A: 0x6B260000 - 0x6B266000	(C:\Windows\system32\rasadhlp.dll)
+sscanf.DLL	A: 0x01360000 - 0x0136C000	(C:\Users\Tommy_Phan\Desktop\EGRP\plugins\sscanf.DLL)
+whirlpool.DLL	A: 0x01B20000 - 0x01B2C000	(C:\Users\Tommy_Phan\Desktop\EGRP\plugins\whirlpool.DLL)
+urlmon.dll	A: 0x74F70000 - 0x7508F000	(C:\Windows\system32\urlmon.dll)
+api-ms-win-downlevel-ole32-l1-1-0.dll	A: 0x74D00000 - 0x74D04000	(C:\Windows\system32\api-ms-win-downlevel-ole32-l1-1-0.dll)
+api-ms-win-downlevel-shlwapi-l1-1-0.dll	A: 0x74DE0000 - 0x74DE4000	(C:\Windows\system32\api-ms-win-downlevel-shlwapi-l1-1-0.dll)
+api-ms-win-downlevel-advapi32-l1-1-0.dll	A: 0x74DD0000 - 0x74DD5000	(C:\Windows\system32\api-ms-win-downlevel-advapi32-l1-1-0.dll)
+api-ms-win-downlevel-user32-l1-1-0.dll	A: 0x74D10000 - 0x74D14000	(C:\Windows\system32\api-ms-win-downlevel-user32-l1-1-0.dll)
+api-ms-win-downlevel-version-l1-1-0.dll	A: 0x74CC0000 - 0x74CC4000	(C:\Windows\system32\api-ms-win-downlevel-version-l1-1-0.dll)
+version.DLL	A: 0x74110000 - 0x74119000	(C:\Windows\system32\version.DLL)
+api-ms-win-downlevel-normaliz-l1-1-0.dll	A: 0x74F60000 - 0x74F63000	(C:\Windows\system32\api-ms-win-downlevel-normaliz-l1-1-0.dll)
+normaliz.DLL	A: 0x76DB0000 - 0x76DB3000	(C:\Windows\system32\normaliz.DLL)
+iertutil.dll	A: 0x760F0000 - 0x762E8000	(C:\Windows\system32\iertutil.dll)
+WININET.dll	A: 0x76710000 - 0x768C7000	(C:\Windows\system32\WININET.dll)
+MSVCR90.dll	A: 0x6D780000 - 0x6D823000	(C:\Windows\WinSxS\x86_microsoft.vc90.crt_1fc8b3b9a1e18e3b_9.0.30729.4940_none_50916076bcb9a742\MSVCR90.dll)
+api-ms-win-downlevel-shlwapi-l2-1-0.dll	A: 0x6D2D0000 - 0x6D2D4000	(C:\Windows\system32\api-ms-win-downlevel-shlwapi-l2-1-0.dll)
+Secur32.dll	A: 0x74AC0000 - 0x74AC8000	(C:\Windows\system32\Secur32.dll)
+SSPICLI.DLL	A: 0x74AF0000 - 0x74B0B000	(C:\Windows\system32\SSPICLI.DLL)
+profapi.dll	A: 0x74C10000 - 0x74C1B000	(C:\Windows\system32\profapi.dll)
+api-ms-win-downlevel-advapi32-l2-1-0.dll	A: 0x6D1F0000 - 0x6D1F4000	(C:\Windows\system32\api-ms-win-downlevel-advapi32-l2-1-0.dll)
+comctl32.dll	A: 0x73BA0000 - 0x73D3E000	(C:\Windows\WinSxS\x86_microsoft.windows.common-controls_6595b64144ccf1df_6.0.7601.17514_none_41e6975e2bd6f2b2\comctl32.dll)
+wship6.dll	A: 0x74640000 - 0x74646000	(C:\Windows\System32\wship6.dll)
+wshtcpip.dll	A: 0x741A0000 - 0x741A5000	(C:\Windows\System32\wshtcpip.dll)
+IPHLPAPI.DLL	A: 0x72C30000 - 0x72C4C000	(C:\Windows\system32\IPHLPAPI.DLL)
+WINNSI.DLL	A: 0x72F40000 - 0x72F47000	(C:\Windows\system32\WINNSI.DLL)
+OLEAUT32.dll	A: 0x76680000 - 0x7670F000	(C:\Windows\system32\OLEAUT32.dll)
+CRYPTBASE.dll	A: 0x74B60000 - 0x74B6C000	(C:\Windows\system32\CRYPTBASE.dll)
+CLBCatQ.DLL	A: 0x76390000 - 0x76413000	(C:\Windows\system32\CLBCatQ.DLL)
+netprofm.dll	A: 0x69490000 - 0x694EA000	(C:\Windows\System32\netprofm.dll)
+dhcpcsvc6.DLL	A: 0x72C10000 - 0x72C1D000	(C:\Windows\system32\dhcpcsvc6.DLL)
+dhcpcsvc.DLL	A: 0x72BB0000 - 0x72BC2000	(C:\Windows\system32\dhcpcsvc.DLL)
+CRYPTSP.dll	A: 0x74690000 - 0x746A6000	(C:\Windows\system32\CRYPTSP.dll)
+RpcRtRemote.dll	A: 0x74C00000 - 0x74C0E000	(C:\Windows\system32\RpcRtRemote.dll)
+npmproxy.dll	A: 0x690C0000 - 0x690C8000	(C:\Windows\System32\npmproxy.dll)
+
+--------------------------
+SA-MP Server: 0.3z-R2
+
+Exception At Address: 0x00401696 Module: (samp-server.exe)
+
+Registers:
+EAX: 0x0171A8D0	EBX: 0x00000004	ECX: 0x00000000	EDX: 0x0012E5F8
+ESI: 0x01735650	EDI: 0x0171A8D0	EBP: 0x0012EA54	ESP: 0x0012E5A0
+EFLAGS: 0x00010212
+
+Stack:
++0000: 0x00401726   0x0171A8D0   0x0012E5BC   0x0171A8D0
++0010: 0x01735650   0x0012EA54   0x00000004   0x0000009B
++0020: 0x65747449   0x6E4F5F72   0x656D6147   0x65646F4D
++0030: 0x74696E49   0x00740000   0x00000005   0x00472C3C
++0040: 0x00472CBB   0x0171A8D0   0x0012E5F8   0x0012EA18
++0050: 0x66666666   0x00472C00   0x435F5346   0x74616572
++0060: 0x74754265   0x006E6F74   0x01735650   0x01735650
++0070: 0x1024A668   0x09469FE0   0x0012E64C   0x09468BD0
++0080: 0x01CC0000   0x00000000   0x00003BF8   0x000007FF
++0090: 0x09160000   0x00000200   0x071BEB00   0x01CC0000
++00A0: 0x071BFB28   0x00001000   0x09468BD0   0x01CC0000
++00B0: 0x00000000   0x00000005   0x0012E744   0x00000200
++00C0: 0x01CC0000   0x01CC0000   0x0947BFE8   0x00000000
++00D0: 0x0947BFE8   0x0012E698   0x778DF053   0x0947BFE8
++00E0: 0x0947BFE0   0x01CC0000   0x778DEFD6   0x09479FE8
++00F0: 0x01CC0000   0x09479FE0   0x0012E6CC   0x09478BD0
++0100: 0x01CC0000   0x00000000   0x00003010   0x00000682
++0110: 0x09160000   0x00000000   0x00000602   0x01CC00C4
++0120: 0x01CC2938   0x00000400   0x09478BD0   0x01CC0000
++0130: 0x0947BFE0   0x00478BD0   0x00000000   0x01CC0000
+
+--------------------------
+
+Loaded Modules:
+samp-server.exe	A: 0x00400000 - 0x004F5000	(C:\Users\Tommy_Phan\Desktop\EGRP\samp-server.exe)
+ntdll.dll	A: 0x77880000 - 0x779BC000	(C:\Windows\SYSTEM32\ntdll.dll)
+kernel32.dll	A: 0x76B90000 - 0x76C64000	(C:\Windows\system32\kernel32.dll)
+KERNELBASE.dll	A: 0x74DF0000 - 0x74E3B000	(C:\Windows\system32\KERNELBASE.dll)
+SHELL32.dll	A: 0x75090000 - 0x75CDA000	(C:\Windows\system32\SHELL32.dll)
+msvcrt.dll	A: 0x768D0000 - 0x7697C000	(C:\Windows\system32\msvcrt.dll)
+SHLWAPI.dll	A: 0x76A90000 - 0x76AE7000	(C:\Windows\system32\SHLWAPI.dll)
+GDI32.dll	A: 0x76590000 - 0x765DE000	(C:\Windows\system32\GDI32.dll)
+USER32.dll	A: 0x75F70000 - 0x76039000	(C:\Windows\system32\USER32.dll)
+LPK.dll	A: 0x75F60000 - 0x75F6A000	(C:\Windows\system32\LPK.dll)
+USP10.dll	A: 0x765E0000 - 0x7667D000	(C:\Windows\system32\USP10.dll)
+WSOCK32.dll	A: 0x67390000 - 0x67397000	(C:\Windows\system32\WSOCK32.dll)
+WS2_32.dll	A: 0x76A50000 - 0x76A85000	(C:\Windows\system32\WS2_32.dll)
+RPCRT4.dll	A: 0x76040000 - 0x760E1000	(C:\Windows\system32\RPCRT4.dll)
+NSI.dll	A: 0x779C0000 - 0x779C6000	(C:\Windows\system32\NSI.dll)
+WINMM.dll	A: 0x6CCF0000 - 0x6CD22000	(C:\Windows\system32\WINMM.dll)
+IMM32.DLL	A: 0x76B20000 - 0x76B3F000	(C:\Windows\system32\IMM32.DLL)
+MSCTF.dll	A: 0x76980000 - 0x76A4C000	(C:\Windows\system32\MSCTF.dll)
+streamer.DLL	A: 0x585A0000 - 0x585DE000	(C:\Users\Tommy_Phan\Desktop\EGRP\plugins\streamer.DLL)
+MSVCP100.dll	A: 0x58530000 - 0x58599000	(C:\Windows\system32\MSVCP100.dll)
+MSVCR100.dll	A: 0x6D200000 - 0x6D2BF000	(C:\Windows\system32\MSVCR100.dll)
+mysql.DLL	A: 0x58450000 - 0x58524000	(C:\Users\Tommy_Phan\Desktop\EGRP\plugins\mysql.DLL)
+LIBMYSQL.dll	A: 0x10000000 - 0x1023E000	(C:\Users\Tommy_Phan\Desktop\EGRP\LIBMYSQL.dll)
+ADVAPI32.dll	A: 0x762F0000 - 0x76390000	(C:\Windows\system32\ADVAPI32.dll)
+sechost.dll	A: 0x76E10000 - 0x76E29000	(C:\Windows\SYSTEM32\sechost.dll)
+MSVCP110.dll	A: 0x583C0000 - 0x58445000	(C:\Users\Tommy_Phan\Desktop\EGRP\MSVCP110.dll)
+MSVCR110.dll	A: 0x582E0000 - 0x583B6000	(C:\Users\Tommy_Phan\Desktop\EGRP\MSVCR110.dll)
+NLAapi.dll	A: 0x73960000 - 0x73970000	(C:\Windows\system32\NLAapi.dll)
+napinsp.dll	A: 0x6B5F0000 - 0x6B600000	(C:\Windows\system32\napinsp.dll)
+pnrpnsp.dll	A: 0x6B5D0000 - 0x6B5E2000	(C:\Windows\system32\pnrpnsp.dll)
+mswsock.dll	A: 0x74650000 - 0x7468C000	(C:\Windows\System32\mswsock.dll)
+DNSAPI.dll	A: 0x74510000 - 0x74554000	(C:\Windows\system32\DNSAPI.dll)
+winrnr.dll	A: 0x6B450000 - 0x6B458000	(C:\Windows\System32\winrnr.dll)
+wshbth.dll	A: 0x6B440000 - 0x6B44D000	(C:\Windows\system32\wshbth.dll)
+rasadhlp.dll	A: 0x6B260000 - 0x6B266000	(C:\Windows\system32\rasadhlp.dll)
+sscanf.DLL	A: 0x00330000 - 0x0033C000	(C:\Users\Tommy_Phan\Desktop\EGRP\plugins\sscanf.DLL)
+whirlpool.DLL	A: 0x00370000 - 0x0037C000	(C:\Users\Tommy_Phan\Desktop\EGRP\plugins\whirlpool.DLL)
+urlmon.dll	A: 0x74F70000 - 0x7508F000	(C:\Windows\system32\urlmon.dll)
+api-ms-win-downlevel-ole32-l1-1-0.dll	A: 0x74D00000 - 0x74D04000	(C:\Windows\system32\api-ms-win-downlevel-ole32-l1-1-0.dll)
+api-ms-win-downlevel-shlwapi-l1-1-0.dll	A: 0x74DE0000 - 0x74DE4000	(C:\Windows\system32\api-ms-win-downlevel-shlwapi-l1-1-0.dll)
+api-ms-win-downlevel-advapi32-l1-1-0.dll	A: 0x74DD0000 - 0x74DD5000	(C:\Windows\system32\api-ms-win-downlevel-advapi32-l1-1-0.dll)
+api-ms-win-downlevel-user32-l1-1-0.dll	A: 0x74D10000 - 0x74D14000	(C:\Windows\system32\api-ms-win-downlevel-user32-l1-1-0.dll)
+api-ms-win-downlevel-version-l1-1-0.dll	A: 0x74CC0000 - 0x74CC4000	(C:\Windows\system32\api-ms-win-downlevel-version-l1-1-0.dll)
+version.DLL	A: 0x74110000 - 0x74119000	(C:\Windows\system32\version.DLL)
+api-ms-win-downlevel-normaliz-l1-1-0.dll	A: 0x74F60000 - 0x74F63000	(C:\Windows\system32\api-ms-win-downlevel-normaliz-l1-1-0.dll)
+normaliz.DLL	A: 0x76DB0000 - 0x76DB3000	(C:\Windows\system32\normaliz.DLL)
+iertutil.dll	A: 0x760F0000 - 0x762E8000	(C:\Windows\system32\iertutil.dll)
+WININET.dll	A: 0x76710000 - 0x768C7000	(C:\Windows\system32\WININET.dll)
+MSVCR90.dll	A: 0x6D780000 - 0x6D823000	(C:\Windows\WinSxS\x86_microsoft.vc90.crt_1fc8b3b9a1e18e3b_9.0.30729.4940_none_50916076bcb9a742\MSVCR90.dll)
+api-ms-win-downlevel-shlwapi-l2-1-0.dll	A: 0x6D2D0000 - 0x6D2D4000	(C:\Windows\system32\api-ms-win-downlevel-shlwapi-l2-1-0.dll)
+Secur32.dll	A: 0x74AC0000 - 0x74AC8000	(C:\Windows\system32\Secur32.dll)
+SSPICLI.DLL	A: 0x74AF0000 - 0x74B0B000	(C:\Windows\system32\SSPICLI.DLL)
+profapi.dll	A: 0x74C10000 - 0x74C1B000	(C:\Windows\system32\profapi.dll)
+api-ms-win-downlevel-advapi32-l2-1-0.dll	A: 0x6D1F0000 - 0x6D1F4000	(C:\Windows\system32\api-ms-win-downlevel-advapi32-l2-1-0.dll)
+comctl32.dll	A: 0x73BA0000 - 0x73D3E000	(C:\Windows\WinSxS\x86_microsoft.windows.common-controls_6595b64144ccf1df_6.0.7601.17514_none_41e6975e2bd6f2b2\comctl32.dll)
+wshtcpip.dll	A: 0x741A0000 - 0x741A5000	(C:\Windows\System32\wshtcpip.dll)
+wship6.dll	A: 0x74640000 - 0x74646000	(C:\Windows\System32\wship6.dll)
+IPHLPAPI.DLL	A: 0x72C30000 - 0x72C4C000	(C:\Windows\system32\IPHLPAPI.DLL)
+WINNSI.DLL	A: 0x72F40000 - 0x72F47000	(C:\Windows\system32\WINNSI.DLL)
+OLEAUT32.dll	A: 0x76680000 - 0x7670F000	(C:\Windows\system32\OLEAUT32.dll)
+CRYPTBASE.dll	A: 0x74B60000 - 0x74B6C000	(C:\Windows\system32\CRYPTBASE.dll)
+CLBCatQ.DLL	A: 0x76390000 - 0x76413000	(C:\Windows\system32\CLBCatQ.DLL)
+netprofm.dll	A: 0x69490000 - 0x694EA000	(C:\Windows\System32\netprofm.dll)
+dhcpcsvc6.DLL	A: 0x72C10000 - 0x72C1D000	(C:\Windows\system32\dhcpcsvc6.DLL)
+dhcpcsvc.DLL	A: 0x72BB0000 - 0x72BC2000	(C:\Windows\system32\dhcpcsvc.DLL)
+CRYPTSP.dll	A: 0x74690000 - 0x746A6000	(C:\Windows\system32\CRYPTSP.dll)
+RpcRtRemote.dll	A: 0x74C00000 - 0x74C0E000	(C:\Windows\system32\RpcRtRemote.dll)
+npmproxy.dll	A: 0x690C0000 - 0x690C8000	(C:\Windows\System32\npmproxy.dll)
+
+--------------------------
+SA-MP Server: 0.3z-R2
+
+Exception At Address: 0x00401696 Module: (samp-server.exe)
+
+Registers:
+EAX: 0x0165A8D0	EBX: 0x00000004	ECX: 0x00000000	EDX: 0x0012E5F8
+ESI: 0x01675650	EDI: 0x0165A8D0	EBP: 0x0012EA54	ESP: 0x0012E5A0
+EFLAGS: 0x00010212
+
+Stack:
++0000: 0x00401726   0x0165A8D0   0x0012E5BC   0x0165A8D0
++0010: 0x01675650   0x0012EA54   0x00000004   0x0000009B
++0020: 0x65747449   0x6E4F5F72   0x656D6147   0x65646F4D
++0030: 0x74696E49   0x00740000   0x00000005   0x00472C3C
++0040: 0x00472CBB   0x0165A8D0   0x0012E5F8   0x0012EA18
++0050: 0x66666666   0x00472C00   0x435F5346   0x74616572
++0060: 0x74754265   0x006E6F74   0x01675650   0x01675650
++0070: 0x1024A668   0x092D9FE0   0x0012E64C   0x092D8BD0
++0080: 0x01BE0000   0x00000000   0x00003BF8   0x000007FF
++0090: 0x08FD0000   0x00000200   0x06F5EB00   0x01BE0000
++00A0: 0x06F5FB28   0x00001000   0x092D8BD0   0x01BE0000
++00B0: 0x00000000   0x00000005   0x0012E744   0x00000200
++00C0: 0x01BE0000   0x01BE0000   0x092EBFE8   0x00000000
++00D0: 0x092EBFE8   0x0012E698   0x778BF053   0x092EBFE8
++00E0: 0x092EBFE0   0x01BE0000   0x778BEFD6   0x092E9FE8
++00F0: 0x01BE0000   0x092E9FE0   0x0012E6CC   0x092E8BD0
++0100: 0x01BE0000   0x00000000   0x00003010   0x00000682
++0110: 0x08FD0000   0x00000000   0x00000602   0x01BE00C4
++0120: 0x01BE2938   0x00000400   0x092E8BD0   0x01BE0000
++0130: 0x092EBFE0   0x002E8BD0   0x00000000   0x01BE0000
+
+--------------------------
+
+Loaded Modules:
+samp-server.exe	A: 0x00400000 - 0x004F5000	(C:\Users\Tommy_Phan\Desktop\EGRP\samp-server.exe)
+ntdll.dll	A: 0x77860000 - 0x7799C000	(C:\Windows\SYSTEM32\ntdll.dll)
+kernel32.dll	A: 0x74F50000 - 0x75024000	(C:\Windows\system32\kernel32.dll)
+KERNELBASE.dll	A: 0x74E80000 - 0x74ECB000	(C:\Windows\system32\KERNELBASE.dll)
+SHELL32.dll	A: 0x75550000 - 0x7619A000	(C:\Windows\system32\SHELL32.dll)
+msvcrt.dll	A: 0x76700000 - 0x767AC000	(C:\Windows\system32\msvcrt.dll)
+SHLWAPI.dll	A: 0x75260000 - 0x752B7000	(C:\Windows\system32\SHLWAPI.dll)
+GDI32.dll	A: 0x761A0000 - 0x761EE000	(C:\Windows\system32\GDI32.dll)
+USER32.dll	A: 0x76630000 - 0x766F9000	(C:\Windows\system32\USER32.dll)
+LPK.dll	A: 0x76D90000 - 0x76D9A000	(C:\Windows\system32\LPK.dll)
+USP10.dll	A: 0x75040000 - 0x750DD000	(C:\Windows\system32\USP10.dll)
+WSOCK32.dll	A: 0x67190000 - 0x67197000	(C:\Windows\system32\WSOCK32.dll)
+WS2_32.dll	A: 0x765F0000 - 0x76625000	(C:\Windows\system32\WS2_32.dll)
+RPCRT4.dll	A: 0x750E0000 - 0x75181000	(C:\Windows\system32\RPCRT4.dll)
+NSI.dll	A: 0x779A0000 - 0x779A6000	(C:\Windows\system32\NSI.dll)
+WINMM.dll	A: 0x708F0000 - 0x70922000	(C:\Windows\system32\WINMM.dll)
+IMM32.DLL	A: 0x76DF0000 - 0x76E0F000	(C:\Windows\system32\IMM32.DLL)
+MSCTF.dll	A: 0x752C0000 - 0x7538C000	(C:\Windows\system32\MSCTF.dll)
+streamer.DLL	A: 0x71CA0000 - 0x71CDE000	(C:\Users\Tommy_Phan\Desktop\EGRP\plugins\streamer.DLL)
+MSVCP100.dll	A: 0x66770000 - 0x667D9000	(C:\Windows\system32\MSVCP100.dll)
+MSVCR100.dll	A: 0x6CA60000 - 0x6CB1F000	(C:\Windows\system32\MSVCR100.dll)
+mysql.DLL	A: 0x656F0000 - 0x657C4000	(C:\Users\Tommy_Phan\Desktop\EGRP\plugins\mysql.DLL)
+LIBMYSQL.dll	A: 0x10000000 - 0x1023E000	(C:\Users\Tommy_Phan\Desktop\EGRP\LIBMYSQL.dll)
+ADVAPI32.dll	A: 0x751C0000 - 0x75260000	(C:\Windows\system32\ADVAPI32.dll)
+sechost.dll	A: 0x75190000 - 0x751A9000	(C:\Windows\SYSTEM32\sechost.dll)
+MSVCP110.dll	A: 0x65660000 - 0x656E5000	(C:\Users\Tommy_Phan\Desktop\EGRP\MSVCP110.dll)
+MSVCR110.dll	A: 0x65580000 - 0x65656000	(C:\Users\Tommy_Phan\Desktop\EGRP\MSVCR110.dll)
+NLAapi.dll	A: 0x73310000 - 0x73320000	(C:\Windows\system32\NLAapi.dll)
+napinsp.dll	A: 0x6B140000 - 0x6B150000	(C:\Windows\system32\napinsp.dll)
+pnrpnsp.dll	A: 0x6B100000 - 0x6B112000	(C:\Windows\system32\pnrpnsp.dll)
+mswsock.dll	A: 0x74630000 - 0x7466C000	(C:\Windows\System32\mswsock.dll)
+DNSAPI.dll	A: 0x744F0000 - 0x74534000	(C:\Windows\system32\DNSAPI.dll)
+winrnr.dll	A: 0x6B0F0000 - 0x6B0F8000	(C:\Windows\System32\winrnr.dll)
+wshbth.dll	A: 0x6B0E0000 - 0x6B0ED000	(C:\Windows\system32\wshbth.dll)
+rasadhlp.dll	A: 0x6E530000 - 0x6E536000	(C:\Windows\system32\rasadhlp.dll)
+sscanf.DLL	A: 0x00620000 - 0x0062C000	(C:\Users\Tommy_Phan\Desktop\EGRP\plugins\sscanf.DLL)
+whirlpool.DLL	A: 0x00640000 - 0x0064C000	(C:\Users\Tommy_Phan\Desktop\EGRP\plugins\whirlpool.DLL)
+urlmon.dll	A: 0x76AB0000 - 0x76BCF000	(C:\Windows\system32\urlmon.dll)
+api-ms-win-downlevel-ole32-l1-1-0.dll	A: 0x74F40000 - 0x74F44000	(C:\Windows\system32\api-ms-win-downlevel-ole32-l1-1-0.dll)
+api-ms-win-downlevel-shlwapi-l1-1-0.dll	A: 0x74ED0000 - 0x74ED4000	(C:\Windows\system32\api-ms-win-downlevel-shlwapi-l1-1-0.dll)
+api-ms-win-downlevel-advapi32-l1-1-0.dll	A: 0x74E70000 - 0x74E75000	(C:\Windows\system32\api-ms-win-downlevel-advapi32-l1-1-0.dll)
+api-ms-win-downlevel-user32-l1-1-0.dll	A: 0x74F00000 - 0x74F04000	(C:\Windows\system32\api-ms-win-downlevel-user32-l1-1-0.dll)
+api-ms-win-downlevel-version-l1-1-0.dll	A: 0x74DC0000 - 0x74DC4000	(C:\Windows\system32\api-ms-win-downlevel-version-l1-1-0.dll)
+version.DLL	A: 0x740F0000 - 0x740F9000	(C:\Windows\system32\version.DLL)
+api-ms-win-downlevel-normaliz-l1-1-0.dll	A: 0x74DD0000 - 0x74DD3000	(C:\Windows\system32\api-ms-win-downlevel-normaliz-l1-1-0.dll)
+normaliz.DLL	A: 0x75030000 - 0x75033000	(C:\Windows\system32\normaliz.DLL)
+iertutil.dll	A: 0x76390000 - 0x76588000	(C:\Windows\system32\iertutil.dll)
+WININET.dll	A: 0x75390000 - 0x75547000	(C:\Windows\system32\WININET.dll)
+MSVCR90.dll	A: 0x6B890000 - 0x6B933000	(C:\Windows\WinSxS\x86_microsoft.vc90.crt_1fc8b3b9a1e18e3b_9.0.30729.4940_none_50916076bcb9a742\MSVCR90.dll)
+api-ms-win-downlevel-shlwapi-l2-1-0.dll	A: 0x6CB30000 - 0x6CB34000	(C:\Windows\system32\api-ms-win-downlevel-shlwapi-l2-1-0.dll)
+Secur32.dll	A: 0x74AA0000 - 0x74AA8000	(C:\Windows\system32\Secur32.dll)
+SSPICLI.DLL	A: 0x74AD0000 - 0x74AEB000	(C:\Windows\system32\SSPICLI.DLL)
+profapi.dll	A: 0x74BF0000 - 0x74BFB000	(C:\Windows\system32\profapi.dll)
+api-ms-win-downlevel-advapi32-l2-1-0.dll	A: 0x6C980000 - 0x6C984000	(C:\Windows\system32\api-ms-win-downlevel-advapi32-l2-1-0.dll)
+comctl32.dll	A: 0x738F0000 - 0x73A8E000	(C:\Windows\WinSxS\x86_microsoft.windows.common-controls_6595b64144ccf1df_6.0.7601.17514_none_41e6975e2bd6f2b2\comctl32.dll)
+wship6.dll	A: 0x74620000 - 0x74626000	(C:\Windows\System32\wship6.dll)
+IPHLPAPI.DLL	A: 0x72F10000 - 0x72F2C000	(C:\Windows\system32\IPHLPAPI.DLL)
+WINNSI.DLL	A: 0x72EF0000 - 0x72EF7000	(C:\Windows\system32\WINNSI.DLL)
+wshtcpip.dll	A: 0x74180000 - 0x74185000	(C:\Windows\System32\wshtcpip.dll)
+CRYPTBASE.dll	A: 0x74B40000 - 0x74B4C000	(C:\Windows\system32\CRYPTBASE.dll)
+dhcpcsvc6.DLL	A: 0x72E20000 - 0x72E2D000	(C:\Windows\system32\dhcpcsvc6.DLL)
+CLBCatQ.DLL	A: 0x76280000 - 0x76303000	(C:\Windows\system32\CLBCatQ.DLL)
+OLEAUT32.dll	A: 0x761F0000 - 0x7627F000	(C:\Windows\system32\OLEAUT32.dll)
+dhcpcsvc.DLL	A: 0x72E00000 - 0x72E12000	(C:\Windows\system32\dhcpcsvc.DLL)
+netprofm.dll	A: 0x6C280000 - 0x6C2DA000	(C:\Windows\System32\netprofm.dll)
+CRYPTSP.dll	A: 0x74670000 - 0x74686000	(C:\Windows\system32\CRYPTSP.dll)
+RpcRtRemote.dll	A: 0x74BE0000 - 0x74BEE000	(C:\Windows\system32\RpcRtRemote.dll)
+npmproxy.dll	A: 0x6AAC0000 - 0x6AAC8000	(C:\Windows\System32\npmproxy.dll)
+
+--------------------------
+SA-MP Server: 0.3z-R2
+
+Exception At Address: 0x00401696 Module: (samp-server.exe)
+
+Registers:
+EAX: 0x005AA8D0	EBX: 0x00000004	ECX: 0x00000000	EDX: 0x0012E5F8
+ESI: 0x005C5650	EDI: 0x005AA8D0	EBP: 0x0012EA54	ESP: 0x0012E5A0
+EFLAGS: 0x00010212
+
+Stack:
++0000: 0x00401726   0x005AA8D0   0x0012E5BC   0x005AA8D0
++0010: 0x005C5650   0x0012EA54   0x00000004   0x0000009B
++0020: 0x65747449   0x6E4F5F72   0x656D6147   0x65646F4D
++0030: 0x74696E49   0x00740000   0x00000005   0x00472C3C
++0040: 0x00472CBB   0x005AA8D0   0x0012E5F8   0x0012EA18
++0050: 0x66666666   0x00472C00   0x435F5346   0x74616572
++0060: 0x74754265   0x006E6F74   0x005C5650   0x005C5650
++0070: 0x1024A668   0x09219FE0   0x0012E64C   0x09218BD0
++0080: 0x01D40000   0x00000000   0x00003BF8   0x000007FF
++0090: 0x08F10000   0x00000200   0x06F6EB00   0x01D40000
++00A0: 0x06F6FB28   0x00001000   0x09218BD0   0x01D40000
++00B0: 0x00000000   0x00000005   0x0012E744   0x00000200
++00C0: 0x01D40000   0x01D40000   0x0922BFE8   0x00000000
++00D0: 0x0922BFE8   0x0012E698   0x778BF053   0x0922BFE8
++00E0: 0x0922BFE0   0x01D40000   0x778BEFD6   0x09229FE8
++00F0: 0x01D40000   0x09229FE0   0x0012E6CC   0x09228BD0
++0100: 0x01D40000   0x00000000   0x00003010   0x00000682
++0110: 0x08F10000   0x00000000   0x00000602   0x01D400C4
++0120: 0x01D42938   0x00000400   0x09228BD0   0x01D40000
++0130: 0x0922BFE0   0x00228BD0   0x00000000   0x01D40000
+
+--------------------------
+
+Loaded Modules:
+samp-server.exe	A: 0x00400000 - 0x004F5000	(C:\Users\Tommy_Phan\Desktop\EGRP\samp-server.exe)
+ntdll.dll	A: 0x77860000 - 0x7799C000	(C:\Windows\SYSTEM32\ntdll.dll)
+kernel32.dll	A: 0x74F50000 - 0x75024000	(C:\Windows\system32\kernel32.dll)
+KERNELBASE.dll	A: 0x74E80000 - 0x74ECB000	(C:\Windows\system32\KERNELBASE.dll)
+SHELL32.dll	A: 0x75550000 - 0x7619A000	(C:\Windows\system32\SHELL32.dll)
+msvcrt.dll	A: 0x76700000 - 0x767AC000	(C:\Windows\system32\msvcrt.dll)
+SHLWAPI.dll	A: 0x75260000 - 0x752B7000	(C:\Windows\system32\SHLWAPI.dll)
+GDI32.dll	A: 0x761A0000 - 0x761EE000	(C:\Windows\system32\GDI32.dll)
+USER32.dll	A: 0x76630000 - 0x766F9000	(C:\Windows\system32\USER32.dll)
+LPK.dll	A: 0x76D90000 - 0x76D9A000	(C:\Windows\system32\LPK.dll)
+USP10.dll	A: 0x75040000 - 0x750DD000	(C:\Windows\system32\USP10.dll)
+WSOCK32.dll	A: 0x67190000 - 0x67197000	(C:\Windows\system32\WSOCK32.dll)
+WS2_32.dll	A: 0x765F0000 - 0x76625000	(C:\Windows\system32\WS2_32.dll)
+RPCRT4.dll	A: 0x750E0000 - 0x75181000	(C:\Windows\system32\RPCRT4.dll)
+NSI.dll	A: 0x779A0000 - 0x779A6000	(C:\Windows\system32\NSI.dll)
+WINMM.dll	A: 0x708F0000 - 0x70922000	(C:\Windows\system32\WINMM.dll)
+IMM32.DLL	A: 0x76DF0000 - 0x76E0F000	(C:\Windows\system32\IMM32.DLL)
+MSCTF.dll	A: 0x752C0000 - 0x7538C000	(C:\Windows\system32\MSCTF.dll)
+streamer.DLL	A: 0x71CA0000 - 0x71CDE000	(C:\Users\Tommy_Phan\Desktop\EGRP\plugins\streamer.DLL)
+MSVCP100.dll	A: 0x65700000 - 0x65769000	(C:\Windows\system32\MSVCP100.dll)
+MSVCR100.dll	A: 0x6CA60000 - 0x6CB1F000	(C:\Windows\system32\MSVCR100.dll)
+mysql.DLL	A: 0x559A0000 - 0x55A74000	(C:\Users\Tommy_Phan\Desktop\EGRP\plugins\mysql.DLL)
+LIBMYSQL.dll	A: 0x10000000 - 0x1023E000	(C:\Users\Tommy_Phan\Desktop\EGRP\LIBMYSQL.dll)
+ADVAPI32.dll	A: 0x751C0000 - 0x75260000	(C:\Windows\system32\ADVAPI32.dll)
+sechost.dll	A: 0x75190000 - 0x751A9000	(C:\Windows\SYSTEM32\sechost.dll)
+MSVCP110.dll	A: 0x65670000 - 0x656F5000	(C:\Users\Tommy_Phan\Desktop\EGRP\MSVCP110.dll)
+MSVCR110.dll	A: 0x558C0000 - 0x55996000	(C:\Users\Tommy_Phan\Desktop\EGRP\MSVCR110.dll)
+NLAapi.dll	A: 0x73310000 - 0x73320000	(C:\Windows\system32\NLAapi.dll)
+napinsp.dll	A: 0x6B140000 - 0x6B150000	(C:\Windows\system32\napinsp.dll)
+pnrpnsp.dll	A: 0x6B100000 - 0x6B112000	(C:\Windows\system32\pnrpnsp.dll)
+mswsock.dll	A: 0x74630000 - 0x7466C000	(C:\Windows\System32\mswsock.dll)
+DNSAPI.dll	A: 0x744F0000 - 0x74534000	(C:\Windows\system32\DNSAPI.dll)
+winrnr.dll	A: 0x6B0F0000 - 0x6B0F8000	(C:\Windows\System32\winrnr.dll)
+wshbth.dll	A: 0x6B0E0000 - 0x6B0ED000	(C:\Windows\system32\wshbth.dll)
+rasadhlp.dll	A: 0x6E530000 - 0x6E536000	(C:\Windows\system32\rasadhlp.dll)
+sscanf.DLL	A: 0x00640000 - 0x0064C000	(C:\Users\Tommy_Phan\Desktop\EGRP\plugins\sscanf.DLL)
+whirlpool.DLL	A: 0x00660000 - 0x0066C000	(C:\Users\Tommy_Phan\Desktop\EGRP\plugins\whirlpool.DLL)
+urlmon.dll	A: 0x76AB0000 - 0x76BCF000	(C:\Windows\system32\urlmon.dll)
+api-ms-win-downlevel-ole32-l1-1-0.dll	A: 0x74F40000 - 0x74F44000	(C:\Windows\system32\api-ms-win-downlevel-ole32-l1-1-0.dll)
+api-ms-win-downlevel-shlwapi-l1-1-0.dll	A: 0x74ED0000 - 0x74ED4000	(C:\Windows\system32\api-ms-win-downlevel-shlwapi-l1-1-0.dll)
+api-ms-win-downlevel-advapi32-l1-1-0.dll	A: 0x74E70000 - 0x74E75000	(C:\Windows\system32\api-ms-win-downlevel-advapi32-l1-1-0.dll)
+api-ms-win-downlevel-user32-l1-1-0.dll	A: 0x74F00000 - 0x74F04000	(C:\Windows\system32\api-ms-win-downlevel-user32-l1-1-0.dll)
+api-ms-win-downlevel-version-l1-1-0.dll	A: 0x74DC0000 - 0x74DC4000	(C:\Windows\system32\api-ms-win-downlevel-version-l1-1-0.dll)
+version.DLL	A: 0x740F0000 - 0x740F9000	(C:\Windows\system32\version.DLL)
+api-ms-win-downlevel-normaliz-l1-1-0.dll	A: 0x74DD0000 - 0x74DD3000	(C:\Windows\system32\api-ms-win-downlevel-normaliz-l1-1-0.dll)
+normaliz.DLL	A: 0x75030000 - 0x75033000	(C:\Windows\system32\normaliz.DLL)
+iertutil.dll	A: 0x76390000 - 0x76588000	(C:\Windows\system32\iertutil.dll)
+WININET.dll	A: 0x75390000 - 0x75547000	(C:\Windows\system32\WININET.dll)
+MSVCR90.dll	A: 0x6B890000 - 0x6B933000	(C:\Windows\WinSxS\x86_microsoft.vc90.crt_1fc8b3b9a1e18e3b_9.0.30729.4940_none_50916076bcb9a742\MSVCR90.dll)
+api-ms-win-downlevel-shlwapi-l2-1-0.dll	A: 0x6CB30000 - 0x6CB34000	(C:\Windows\system32\api-ms-win-downlevel-shlwapi-l2-1-0.dll)
+Secur32.dll	A: 0x74AA0000 - 0x74AA8000	(C:\Windows\system32\Secur32.dll)
+SSPICLI.DLL	A: 0x74AD0000 - 0x74AEB000	(C:\Windows\system32\SSPICLI.DLL)
+profapi.dll	A: 0x74BF0000 - 0x74BFB000	(C:\Windows\system32\profapi.dll)
+api-ms-win-downlevel-advapi32-l2-1-0.dll	A: 0x6C980000 - 0x6C984000	(C:\Windows\system32\api-ms-win-downlevel-advapi32-l2-1-0.dll)
+comctl32.dll	A: 0x738F0000 - 0x73A8E000	(C:\Windows\WinSxS\x86_microsoft.windows.common-controls_6595b64144ccf1df_6.0.7601.17514_none_41e6975e2bd6f2b2\comctl32.dll)
+wshtcpip.dll	A: 0x74180000 - 0x74185000	(C:\Windows\System32\wshtcpip.dll)
+wship6.dll	A: 0x74620000 - 0x74626000	(C:\Windows\System32\wship6.dll)
+IPHLPAPI.DLL	A: 0x72F10000 - 0x72F2C000	(C:\Windows\system32\IPHLPAPI.DLL)
+WINNSI.DLL	A: 0x72EF0000 - 0x72EF7000	(C:\Windows\system32\WINNSI.DLL)
+OLEAUT32.dll	A: 0x761F0000 - 0x7627F000	(C:\Windows\system32\OLEAUT32.dll)
+CRYPTBASE.dll	A: 0x74B40000 - 0x74B4C000	(C:\Windows\system32\CRYPTBASE.dll)
+CLBCatQ.DLL	A: 0x76280000 - 0x76303000	(C:\Windows\system32\CLBCatQ.DLL)
+netprofm.dll	A: 0x6C280000 - 0x6C2DA000	(C:\Windows\System32\netprofm.dll)
+dhcpcsvc6.DLL	A: 0x72E20000 - 0x72E2D000	(C:\Windows\system32\dhcpcsvc6.DLL)
+dhcpcsvc.DLL	A: 0x72E00000 - 0x72E12000	(C:\Windows\system32\dhcpcsvc.DLL)
+CRYPTSP.dll	A: 0x74670000 - 0x74686000	(C:\Windows\system32\CRYPTSP.dll)
+RpcRtRemote.dll	A: 0x74BE0000 - 0x74BEE000	(C:\Windows\system32\RpcRtRemote.dll)
+npmproxy.dll	A: 0x6AAC0000 - 0x6AAC8000	(C:\Windows\System32\npmproxy.dll)
+
+--------------------------
+SA-MP Server: 0.3z-R2
+
+Exception At Address: 0x00401696 Module: (samp-server.exe)
+
+Registers:
+EAX: 0x013AFEC8	EBX: 0x00000004	ECX: 0x00000000	EDX: 0x0012E5F8
+ESI: 0x013CEC48	EDI: 0x013AFEC8	EBP: 0x0012EA54	ESP: 0x0012E5A0
+EFLAGS: 0x00010212
+
+Stack:
++0000: 0x00401726   0x013AFEC8   0x0012E5BC   0x013AFEC8
++0010: 0x013CEC48   0x0012EA54   0x00000004   0x0000009B
++0020: 0x65747449   0x6E4F5F72   0x656D6147   0x65646F4D
++0030: 0x74696E49   0x00740000   0x00000005   0x00472C3C
++0040: 0x00472CBB   0x013AFEC8   0x0012E5F8   0x0012EA18
++0050: 0x66666666   0x00472C00   0x435F5346   0x74616572
++0060: 0x74754265   0x006E6F74   0x013CEC48   0x013CEC48
++0070: 0x1024A668   0x0944DFE0   0x0012E64C   0x0944CBD0
++0080: 0x006C0000   0x00000000   0x00003BF8   0x000007FF
++0090: 0x09140000   0x00000200   0x070CEB00   0x006C0000
++00A0: 0x070CFB28   0x00001000   0x0944CBD0   0x006C0000
++00B0: 0x00000000   0x00000005   0x0012E744   0x00000200
++00C0: 0x006C0000   0x006C0000   0x0945FFE8   0x00000000
++00D0: 0x0945FFE8   0x0012E698   0x778BF053   0x0945FFE8
++00E0: 0x0945FFE0   0x006C0000   0x778BEFD6   0x0945DFE8
++00F0: 0x006C0000   0x0945DFE0   0x0012E6CC   0x0945CBD0
++0100: 0x006C0000   0x00000000   0x00003010   0x00000682
++0110: 0x09140000   0x00000000   0x00000602   0x006C00C4
++0120: 0x006C2938   0x00000400   0x0945CBD0   0x006C0000
++0130: 0x0945FFE0   0x0045CBD0   0x00000000   0x006C0000
+
+--------------------------
+
+Loaded Modules:
+samp-server.exe	A: 0x00400000 - 0x004F5000	(C:\Users\Tommy_Phan\Desktop\EGRP\samp-server.exe)
+ntdll.dll	A: 0x77860000 - 0x7799C000	(C:\Windows\SYSTEM32\ntdll.dll)
+kernel32.dll	A: 0x74F50000 - 0x75024000	(C:\Windows\system32\kernel32.dll)
+KERNELBASE.dll	A: 0x74E80000 - 0x74ECB000	(C:\Windows\system32\KERNELBASE.dll)
+SHELL32.dll	A: 0x75550000 - 0x7619A000	(C:\Windows\system32\SHELL32.dll)
+msvcrt.dll	A: 0x76700000 - 0x767AC000	(C:\Windows\system32\msvcrt.dll)
+SHLWAPI.dll	A: 0x75260000 - 0x752B7000	(C:\Windows\system32\SHLWAPI.dll)
+GDI32.dll	A: 0x761A0000 - 0x761EE000	(C:\Windows\system32\GDI32.dll)
+USER32.dll	A: 0x76630000 - 0x766F9000	(C:\Windows\system32\USER32.dll)
+LPK.dll	A: 0x76D90000 - 0x76D9A000	(C:\Windows\system32\LPK.dll)
+USP10.dll	A: 0x75040000 - 0x750DD000	(C:\Windows\system32\USP10.dll)
+WSOCK32.dll	A: 0x67190000 - 0x67197000	(C:\Windows\system32\WSOCK32.dll)
+WS2_32.dll	A: 0x765F0000 - 0x76625000	(C:\Windows\system32\WS2_32.dll)
+RPCRT4.dll	A: 0x750E0000 - 0x75181000	(C:\Windows\system32\RPCRT4.dll)
+NSI.dll	A: 0x779A0000 - 0x779A6000	(C:\Windows\system32\NSI.dll)
+WINMM.dll	A: 0x708F0000 - 0x70922000	(C:\Windows\system32\WINMM.dll)
+IMM32.DLL	A: 0x76DF0000 - 0x76E0F000	(C:\Windows\system32\IMM32.DLL)
+MSCTF.dll	A: 0x752C0000 - 0x7538C000	(C:\Windows\system32\MSCTF.dll)
+streamer.DLL	A: 0x71CA0000 - 0x71CDE000	(C:\Users\Tommy_Phan\Desktop\EGRP\plugins\streamer.DLL)
+MSVCP100.dll	A: 0x66770000 - 0x667D9000	(C:\Windows\system32\MSVCP100.dll)
+MSVCR100.dll	A: 0x6CA60000 - 0x6CB1F000	(C:\Windows\system32\MSVCR100.dll)
+mysql.DLL	A: 0x65690000 - 0x65764000	(C:\Users\Tommy_Phan\Desktop\EGRP\plugins\mysql.DLL)
+LIBMYSQL.dll	A: 0x10000000 - 0x1023E000	(C:\Users\Tommy_Phan\Desktop\EGRP\LIBMYSQL.dll)
+ADVAPI32.dll	A: 0x751C0000 - 0x75260000	(C:\Windows\system32\ADVAPI32.dll)
+sechost.dll	A: 0x75190000 - 0x751A9000	(C:\Windows\SYSTEM32\sechost.dll)
+MSVCP110.dll	A: 0x5F2B0000 - 0x5F335000	(C:\Users\Tommy_Phan\Desktop\EGRP\MSVCP110.dll)
+MSVCR110.dll	A: 0x55B00000 - 0x55BD6000	(C:\Users\Tommy_Phan\Desktop\EGRP\MSVCR110.dll)
+NLAapi.dll	A: 0x73310000 - 0x73320000	(C:\Windows\system32\NLAapi.dll)
+napinsp.dll	A: 0x6B140000 - 0x6B150000	(C:\Windows\system32\napinsp.dll)
+pnrpnsp.dll	A: 0x6B100000 - 0x6B112000	(C:\Windows\system32\pnrpnsp.dll)
+mswsock.dll	A: 0x74630000 - 0x7466C000	(C:\Windows\System32\mswsock.dll)
+DNSAPI.dll	A: 0x744F0000 - 0x74534000	(C:\Windows\system32\DNSAPI.dll)
+winrnr.dll	A: 0x6B0F0000 - 0x6B0F8000	(C:\Windows\System32\winrnr.dll)
+wshbth.dll	A: 0x6B0E0000 - 0x6B0ED000	(C:\Windows\system32\wshbth.dll)
+rasadhlp.dll	A: 0x6E530000 - 0x6E536000	(C:\Windows\system32\rasadhlp.dll)
+sscanf.DLL	A: 0x00610000 - 0x0061C000	(C:\Users\Tommy_Phan\Desktop\EGRP\plugins\sscanf.DLL)
+whirlpool.DLL	A: 0x00630000 - 0x0063C000	(C:\Users\Tommy_Phan\Desktop\EGRP\plugins\whirlpool.DLL)
+urlmon.dll	A: 0x76AB0000 - 0x76BCF000	(C:\Windows\system32\urlmon.dll)
+api-ms-win-downlevel-ole32-l1-1-0.dll	A: 0x74F40000 - 0x74F44000	(C:\Windows\system32\api-ms-win-downlevel-ole32-l1-1-0.dll)
+api-ms-win-downlevel-shlwapi-l1-1-0.dll	A: 0x74ED0000 - 0x74ED4000	(C:\Windows\system32\api-ms-win-downlevel-shlwapi-l1-1-0.dll)
+api-ms-win-downlevel-advapi32-l1-1-0.dll	A: 0x74E70000 - 0x74E75000	(C:\Windows\system32\api-ms-win-downlevel-advapi32-l1-1-0.dll)
+api-ms-win-downlevel-user32-l1-1-0.dll	A: 0x74F00000 - 0x74F04000	(C:\Windows\system32\api-ms-win-downlevel-user32-l1-1-0.dll)
+api-ms-win-downlevel-version-l1-1-0.dll	A: 0x74DC0000 - 0x74DC4000	(C:\Windows\system32\api-ms-win-downlevel-version-l1-1-0.dll)
+version.DLL	A: 0x740F0000 - 0x740F9000	(C:\Windows\system32\version.DLL)
+api-ms-win-downlevel-normaliz-l1-1-0.dll	A: 0x74DD0000 - 0x74DD3000	(C:\Windows\system32\api-ms-win-downlevel-normaliz-l1-1-0.dll)
+normaliz.DLL	A: 0x75030000 - 0x75033000	(C:\Windows\system32\normaliz.DLL)
+iertutil.dll	A: 0x76390000 - 0x76588000	(C:\Windows\system32\iertutil.dll)
+WININET.dll	A: 0x75390000 - 0x75547000	(C:\Windows\system32\WININET.dll)
+MSVCR90.dll	A: 0x6B890000 - 0x6B933000	(C:\Windows\WinSxS\x86_microsoft.vc90.crt_1fc8b3b9a1e18e3b_9.0.30729.4940_none_50916076bcb9a742\MSVCR90.dll)
+api-ms-win-downlevel-shlwapi-l2-1-0.dll	A: 0x6CB30000 - 0x6CB34000	(C:\Windows\system32\api-ms-win-downlevel-shlwapi-l2-1-0.dll)
+Secur32.dll	A: 0x74AA0000 - 0x74AA8000	(C:\Windows\system32\Secur32.dll)
+SSPICLI.DLL	A: 0x74AD0000 - 0x74AEB000	(C:\Windows\system32\SSPICLI.DLL)
+profapi.dll	A: 0x74BF0000 - 0x74BFB000	(C:\Windows\system32\profapi.dll)
+api-ms-win-downlevel-advapi32-l2-1-0.dll	A: 0x6C980000 - 0x6C984000	(C:\Windows\system32\api-ms-win-downlevel-advapi32-l2-1-0.dll)
+comctl32.dll	A: 0x738F0000 - 0x73A8E000	(C:\Windows\WinSxS\x86_microsoft.windows.common-controls_6595b64144ccf1df_6.0.7601.17514_none_41e6975e2bd6f2b2\comctl32.dll)
+wshtcpip.dll	A: 0x74180000 - 0x74185000	(C:\Windows\System32\wshtcpip.dll)
+wship6.dll	A: 0x74620000 - 0x74626000	(C:\Windows\System32\wship6.dll)
+IPHLPAPI.DLL	A: 0x72F10000 - 0x72F2C000	(C:\Windows\system32\IPHLPAPI.DLL)
+WINNSI.DLL	A: 0x72EF0000 - 0x72EF7000	(C:\Windows\system32\WINNSI.DLL)
+OLEAUT32.dll	A: 0x761F0000 - 0x7627F000	(C:\Windows\system32\OLEAUT32.dll)
+CRYPTBASE.dll	A: 0x74B40000 - 0x74B4C000	(C:\Windows\system32\CRYPTBASE.dll)
+CLBCatQ.DLL	A: 0x76280000 - 0x76303000	(C:\Windows\system32\CLBCatQ.DLL)
+netprofm.dll	A: 0x6C280000 - 0x6C2DA000	(C:\Windows\System32\netprofm.dll)
+dhcpcsvc6.DLL	A: 0x72E20000 - 0x72E2D000	(C:\Windows\system32\dhcpcsvc6.DLL)
+dhcpcsvc.DLL	A: 0x72E00000 - 0x72E12000	(C:\Windows\system32\dhcpcsvc.DLL)
+CRYPTSP.dll	A: 0x74670000 - 0x74686000	(C:\Windows\system32\CRYPTSP.dll)
+RpcRtRemote.dll	A: 0x74BE0000 - 0x74BEE000	(C:\Windows\system32\RpcRtRemote.dll)
+npmproxy.dll	A: 0x6AAC0000 - 0x6AAC8000	(C:\Windows\System32\npmproxy.dll)
+
+--------------------------
+SA-MP Server: 0.3z-R2
+
+Exception At Address: 0x00401696 Module: (samp-server.exe)
+
+Registers:
+EAX: 0x0138FEC8	EBX: 0x00000004	ECX: 0x00000000	EDX: 0x0012E5F8
+ESI: 0x013AEC48	EDI: 0x0138FEC8	EBP: 0x0012EA54	ESP: 0x0012E5A0
+EFLAGS: 0x00010212
+
+Stack:
++0000: 0x00401726   0x0138FEC8   0x0012E5BC   0x0138FEC8
++0010: 0x013AEC48   0x0012EA54   0x00000004   0x0000009B
++0020: 0x65747449   0x6E4F5F72   0x656D6147   0x65646F4D
++0030: 0x74696E49   0x00740000   0x00000005   0x00472C3C
++0040: 0x00472CBB   0x0138FEC8   0x0012E5F8   0x0012EA18
++0050: 0x66666666   0x00472C00   0x435F5346   0x74616572
++0060: 0x74754265   0x006E6F74   0x013AEC48   0x013AEC48
++0070: 0x1024A668   0x092E9FE0   0x0012E64C   0x092E8BD0
++0080: 0x01D10000   0x00000000   0x00003BF8   0x000007FF
++0090: 0x08FE0000   0x00000200   0x06F6EB00   0x01D10000
++00A0: 0x06F6FB28   0x00001000   0x092E8BD0   0x01D10000
++00B0: 0x00000000   0x00000005   0x0012E744   0x00000200
++00C0: 0x01D10000   0x01D10000   0x092FBFE8   0x00000000
++00D0: 0x092FBFE8   0x0012E698   0x778BF053   0x092FBFE8
++00E0: 0x092FBFE0   0x01D10000   0x778BEFD6   0x092F9FE8
++00F0: 0x01D10000   0x092F9FE0   0x0012E6CC   0x092F8BD0
++0100: 0x01D10000   0x00000000   0x00003010   0x00000682
++0110: 0x08FE0000   0x00000000   0x00000602   0x01D100C4
++0120: 0x01D12938   0x00000400   0x092F8BD0   0x01D10000
++0130: 0x092FBFE0   0x002F8BD0   0x00000000   0x01D10000
+
+--------------------------
+
+Loaded Modules:
+samp-server.exe	A: 0x00400000 - 0x004F5000	(C:\Users\Tommy_Phan\Desktop\EGRP\samp-server.exe)
+ntdll.dll	A: 0x77860000 - 0x7799C000	(C:\Windows\SYSTEM32\ntdll.dll)
+kernel32.dll	A: 0x74F50000 - 0x75024000	(C:\Windows\system32\kernel32.dll)
+KERNELBASE.dll	A: 0x74E80000 - 0x74ECB000	(C:\Windows\system32\KERNELBASE.dll)
+SHELL32.dll	A: 0x75550000 - 0x7619A000	(C:\Windows\system32\SHELL32.dll)
+msvcrt.dll	A: 0x76700000 - 0x767AC000	(C:\Windows\system32\msvcrt.dll)
+SHLWAPI.dll	A: 0x75260000 - 0x752B7000	(C:\Windows\system32\SHLWAPI.dll)
+GDI32.dll	A: 0x761A0000 - 0x761EE000	(C:\Windows\system32\GDI32.dll)
+USER32.dll	A: 0x76630000 - 0x766F9000	(C:\Windows\system32\USER32.dll)
+LPK.dll	A: 0x76D90000 - 0x76D9A000	(C:\Windows\system32\LPK.dll)
+USP10.dll	A: 0x75040000 - 0x750DD000	(C:\Windows\system32\USP10.dll)
+WSOCK32.dll	A: 0x67190000 - 0x67197000	(C:\Windows\system32\WSOCK32.dll)
+WS2_32.dll	A: 0x765F0000 - 0x76625000	(C:\Windows\system32\WS2_32.dll)
+RPCRT4.dll	A: 0x750E0000 - 0x75181000	(C:\Windows\system32\RPCRT4.dll)
+NSI.dll	A: 0x779A0000 - 0x779A6000	(C:\Windows\system32\NSI.dll)
+WINMM.dll	A: 0x708F0000 - 0x70922000	(C:\Windows\system32\WINMM.dll)
+IMM32.DLL	A: 0x76DF0000 - 0x76E0F000	(C:\Windows\system32\IMM32.DLL)
+MSCTF.dll	A: 0x752C0000 - 0x7538C000	(C:\Windows\system32\MSCTF.dll)
+streamer.DLL	A: 0x71CA0000 - 0x71CDE000	(C:\Users\Tommy_Phan\Desktop\EGRP\plugins\streamer.DLL)
+MSVCP100.dll	A: 0x66770000 - 0x667D9000	(C:\Windows\system32\MSVCP100.dll)
+MSVCR100.dll	A: 0x6CA60000 - 0x6CB1F000	(C:\Windows\system32\MSVCR100.dll)
+mysql.DLL	A: 0x65690000 - 0x65764000	(C:\Users\Tommy_Phan\Desktop\EGRP\plugins\mysql.DLL)
+LIBMYSQL.dll	A: 0x10000000 - 0x1023E000	(C:\Users\Tommy_Phan\Desktop\EGRP\LIBMYSQL.dll)
+ADVAPI32.dll	A: 0x751C0000 - 0x75260000	(C:\Windows\system32\ADVAPI32.dll)
+sechost.dll	A: 0x75190000 - 0x751A9000	(C:\Windows\SYSTEM32\sechost.dll)
+MSVCP110.dll	A: 0x61A00000 - 0x61A85000	(C:\Users\Tommy_Phan\Desktop\EGRP\MSVCP110.dll)
+MSVCR110.dll	A: 0x55B00000 - 0x55BD6000	(C:\Users\Tommy_Phan\Desktop\EGRP\MSVCR110.dll)
+NLAapi.dll	A: 0x73310000 - 0x73320000	(C:\Windows\system32\NLAapi.dll)
+napinsp.dll	A: 0x6B140000 - 0x6B150000	(C:\Windows\system32\napinsp.dll)
+pnrpnsp.dll	A: 0x6B100000 - 0x6B112000	(C:\Windows\system32\pnrpnsp.dll)
+mswsock.dll	A: 0x74630000 - 0x7466C000	(C:\Windows\System32\mswsock.dll)
+DNSAPI.dll	A: 0x744F0000 - 0x74534000	(C:\Windows\system32\DNSAPI.dll)
+winrnr.dll	A: 0x6B0F0000 - 0x6B0F8000	(C:\Windows\System32\winrnr.dll)
+wshbth.dll	A: 0x6B0E0000 - 0x6B0ED000	(C:\Windows\system32\wshbth.dll)
+rasadhlp.dll	A: 0x6E530000 - 0x6E536000	(C:\Windows\system32\rasadhlp.dll)
+sscanf.DLL	A: 0x00330000 - 0x0033C000	(C:\Users\Tommy_Phan\Desktop\EGRP\plugins\sscanf.DLL)
+whirlpool.DLL	A: 0x00360000 - 0x0036C000	(C:\Users\Tommy_Phan\Desktop\EGRP\plugins\whirlpool.DLL)
+urlmon.dll	A: 0x76AB0000 - 0x76BCF000	(C:\Windows\system32\urlmon.dll)
+api-ms-win-downlevel-ole32-l1-1-0.dll	A: 0x74F40000 - 0x74F44000	(C:\Windows\system32\api-ms-win-downlevel-ole32-l1-1-0.dll)
+api-ms-win-downlevel-shlwapi-l1-1-0.dll	A: 0x74ED0000 - 0x74ED4000	(C:\Windows\system32\api-ms-win-downlevel-shlwapi-l1-1-0.dll)
+api-ms-win-downlevel-advapi32-l1-1-0.dll	A: 0x74E70000 - 0x74E75000	(C:\Windows\system32\api-ms-win-downlevel-advapi32-l1-1-0.dll)
+api-ms-win-downlevel-user32-l1-1-0.dll	A: 0x74F00000 - 0x74F04000	(C:\Windows\system32\api-ms-win-downlevel-user32-l1-1-0.dll)
+api-ms-win-downlevel-version-l1-1-0.dll	A: 0x74DC0000 - 0x74DC4000	(C:\Windows\system32\api-ms-win-downlevel-version-l1-1-0.dll)
+version.DLL	A: 0x740F0000 - 0x740F9000	(C:\Windows\system32\version.DLL)
+api-ms-win-downlevel-normaliz-l1-1-0.dll	A: 0x74DD0000 - 0x74DD3000	(C:\Windows\system32\api-ms-win-downlevel-normaliz-l1-1-0.dll)
+normaliz.DLL	A: 0x75030000 - 0x75033000	(C:\Windows\system32\normaliz.DLL)
+iertutil.dll	A: 0x76390000 - 0x76588000	(C:\Windows\system32\iertutil.dll)
+WININET.dll	A: 0x75390000 - 0x75547000	(C:\Windows\system32\WININET.dll)
+MSVCR90.dll	A: 0x6B890000 - 0x6B933000	(C:\Windows\WinSxS\x86_microsoft.vc90.crt_1fc8b3b9a1e18e3b_9.0.30729.4940_none_50916076bcb9a742\MSVCR90.dll)
+api-ms-win-downlevel-shlwapi-l2-1-0.dll	A: 0x6CB30000 - 0x6CB34000	(C:\Windows\system32\api-ms-win-downlevel-shlwapi-l2-1-0.dll)
+Secur32.dll	A: 0x74AA0000 - 0x74AA8000	(C:\Windows\system32\Secur32.dll)
+SSPICLI.DLL	A: 0x74AD0000 - 0x74AEB000	(C:\Windows\system32\SSPICLI.DLL)
+profapi.dll	A: 0x74BF0000 - 0x74BFB000	(C:\Windows\system32\profapi.dll)
+api-ms-win-downlevel-advapi32-l2-1-0.dll	A: 0x6C980000 - 0x6C984000	(C:\Windows\system32\api-ms-win-downlevel-advapi32-l2-1-0.dll)
+comctl32.dll	A: 0x738F0000 - 0x73A8E000	(C:\Windows\WinSxS\x86_microsoft.windows.common-controls_6595b64144ccf1df_6.0.7601.17514_none_41e6975e2bd6f2b2\comctl32.dll)
+wship6.dll	A: 0x74620000 - 0x74626000	(C:\Windows\System32\wship6.dll)
+wshtcpip.dll	A: 0x74180000 - 0x74185000	(C:\Windows\System32\wshtcpip.dll)
+IPHLPAPI.DLL	A: 0x72F10000 - 0x72F2C000	(C:\Windows\system32\IPHLPAPI.DLL)
+WINNSI.DLL	A: 0x72EF0000 - 0x72EF7000	(C:\Windows\system32\WINNSI.DLL)
+OLEAUT32.dll	A: 0x761F0000 - 0x7627F000	(C:\Windows\system32\OLEAUT32.dll)
+CRYPTBASE.dll	A: 0x74B40000 - 0x74B4C000	(C:\Windows\system32\CRYPTBASE.dll)
+CLBCatQ.DLL	A: 0x76280000 - 0x76303000	(C:\Windows\system32\CLBCatQ.DLL)
+dhcpcsvc6.DLL	A: 0x72E20000 - 0x72E2D000	(C:\Windows\system32\dhcpcsvc6.DLL)
+netprofm.dll	A: 0x6C280000 - 0x6C2DA000	(C:\Windows\System32\netprofm.dll)
+dhcpcsvc.DLL	A: 0x72E00000 - 0x72E12000	(C:\Windows\system32\dhcpcsvc.DLL)
+CRYPTSP.dll	A: 0x74670000 - 0x74686000	(C:\Windows\system32\CRYPTSP.dll)
+RpcRtRemote.dll	A: 0x74BE0000 - 0x74BEE000	(C:\Windows\system32\RpcRtRemote.dll)
+npmproxy.dll	A: 0x6AAC0000 - 0x6AAC8000	(C:\Windows\System32\npmproxy.dll)
+
+--------------------------
+SA-MP Server: 0.3.7-RC1
+
+Exception At Address: 0x773F32FF Module: (ntdll.dll)
+
+Registers:
+EAX: 0x0277E0B0	EBX: 0x02773CB8	ECX: 0x00000FF8	EDX: 0x00000000
+ESI: 0x0277E0A8	EDI: 0x02770000	EBP: 0x0C92F248	ESP: 0x0C92F220
+EFLAGS: 0x00010246
+
+Stack:
++0000: 0x02770000   0x02774088   0x00000000   0x0C48182B
++0010: 0x00000000   0x0C93A048   0x00000FF8   0x027700C4
++0020: 0x0000007F   0x000003F8   0x0C92F340   0x773F3587
++0030: 0x0000007F   0x0277E0A8   0x0C92F310   0x00000000
++0040: 0x78E0DE0E   0x00000000   0x02770000   0x02774090
++0050: 0x034CE3E6   0xFFFFFFFE   0x773F6224   0x7186687D
++0060: 0xC0000120   0xC0000120   0x01CA5570   0x01CA0150
++0070: 0x7186432A   0x02770000   0x02770150   0x01CA5508
++0080: 0x00000004   0x01CA0150   0x03000003   0x00000000
++0090: 0x06000006   0x00000005   0xF50001F4   0xC0000120
++00A0: 0x00000003   0x00000000   0x00000005   0x00000006
++00B0: 0x00000000   0x66000264   0x00000005   0x00000000
++00C0: 0x01CC6CC8   0x773F621F   0x773F6224   0x78E0DE5A
++00D0: 0x01CA0174   0x00000000   0x01CA0150   0x0C92F2EC
++00E0: 0x773DF911   0x01CA5508   0x01CA5570   0x034CE3E6
++00F0: 0x0000147E   0x00000000   0x0100687D   0x00000000
++0100: 0x00000028   0x0101F370   0x0C92F260   0x0C92EC6C
++0110: 0x0C92F3A4   0x77431ECD   0x034CE50E   0x00000000
++0120: 0x0C92F360   0x773F3472   0x02774088   0x02774090
++0130: 0x02774090   0x00000000   0xFFFFFFFF   0x02774088
+
+--------------------------
+
+Loaded Modules:
+samp-server.exe	A: 0x00400000 - 0x004F7000	(D:\SERVER ONLINE\GvC\samp-server.exe)
+ntdll.dll	A: 0x773C0000 - 0x77540000	(C:\Windows\SysWOW64\ntdll.dll)
+kernel32.dll	A: 0x75160000 - 0x75270000	(C:\Windows\syswow64\kernel32.dll)
+KERNELBASE.dll	A: 0x762F0000 - 0x76336000	(C:\Windows\syswow64\KERNELBASE.dll)
+SHELL32.dll	A: 0x75270000 - 0x75EBA000	(C:\Windows\syswow64\SHELL32.dll)
+msvcrt.dll	A: 0x76D50000 - 0x76DFC000	(C:\Windows\syswow64\msvcrt.dll)
+SHLWAPI.dll	A: 0x76260000 - 0x762B7000	(C:\Windows\syswow64\SHLWAPI.dll)
+GDI32.dll	A: 0x76AA0000 - 0x76B30000	(C:\Windows\syswow64\GDI32.dll)
+USER32.dll	A: 0x76120000 - 0x76220000	(C:\Windows\syswow64\USER32.dll)
+ADVAPI32.dll	A: 0x767B0000 - 0x76850000	(C:\Windows\syswow64\ADVAPI32.dll)
+sechost.dll	A: 0x76B30000 - 0x76B49000	(C:\Windows\SysWOW64\sechost.dll)
+RPCRT4.dll	A: 0x76620000 - 0x76710000	(C:\Windows\syswow64\RPCRT4.dll)
+SspiCli.dll	A: 0x74F20000 - 0x74F80000	(C:\Windows\syswow64\SspiCli.dll)
+CRYPTBASE.dll	A: 0x74F10000 - 0x74F1C000	(C:\Windows\syswow64\CRYPTBASE.dll)
+LPK.dll	A: 0x76860000 - 0x7686A000	(C:\Windows\syswow64\LPK.dll)
+USP10.dll	A: 0x76F20000 - 0x76FBD000	(C:\Windows\syswow64\USP10.dll)
+WSOCK32.dll	A: 0x65670000 - 0x65677000	(C:\Windows\system32\WSOCK32.dll)
+WS2_32.dll	A: 0x764E0000 - 0x76515000	(C:\Windows\syswow64\WS2_32.dll)
+NSI.dll	A: 0x77390000 - 0x77396000	(C:\Windows\syswow64\NSI.dll)
+WINMM.dll	A: 0x71820000 - 0x71852000	(C:\Windows\system32\WINMM.dll)
+IMM32.DLL	A: 0x75EC0000 - 0x75F20000	(C:\Windows\system32\IMM32.DLL)
+MSCTF.dll	A: 0x76870000 - 0x7693C000	(C:\Windows\syswow64\MSCTF.dll)
+streamer.DLL	A: 0x649F0000 - 0x64A2E000	(D:\SERVER ONLINE\GvC\plugins\streamer.DLL)
+MSVCP100.dll	A: 0x64980000 - 0x649E9000	(C:\Windows\system32\MSVCP100.dll)
+MSVCR100.dll	A: 0x648C0000 - 0x6497F000	(C:\Windows\system32\MSVCR100.dll)
+mysql.DLL	A: 0x647E0000 - 0x648B4000	(D:\SERVER ONLINE\GvC\plugins\mysql.DLL)
+LIBMYSQL.dll	A: 0x10000000 - 0x1023E000	(D:\SERVER ONLINE\GvC\LIBMYSQL.dll)
+MSVCP110.dll	A: 0x64750000 - 0x647D5000	(D:\SERVER ONLINE\GvC\MSVCP110.dll)
+MSVCR110.dll	A: 0x64670000 - 0x64746000	(D:\SERVER ONLINE\GvC\MSVCR110.dll)
+NLAapi.dll	A: 0x71810000 - 0x71820000	(C:\Windows\system32\NLAapi.dll)
+napinsp.dll	A: 0x71780000 - 0x71790000	(C:\Windows\system32\napinsp.dll)
+pnrpnsp.dll	A: 0x71760000 - 0x71772000	(C:\Windows\system32\pnrpnsp.dll)
+mswsock.dll	A: 0x71860000 - 0x7189C000	(C:\Windows\System32\mswsock.dll)
+DNSAPI.dll	A: 0x71710000 - 0x71754000	(C:\Windows\system32\DNSAPI.dll)
+winrnr.dll	A: 0x71700000 - 0x71708000	(C:\Windows\System32\winrnr.dll)
+wshbth.dll	A: 0x716F0000 - 0x716FD000	(C:\Windows\system32\wshbth.dll)
+rasadhlp.dll	A: 0x71690000 - 0x71696000	(C:\Windows\system32\rasadhlp.dll)
+sscanf.DLL	A: 0x01C70000 - 0x01C7C000	(D:\SERVER ONLINE\GvC\plugins\sscanf.DLL)
+whirlpool.DLL	A: 0x01C90000 - 0x01C9C000	(D:\SERVER ONLINE\GvC\plugins\whirlpool.DLL)
+urlmon.dll	A: 0x75FE0000 - 0x76116000	(C:\Windows\syswow64\urlmon.dll)
+WININET.dll	A: 0x76520000 - 0x76615000	(C:\Windows\syswow64\WININET.dll)
+iertutil.dll	A: 0x76B50000 - 0x76D4B000	(C:\Windows\syswow64\iertutil.dll)
+OLEAUT32.dll	A: 0x76E90000 - 0x76F1F000	(C:\Windows\syswow64\OLEAUT32.dll)
+CRYPT32.dll	A: 0x75040000 - 0x7515D000	(C:\Windows\syswow64\CRYPT32.dll)
+MSASN1.dll	A: 0x76220000 - 0x7622C000	(C:\Windows\syswow64\MSASN1.dll)
+MSVCR90.dll	A: 0x73A40000 - 0x73AE3000	(C:\Windows\WinSxS\x86_microsoft.vc90.crt_1fc8b3b9a1e18e3b_9.0.30729.4940_none_50916076bcb9a742\MSVCR90.dll)
+ntmarta.dll	A: 0x72BD0000 - 0x72BF1000	(C:\Windows\system32\ntmarta.dll)
+WLDAP32.dll	A: 0x74FF0000 - 0x75035000	(C:\Windows\syswow64\WLDAP32.dll)
+VERSION.dll	A: 0x73840000 - 0x73849000	(C:\Windows\system32\VERSION.dll)
+comctl32.dll	A: 0x723C0000 - 0x7255E000	(C:\Windows\WinSxS\x86_microsoft.windows.common-controls_6595b64144ccf1df_6.0.7601.17514_none_41e6975e2bd6f2b2\comctl32.dll)
+profapi.dll	A: 0x73520000 - 0x7352B000	(C:\Windows\system32\profapi.dll)
+iphlpapi.DLL	A: 0x73000000 - 0x7301C000	(C:\Windows\system32\iphlpapi.DLL)
+WINNSI.DLL	A: 0x72FF0000 - 0x72FF7000	(C:\Windows\system32\WINNSI.DLL)
+RASAPI32.dll	A: 0x72580000 - 0x725D2000	(C:\Windows\system32\RASAPI32.dll)
+rasman.dll	A: 0x72560000 - 0x72575000	(C:\Windows\system32\rasman.dll)
+rtutils.dll	A: 0x73BA0000 - 0x73BAD000	(C:\Windows\system32\rtutils.dll)
+sensapi.dll	A: 0x739F0000 - 0x739F6000	(C:\Windows\system32\sensapi.dll)
+wshtcpip.dll	A: 0x71680000 - 0x71685000	(C:\Windows\System32\wshtcpip.dll)
+Normaliz.dll	A: 0x74F80000 - 0x74F83000	(C:\Windows\syswow64\Normaliz.dll)
+wship6.dll	A: 0x73BB0000 - 0x73BB6000	(C:\Windows\System32\wship6.dll)
+
+--------------------------
+SA-MP Server: 0.3z
+
+Exception At Address: 0x0047DDE5 Module: (samp-server.exe)
+
+Registers:
+EAX: 0x00000000	EBX: 0x02769020	ECX: 0x004ADDEA	EDX: 0x03856574
+ESI: 0x02769020	EDI: 0x0047DDA0	EBP: 0x0385FF94	ESP: 0x0385FF80
+EFLAGS: 0x00010206
+
+Stack:
++0000: 0x0047DDA0   0x75344198   0x02769020   0x75344170
++0010: 0x0B13E71A   0x0385FFDC   0x775D32B1   0x02769020
++0020: 0x0939D26E   0x00000000   0x00000000   0x02769020
++0030: 0xC0000005   0x75182120   0x00000000   0x0385FB04
++0040: 0x0939D26E   0x0385FFA0   0x0385FB04   0x0385FFE4
++0050: 0x775F3090   0x7DDA4092   0x00000000   0x0385FFEC
++0060: 0x775D327F   0xFFFFFFFF   0x775FF05D   0x00000000
++0070: 0x00000000   0x0047DDA0   0x02769020   0x00000000
++0080: 0x5951ADC4   0x010164EF   0xFFEEFFEE   0x00000002
++0090: 0x04C30010   0x03660010   0x01740000   0x03860000
++00A0: 0x000001FF   0x03860040   0x03A5F000   0x00000145
++00B0: 0x00000003   0x00000000   0x0393CFF0   0x03A5EFF0
++00C0: 0xA550AC38   0x000164E7   0x05830048   0x0366D710
++00D0: 0x00000011   0x00000000   0x0087B8C8   0x0000018F
++00E0: 0x03860064   0x00000000   0x00000000   0x00000000
++00F0: 0x00000000   0x00000000   0x00000000   0x00000000
++0100: 0x00000000   0x00000000   0x00000000   0x00000000
++0110: 0x00000000   0xFFFF8000   0x037278C3   0x80000000
++0120: 0x0291E668   0x036D27A0   0x00000000   0x00000000
++0130: 0x00000B5D   0x0000084D   0xC51AD11F   0x42D947AE
+
+--------------------------
+
+Loaded Modules:
+samp-server.exe	A: 0x00400000 - 0x004F5000	(F:\SA-MP\Gamemode\NGG Viet Hoa\samp-server.exe)
+ntdll.dll	A: 0x77580000 - 0x776E9000	(C:\Windows\SYSTEM32\ntdll.dll)
+KERNEL32.DLL	A: 0x75340000 - 0x75440000	(C:\Windows\system32\KERNEL32.DLL)
+KERNELBASE.dll	A: 0x750C0000 - 0x75199000	(C:\Windows\system32\KERNELBASE.dll)
+SHELL32.dll	A: 0x75820000 - 0x76ACC000	(C:\Windows\system32\SHELL32.dll)
+USER32.dll	A: 0x76AD0000 - 0x76C25000	(C:\Windows\system32\USER32.dll)
+WSOCK32.dll	A: 0x73C10000 - 0x73C18000	(C:\Windows\SYSTEM32\WSOCK32.dll)
+WINMM.dll	A: 0x73BE0000 - 0x73C03000	(C:\Windows\SYSTEM32\WINMM.dll)
+msvcrt.dll	A: 0x77230000 - 0x772F3000	(C:\Windows\system32\msvcrt.dll)
+combase.dll	A: 0x754D0000 - 0x7564D000	(C:\Windows\SYSTEM32\combase.dll)
+SHLWAPI.dll	A: 0x756E0000 - 0x75725000	(C:\Windows\system32\SHLWAPI.dll)
+GDI32.dll	A: 0x770A0000 - 0x771B2000	(C:\Windows\system32\GDI32.dll)
+WS2_32.dll	A: 0x76F30000 - 0x76F80000	(C:\Windows\system32\WS2_32.dll)
+WINMMBASE.dll	A: 0x73AB0000 - 0x73AD3000	(C:\Windows\SYSTEM32\WINMMBASE.dll)
+RPCRT4.dll	A: 0x77300000 - 0x773D0000	(C:\Windows\system32\RPCRT4.dll)
+NSI.dll	A: 0x75310000 - 0x75317000	(C:\Windows\system32\NSI.dll)
+cfgmgr32.dll	A: 0x75040000 - 0x7507C000	(C:\Windows\SYSTEM32\cfgmgr32.dll)
+DEVOBJ.dll	A: 0x73F10000 - 0x73F31000	(C:\Windows\SYSTEM32\DEVOBJ.dll)
+IMM32.DLL	A: 0x75440000 - 0x75466000	(C:\Windows\system32\IMM32.DLL)
+MSCTF.dll	A: 0x76F80000 - 0x77092000	(C:\Windows\system32\MSCTF.dll)
+MSVCR100.dll	A: 0x57960000 - 0x57A1E000	(C:\Windows\SYSTEM32\MSVCR100.dll)
+mysql.DLL	A: 0x57240000 - 0x57314000	(F:\SA-MP\Gamemode\NGG Viet Hoa\plugins\mysql.DLL)
+LIBMYSQL.dll	A: 0x10000000 - 0x1023E000	(F:\SA-MP\Gamemode\NGG Viet Hoa\LIBMYSQL.dll)
+MSVCP110.dll	A: 0x59370000 - 0x593F5000	(F:\SA-MP\Gamemode\NGG Viet Hoa\MSVCP110.dll)
+MSVCR110.dll	A: 0x56700000 - 0x567D6000	(F:\SA-MP\Gamemode\NGG Viet Hoa\MSVCR110.dll)
+ADVAPI32.dll	A: 0x773D0000 - 0x7744C000	(C:\Windows\system32\ADVAPI32.dll)
+sechost.dll	A: 0x75730000 - 0x75771000	(C:\Windows\SYSTEM32\sechost.dll)
+napinsp.dll	A: 0x6BAF0000 - 0x6BB01000	(C:\Windows\system32\napinsp.dll)
+pnrpnsp.dll	A: 0x6B230000 - 0x6B246000	(C:\Windows\system32\pnrpnsp.dll)
+NLAapi.dll	A: 0x70C10000 - 0x70C24000	(C:\Windows\system32\NLAapi.dll)
+mswsock.dll	A: 0x74730000 - 0x7477B000	(C:\Windows\System32\mswsock.dll)
+DNSAPI.dll	A: 0x745A0000 - 0x7461E000	(C:\Windows\SYSTEM32\DNSAPI.dll)
+winrnr.dll	A: 0x6C590000 - 0x6C59A000	(C:\Windows\System32\winrnr.dll)
+rasadhlp.dll	A: 0x6AF00000 - 0x6AF08000	(C:\Windows\System32\rasadhlp.dll)
+sscanf.DLL	A: 0x00380000 - 0x0038C000	(F:\SA-MP\Gamemode\NGG Viet Hoa\plugins\sscanf.DLL)
+whirlpool.DLL	A: 0x003B0000 - 0x003BC000	(F:\SA-MP\Gamemode\NGG Viet Hoa\plugins\whirlpool.DLL)
+urlmon.dll	A: 0x6FDB0000 - 0x6FEFA000	(C:\Windows\SYSTEM32\urlmon.dll)
+MSVCR90.dll	A: 0x61750000 - 0x617F3000	(C:\Windows\WinSxS\x86_microsoft.vc90.crt_1fc8b3b9a1e18e3b_9.0.30729.8387_none_5094ca96bcb6b2bb\MSVCR90.dll)
+iertutil.dll	A: 0x6FAD0000 - 0x6FD02000	(C:\Windows\SYSTEM32\iertutil.dll)
+WININET.dll	A: 0x6F5E0000 - 0x6F7B3000	(C:\Windows\SYSTEM32\WININET.dll)
+USERENV.dll	A: 0x74550000 - 0x7456B000	(C:\Windows\SYSTEM32\USERENV.dll)
+profapi.dll	A: 0x74DA0000 - 0x74DAF000	(C:\Windows\SYSTEM32\profapi.dll)
+uxtheme.dll	A: 0x73E20000 - 0x73F0E000	(C:\Windows\system32\uxtheme.dll)
+dwmapi.dll	A: 0x736C0000 - 0x736DA000	(C:\Windows\system32\dwmapi.dll)
+shcore.dll	A: 0x75650000 - 0x756DB000	(C:\Windows\SYSTEM32\shcore.dll)
+Secur32.dll	A: 0x6F8B0000 - 0x6F8BA000	(C:\Windows\SYSTEM32\Secur32.dll)
+SSPICLI.DLL	A: 0x74BD0000 - 0x74BF4000	(C:\Windows\SYSTEM32\SSPICLI.DLL)
+ondemandconnroutehelper.dll	A: 0x69040000 - 0x6904A000	(C:\Windows\SYSTEM32\ondemandconnroutehelper.dll)
+kernel.appcore.dll	A: 0x73F50000 - 0x73F59000	(C:\Windows\SYSTEM32\kernel.appcore.dll)
+winhttp.dll	A: 0x6BDA0000 - 0x6BE3F000	(C:\Windows\SYSTEM32\winhttp.dll)
+IPHLPAPI.DLL	A: 0x707E0000 - 0x70800000	(C:\Windows\SYSTEM32\IPHLPAPI.DLL)
+WINNSI.DLL	A: 0x707B0000 - 0x707B8000	(C:\Windows\SYSTEM32\WINNSI.DLL)
+OLEAUT32.dll	A: 0x75780000 - 0x75815000	(C:\Windows\system32\OLEAUT32.dll)
+Comctl32.dll	A: 0x73C50000 - 0x73CD9000	(C:\Windows\WinSxS\x86_microsoft.windows.common-controls_6595b64144ccf1df_5.82.9600.17415_none_7c5769eaaa0aa358\Comctl32.dll)
+
+--------------------------
+SA-MP Server: 0.3.7-R2
+
+Exception At Address: 0x00401696 Module: (samp-server.exe)
+
+Registers:
+EAX: 0x0171FEE8	EBX: 0x016945A2	ECX: 0x00000000	EDX: 0x004E7136
+ESI: 0x0171FEE8	EDI: 0x003FABA0	EBP: 0x7641BA46	ESP: 0x0012FD98
+EFLAGS: 0x00010206
+
+Stack:
++0000: 0x00401726   0x0171FEE8   0x0012FDB4   0x003FABA0
++0010: 0x0171FEE8   0x7641BA46   0x016945A2   0x7265746C
++0020: 0x69726353   0x6E497470   0x6F007469   0x00746E69
++0030: 0x00746E69   0x7641BCCC   0x0046CD1E   0x016ED248
++0040: 0x0046F41E   0x0171FEE8   0x004B5FBC   0x0012FDF0
++0050: 0x016945A0   0x00000000   0x0044F01C   0x0100007F
++0060: 0x0048E7ED   0x00000000   0x004E712C   0x0000F564
++0070: 0x00000000   0x003FABA0   0x016945A0   0x00491086
++0080: 0x016945A0   0x7641BA90   0x003FABA0   0x0049125C
++0090: 0x7641BCCC   0x00000000   0x3D5C24B0   0x0048D4DB
++00A0: 0x00000000   0x00001DB1   0x0012FF88   0x7FFD4000
++00B0: 0x00004000   0x00010101   0x00000045   0x00001E61
++00C0: 0x00000078   0x00000B9C   0x003FABA0   0x656D6167
++00D0: 0x65646F6D   0x00003531   0x004C4020   0x004C401C
++00E0: 0x7FFD4000   0x004AB4A0   0x0012FE70   0x0012FF78
++00F0: 0x0012FF78   0x0049D208   0x004BA2F8   0xFFFFFFFF
++0100: 0x0049B4A1   0x0049B4B1   0x004AB4A0   0x0012FF78
++0110: 0x004AB0E1   0xFFFFFFFF   0x0049CCA6   0x00000001
++0120: 0x003F1410   0x003F1438   0x00000094   0x00000006
++0130: 0x00000001   0x00001DB1   0x00000002   0x76726553
+
+--------------------------
+
+Loaded Modules:
+samp-server.exe	A: 0x00400000 - 0x00520000	(D:\NGG\samp-server.exe)
+ntdll.dll	A: 0x77AE0000 - 0x77C1C000	(C:\Windows\SYSTEM32\ntdll.dll)
+kernel32.dll	A: 0x763D0000 - 0x764A4000	(C:\Windows\system32\kernel32.dll)
+KERNELBASE.dll	A: 0x75CE0000 - 0x75D2A000	(C:\Windows\system32\KERNELBASE.dll)
+SHELL32.dll	A: 0x76A70000 - 0x776BA000	(C:\Windows\system32\SHELL32.dll)
+msvcrt.dll	A: 0x761B0000 - 0x7625C000	(C:\Windows\system32\msvcrt.dll)
+SHLWAPI.dll	A: 0x76540000 - 0x76597000	(C:\Windows\system32\SHLWAPI.dll)
+GDI32.dll	A: 0x76920000 - 0x7696E000	(C:\Windows\system32\GDI32.dll)
+USER32.dll	A: 0x77C40000 - 0x77D09000	(C:\Windows\system32\USER32.dll)
+LPK.dll	A: 0x75FC0000 - 0x75FCA000	(C:\Windows\system32\LPK.dll)
+USP10.dll	A: 0x76720000 - 0x767BD000	(C:\Windows\system32\USP10.dll)
+WSOCK32.dll	A: 0x69770000 - 0x69777000	(C:\Windows\system32\WSOCK32.dll)
+WS2_32.dll	A: 0x75F30000 - 0x75F65000	(C:\Windows\system32\WS2_32.dll)
+RPCRT4.dll	A: 0x75FD0000 - 0x76071000	(C:\Windows\system32\RPCRT4.dll)
+NSI.dll	A: 0x77C20000 - 0x77C26000	(C:\Windows\system32\NSI.dll)
+WINMM.dll	A: 0x71040000 - 0x71072000	(C:\Windows\system32\WINMM.dll)
+IMM32.DLL	A: 0x76260000 - 0x7627F000	(C:\Windows\system32\IMM32.DLL)
+MSCTF.dll	A: 0x76080000 - 0x7614C000	(C:\Windows\system32\MSCTF.dll)
+streamer.DLL	A: 0x6E510000 - 0x6E54E000	(D:\NGG\plugins\streamer.DLL)
+MSVCP100.dll	A: 0x6E6A0000 - 0x6E709000	(D:\NGG\MSVCP100.dll)
+MSVCR100.dll	A: 0x6DE50000 - 0x6DF0F000	(D:\NGG\MSVCR100.dll)
+mysql.DLL	A: 0x6DCD0000 - 0x6DDA4000	(D:\NGG\plugins\mysql.DLL)
+LIBMYSQL.dll	A: 0x10000000 - 0x1023E000	(D:\NGG\LIBMYSQL.dll)
+ADVAPI32.dll	A: 0x76280000 - 0x76320000	(C:\Windows\system32\ADVAPI32.dll)
+sechost.dll	A: 0x763B0000 - 0x763C9000	(C:\Windows\SYSTEM32\sechost.dll)
+MSVCP110.dll	A: 0x6DC40000 - 0x6DCC5000	(D:\NGG\MSVCP110.dll)
+MSVCR110.dll	A: 0x6D4D0000 - 0x6D5A6000	(D:\NGG\MSVCR110.dll)
+NLAapi.dll	A: 0x740E0000 - 0x740F0000	(C:\Windows\system32\NLAapi.dll)
+napinsp.dll	A: 0x6BA20000 - 0x6BA30000	(C:\Windows\system32\napinsp.dll)
+pnrpnsp.dll	A: 0x6B950000 - 0x6B962000	(C:\Windows\system32\pnrpnsp.dll)
+mswsock.dll	A: 0x75670000 - 0x756AC000	(C:\Windows\System32\mswsock.dll)
+DNSAPI.dll	A: 0x75530000 - 0x75574000	(C:\Windows\system32\DNSAPI.dll)
+winrnr.dll	A: 0x6B940000 - 0x6B948000	(C:\Windows\System32\winrnr.dll)
+rasadhlp.dll	A: 0x71F30000 - 0x71F36000	(C:\Windows\system32\rasadhlp.dll)
+sscanf.DLL	A: 0x00640000 - 0x0064C000	(D:\NGG\plugins\sscanf.DLL)
+whirlpool.DLL	A: 0x00660000 - 0x0066C000	(D:\NGG\plugins\whirlpool.DLL)
+urlmon.dll	A: 0x765D0000 - 0x76706000	(C:\Windows\system32\urlmon.dll)
+WININET.dll	A: 0x76970000 - 0x76A65000	(C:\Windows\system32\WININET.dll)
+iertutil.dll	A: 0x776C0000 - 0x778BB000	(C:\Windows\system32\iertutil.dll)
+OLEAUT32.dll	A: 0x76320000 - 0x763AF000	(C:\Windows\system32\OLEAUT32.dll)
+CRYPT32.dll	A: 0x75D30000 - 0x75E4D000	(C:\Windows\system32\CRYPT32.dll)
+MSASN1.dll	A: 0x75CA0000 - 0x75CAC000	(C:\Windows\system32\MSASN1.dll)
+MSVCR90.dll	A: 0x70560000 - 0x70603000	(C:\Windows\WinSxS\x86_microsoft.vc90.crt_1fc8b3b9a1e18e3b_9.0.30729.4974_none_50940634bcb759cb\MSVCR90.dll)
+ntmarta.dll	A: 0x74690000 - 0x746B1000	(C:\Windows\system32\ntmarta.dll)
+WLDAP32.dll	A: 0x75F70000 - 0x75FB5000	(C:\Windows\system32\WLDAP32.dll)
+VERSION.dll	A: 0x75130000 - 0x75139000	(C:\Windows\system32\VERSION.dll)
+uxtheme.dll	A: 0x74A20000 - 0x74A60000	(C:\Windows\system32\uxtheme.dll)
+bdcam.dll	A: 0x663B0000 - 0x6648E000	(C:\Program Files\Bandicam\bdcam.dll)
+comctl32.dll	A: 0x74BA0000 - 0x74D3E000	(C:\Windows\WinSxS\x86_microsoft.windows.common-controls_6595b64144ccf1df_6.0.7601.17514_none_41e6975e2bd6f2b2\comctl32.dll)
+SspiCli.dll	A: 0x75B10000 - 0x75B2B000	(C:\Windows\system32\SspiCli.dll)
+profapi.dll	A: 0x75C30000 - 0x75C3B000	(C:\Windows\system32\profapi.dll)
+iphlpapi.DLL	A: 0x73E40000 - 0x73E5C000	(C:\Windows\system32\iphlpapi.DLL)
+WINNSI.DLL	A: 0x73E30000 - 0x73E37000	(C:\Windows\system32\WINNSI.DLL)
+RASAPI32.dll	A: 0x74120000 - 0x74172000	(C:\Windows\system32\RASAPI32.dll)
+rasman.dll	A: 0x74100000 - 0x74115000	(C:\Windows\system32\rasman.dll)
+rtutils.dll	A: 0x740F0000 - 0x740FD000	(C:\Windows\system32\rtutils.dll)
+sensapi.dll	A: 0x69540000 - 0x69546000	(C:\Windows\system32\sensapi.dll)
+CRYPTBASE.dll	A: 0x75B80000 - 0x75B8C000	(C:\Windows\system32\CRYPTBASE.dll)
+wshtcpip.dll	A: 0x751C0000 - 0x751C5000	(C:\Windows\System32\wshtcpip.dll)
+Normaliz.dll	A: 0x77C30000 - 0x77C33000	(C:\Windows\system32\Normaliz.dll)
+wship6.dll	A: 0x75660000 - 0x75666000	(C:\Windows\System32\wship6.dll)
+CLBCatQ.DLL	A: 0x764B0000 - 0x76533000	(C:\Windows\system32\CLBCatQ.DLL)
+netprofm.dll	A: 0x70AD0000 - 0x70B2A000	(C:\Windows\System32\netprofm.dll)
+CRYPTSP.dll	A: 0x756B0000 - 0x756C6000	(C:\Windows\system32\CRYPTSP.dll)
+RpcRtRemote.dll	A: 0x75C20000 - 0x75C2E000	(C:\Windows\system32\RpcRtRemote.dll)
+npmproxy.dll	A: 0x72BE0000 - 0x72BE8000	(C:\Windows\System32\npmproxy.dll)
+
+--------------------------
+SA-MP Server: 0.3.7-R2
+
+Exception At Address: 0x004022C8 Module: (samp-server.exe)
+
+Registers:
+EAX: 0xFEC3F1A0	EBX: 0x0000EAB1	ECX: 0xC41A1EE0	EDX: 0x05D90E5C
+ESI: 0x05D90E5C	EDI: 0x0169DBD0	EBP: 0x053ECEF0	ESP: 0x0012FC94
+EFLAGS: 0x00010282
+
+Stack:
++0000: 0x00000007   0x0169DBD0   0x0169DC38   0x0321E848
++0010: 0x0000EAB1   0x0000436C   0x0000437C   0x000043A8
++0020: 0x000003AC   0x0000439C   0x000003AC   0x04BD03A8
++0030: 0x05D90E5C   0x00000000   0x04BD0020   0x011C0AB4
++0040: 0x0046A958   0x0169DBD0   0x0012FCF4   0x00000001
++0050: 0x01671C7B   0x0138ABC0   0xFFFFFFFF   0x00000007
++0060: 0x00000001   0x746C6966   0x63737265   0x74706972
++0070: 0x6E692F73   0x69726574   0x612E726F   0x6D00786D
++0080: 0x00000078   0x00000000   0x00000000   0x00000000
++0090: 0x00000000   0x00000000   0x00000000   0x00000000
++00A0: 0x00000000   0x00000000   0x00000000   0x00000000
++00B0: 0x00000000   0x00000000   0x00000000   0x00000000
++00C0: 0x00000000   0x00000000   0x00000000   0x00000000
++00D0: 0x00000000   0x00000000   0x00000000   0x00000000
++00E0: 0x00000000   0x00000000   0x00000000   0x00000000
++00F0: 0x00000000   0x00000000   0x00000000   0x00000000
++0100: 0x00000000   0x00000000   0x00000000   0x00000000
++0110: 0x0012FDF0   0x0049EEF9   0x00000000   0x004B0340
++0120: 0x00000007   0x00000007   0x0138ABC0   0x01671C72
++0130: 0x0049BA39   0x013807D0   0x00000001   0x00000001
+
+--------------------------
+
+Loaded Modules:
+samp-server.exe	A: 0x00400000 - 0x00520000	(D:\LS-RP\samp-server.exe)
+ntdll.dll	A: 0x76E20000 - 0x76F5C000	(C:\Windows\SYSTEM32\ntdll.dll)
+kernel32.dll	A: 0x758E0000 - 0x759B4000	(C:\Windows\system32\kernel32.dll)
+KERNELBASE.dll	A: 0x75020000 - 0x7506A000	(C:\Windows\system32\KERNELBASE.dll)
+SHELL32.dll	A: 0x75EE0000 - 0x76B2A000	(C:\Windows\system32\SHELL32.dll)
+msvcrt.dll	A: 0x76FA0000 - 0x7704C000	(C:\Windows\system32\msvcrt.dll)
+SHLWAPI.dll	A: 0x75E70000 - 0x75EC7000	(C:\Windows\system32\SHLWAPI.dll)
+GDI32.dll	A: 0x75320000 - 0x7536E000	(C:\Windows\system32\GDI32.dll)
+USER32.dll	A: 0x75410000 - 0x754D9000	(C:\Windows\system32\USER32.dll)
+LPK.dll	A: 0x75840000 - 0x7584A000	(C:\Windows\system32\LPK.dll)
+USP10.dll	A: 0x75370000 - 0x7540D000	(C:\Windows\system32\USP10.dll)
+WSOCK32.dll	A: 0x6A5B0000 - 0x6A5B7000	(C:\Windows\system32\WSOCK32.dll)
+WS2_32.dll	A: 0x75580000 - 0x755B5000	(C:\Windows\system32\WS2_32.dll)
+RPCRT4.dll	A: 0x75270000 - 0x75311000	(C:\Windows\system32\RPCRT4.dll)
+NSI.dll	A: 0x76F90000 - 0x76F96000	(C:\Windows\system32\NSI.dll)
+WINMM.dll	A: 0x70140000 - 0x70172000	(C:\Windows\system32\WINMM.dll)
+IMM32.DLL	A: 0x75560000 - 0x7557F000	(C:\Windows\system32\IMM32.DLL)
+MSCTF.dll	A: 0x75760000 - 0x7582C000	(C:\Windows\system32\MSCTF.dll)
+streamer.DLL	A: 0x6CBD0000 - 0x6CC0E000	(D:\LS-RP\plugins\streamer.DLL)
+MSVCP100.dll	A: 0x69730000 - 0x69799000	(D:\LS-RP\MSVCP100.dll)
+MSVCR100.dll	A: 0x694D0000 - 0x6958F000	(D:\LS-RP\MSVCR100.dll)
+mysql.DLL	A: 0x693F0000 - 0x694C4000	(D:\LS-RP\plugins\mysql.DLL)
+LIBMYSQL.dll	A: 0x10000000 - 0x1023E000	(D:\LS-RP\LIBMYSQL.dll)
+ADVAPI32.dll	A: 0x75C90000 - 0x75D30000	(C:\Windows\system32\ADVAPI32.dll)
+sechost.dll	A: 0x75540000 - 0x75559000	(C:\Windows\SYSTEM32\sechost.dll)
+MSVCP110.dll	A: 0x64F00000 - 0x64F85000	(D:\LS-RP\MSVCP110.dll)
+MSVCR110.dll	A: 0x64B80000 - 0x64C56000	(D:\LS-RP\MSVCR110.dll)
+NLAapi.dll	A: 0x73D30000 - 0x73D40000	(C:\Windows\system32\NLAapi.dll)
+napinsp.dll	A: 0x6F8A0000 - 0x6F8B0000	(C:\Windows\system32\napinsp.dll)
+pnrpnsp.dll	A: 0x6F880000 - 0x6F892000	(C:\Windows\system32\pnrpnsp.dll)
+mswsock.dll	A: 0x749B0000 - 0x749EC000	(C:\Windows\System32\mswsock.dll)
+DNSAPI.dll	A: 0x74870000 - 0x748B4000	(C:\Windows\system32\DNSAPI.dll)
+winrnr.dll	A: 0x6F630000 - 0x6F638000	(C:\Windows\System32\winrnr.dll)
+rasadhlp.dll	A: 0x711D0000 - 0x711D6000	(C:\Windows\system32\rasadhlp.dll)
+sscanf.DLL	A: 0x00240000 - 0x0024C000	(D:\LS-RP\plugins\sscanf.DLL)
+whirlpool.DLL	A: 0x00260000 - 0x0026C000	(D:\LS-RP\plugins\whirlpool.DLL)
+urlmon.dll	A: 0x75D30000 - 0x75E66000	(C:\Windows\system32\urlmon.dll)
+WININET.dll	A: 0x76BC0000 - 0x76CB5000	(C:\Windows\system32\WININET.dll)
+iertutil.dll	A: 0x75A90000 - 0x75C8B000	(C:\Windows\system32\iertutil.dll)
+OLEAUT32.dll	A: 0x76B30000 - 0x76BBF000	(C:\Windows\system32\OLEAUT32.dll)
+CRYPT32.dll	A: 0x75090000 - 0x751AD000	(C:\Windows\system32\CRYPT32.dll)
+MSASN1.dll	A: 0x74FE0000 - 0x74FEC000	(C:\Windows\system32\MSASN1.dll)
+MSVCR90.dll	A: 0x6FAC0000 - 0x6FB63000	(C:\Windows\WinSxS\x86_microsoft.vc90.crt_1fc8b3b9a1e18e3b_9.0.30729.4974_none_50940634bcb759cb\MSVCR90.dll)
+ntmarta.dll	A: 0x73C50000 - 0x73C71000	(C:\Windows\system32\ntmarta.dll)
+WLDAP32.dll	A: 0x759C0000 - 0x75A05000	(C:\Windows\system32\WLDAP32.dll)
+VERSION.dll	A: 0x74470000 - 0x74479000	(C:\Windows\system32\VERSION.dll)
+uxtheme.dll	A: 0x73C10000 - 0x73C50000	(C:\Windows\system32\uxtheme.dll)
+bdcam.dll	A: 0x644D0000 - 0x645AE000	(C:\Program Files\Bandicam\bdcam.dll)
+dwmapi.dll	A: 0x73D70000 - 0x73D83000	(C:\Windows\system32\dwmapi.dll)
+comctl32.dll	A: 0x73F00000 - 0x7409E000	(C:\Windows\WinSxS\x86_microsoft.windows.common-controls_6595b64144ccf1df_6.0.7601.17514_none_41e6975e2bd6f2b2\comctl32.dll)
+SspiCli.dll	A: 0x74E40000 - 0x74E5B000	(C:\Windows\system32\SspiCli.dll)
+profapi.dll	A: 0x74F70000 - 0x74F7B000	(C:\Windows\system32\profapi.dll)
+iphlpapi.DLL	A: 0x73000000 - 0x7301C000	(C:\Windows\system32\iphlpapi.DLL)
+WINNSI.DLL	A: 0x733B0000 - 0x733B7000	(C:\Windows\system32\WINNSI.DLL)
+RASAPI32.dll	A: 0x73400000 - 0x73452000	(C:\Windows\system32\RASAPI32.dll)
+rasman.dll	A: 0x731C0000 - 0x731D5000	(C:\Windows\system32\rasman.dll)
+rtutils.dll	A: 0x733D0000 - 0x733DD000	(C:\Windows\system32\rtutils.dll)
+sensapi.dll	A: 0x63F30000 - 0x63F36000	(C:\Windows\system32\sensapi.dll)
+CRYPTBASE.dll	A: 0x74EC0000 - 0x74ECC000	(C:\Windows\system32\CRYPTBASE.dll)
+wshtcpip.dll	A: 0x74500000 - 0x74505000	(C:\Windows\System32\wshtcpip.dll)
+Normaliz.dll	A: 0x75ED0000 - 0x75ED3000	(C:\Windows\system32\Normaliz.dll)
+wship6.dll	A: 0x749A0000 - 0x749A6000	(C:\Windows\System32\wship6.dll)
+
+--------------------------
+SA-MP Server: 0.3.7-R2
+
+Exception At Address: 0x004022C8 Module: (samp-server.exe)
+
+Registers:
+EAX: 0xFEC3F1A0	EBX: 0x0000EAB1	ECX: 0xC41A1EE0	EDX: 0x05CC0E5C
+ESI: 0x05CC0E5C	EDI: 0x0169DBD0	EBP: 0x0531CEF0	ESP: 0x0012FC94
+EFLAGS: 0x00010282
+
+Stack:
++0000: 0x00000007   0x0169DBD0   0x0169DC38   0x030AE848
++0010: 0x0000EAB1   0x0000436C   0x0000437C   0x000043A8
++0020: 0x000003AC   0x0000439C   0x000003AC   0x04B003A8
++0030: 0x05CC0E5C   0x00000000   0x04B00020   0x011C0AB4
++0040: 0x0046A958   0x0169DBD0   0x0012FCF4   0x00000001
++0050: 0x01671C7B   0x0138ABC0   0xFFFFFFFF   0x00000007
++0060: 0x00000001   0x746C6966   0x63737265   0x74706972
++0070: 0x6E692F73   0x69726574   0x612E726F   0x6D00786D
++0080: 0x00000078   0x00000000   0x00000000   0x00000000
++0090: 0x00000000   0x00000000   0x00000000   0x00000000
++00A0: 0x00000000   0x00000000   0x00000000   0x00000000
++00B0: 0x00000000   0x00000000   0x00000000   0x00000000
++00C0: 0x00000000   0x00000000   0x00000000   0x00000000
++00D0: 0x00000000   0x00000000   0x00000000   0x00000000
++00E0: 0x00000000   0x00000000   0x00000000   0x00000000
++00F0: 0x00000000   0x00000000   0x00000000   0x00000000
++0100: 0x00000000   0x00000000   0x00000000   0x00000000
++0110: 0x0012FDF0   0x0049EEF9   0x00000000   0x004B0340
++0120: 0x00000007   0x00000007   0x0138ABC0   0x01671C72
++0130: 0x0049BA39   0x013807D0   0x00000001   0x00000001
+
+--------------------------
+
+Loaded Modules:
+samp-server.exe	A: 0x00400000 - 0x00520000	(D:\LS-RP\samp-server.exe)
+ntdll.dll	A: 0x76E20000 - 0x76F5C000	(C:\Windows\SYSTEM32\ntdll.dll)
+kernel32.dll	A: 0x758E0000 - 0x759B4000	(C:\Windows\system32\kernel32.dll)
+KERNELBASE.dll	A: 0x75020000 - 0x7506A000	(C:\Windows\system32\KERNELBASE.dll)
+SHELL32.dll	A: 0x75EE0000 - 0x76B2A000	(C:\Windows\system32\SHELL32.dll)
+msvcrt.dll	A: 0x76FA0000 - 0x7704C000	(C:\Windows\system32\msvcrt.dll)
+SHLWAPI.dll	A: 0x75E70000 - 0x75EC7000	(C:\Windows\system32\SHLWAPI.dll)
+GDI32.dll	A: 0x75320000 - 0x7536E000	(C:\Windows\system32\GDI32.dll)
+USER32.dll	A: 0x75410000 - 0x754D9000	(C:\Windows\system32\USER32.dll)
+LPK.dll	A: 0x75840000 - 0x7584A000	(C:\Windows\system32\LPK.dll)
+USP10.dll	A: 0x75370000 - 0x7540D000	(C:\Windows\system32\USP10.dll)
+WSOCK32.dll	A: 0x6A5B0000 - 0x6A5B7000	(C:\Windows\system32\WSOCK32.dll)
+WS2_32.dll	A: 0x75580000 - 0x755B5000	(C:\Windows\system32\WS2_32.dll)
+RPCRT4.dll	A: 0x75270000 - 0x75311000	(C:\Windows\system32\RPCRT4.dll)
+NSI.dll	A: 0x76F90000 - 0x76F96000	(C:\Windows\system32\NSI.dll)
+WINMM.dll	A: 0x70140000 - 0x70172000	(C:\Windows\system32\WINMM.dll)
+IMM32.DLL	A: 0x75560000 - 0x7557F000	(C:\Windows\system32\IMM32.DLL)
+MSCTF.dll	A: 0x75760000 - 0x7582C000	(C:\Windows\system32\MSCTF.dll)
+streamer.DLL	A: 0x6C430000 - 0x6C46E000	(D:\LS-RP\plugins\streamer.DLL)
+MSVCP100.dll	A: 0x69520000 - 0x69589000	(D:\LS-RP\MSVCP100.dll)
+MSVCR100.dll	A: 0x69460000 - 0x6951F000	(D:\LS-RP\MSVCR100.dll)
+mysql.DLL	A: 0x64EB0000 - 0x64F84000	(D:\LS-RP\plugins\mysql.DLL)
+LIBMYSQL.dll	A: 0x10000000 - 0x1023E000	(D:\LS-RP\LIBMYSQL.dll)
+ADVAPI32.dll	A: 0x75C90000 - 0x75D30000	(C:\Windows\system32\ADVAPI32.dll)
+sechost.dll	A: 0x75540000 - 0x75559000	(C:\Windows\SYSTEM32\sechost.dll)
+MSVCP110.dll	A: 0x69710000 - 0x69795000	(D:\LS-RP\MSVCP110.dll)
+MSVCR110.dll	A: 0x64AA0000 - 0x64B76000	(D:\LS-RP\MSVCR110.dll)
+NLAapi.dll	A: 0x73D30000 - 0x73D40000	(C:\Windows\system32\NLAapi.dll)
+napinsp.dll	A: 0x6F8A0000 - 0x6F8B0000	(C:\Windows\system32\napinsp.dll)
+pnrpnsp.dll	A: 0x6F880000 - 0x6F892000	(C:\Windows\system32\pnrpnsp.dll)
+mswsock.dll	A: 0x749B0000 - 0x749EC000	(C:\Windows\System32\mswsock.dll)
+DNSAPI.dll	A: 0x74870000 - 0x748B4000	(C:\Windows\system32\DNSAPI.dll)
+winrnr.dll	A: 0x6F630000 - 0x6F638000	(C:\Windows\System32\winrnr.dll)
+rasadhlp.dll	A: 0x711D0000 - 0x711D6000	(C:\Windows\system32\rasadhlp.dll)
+sscanf.DLL	A: 0x00630000 - 0x0063C000	(D:\LS-RP\plugins\sscanf.DLL)
+whirlpool.DLL	A: 0x00650000 - 0x0065C000	(D:\LS-RP\plugins\whirlpool.DLL)
+urlmon.dll	A: 0x75D30000 - 0x75E66000	(C:\Windows\system32\urlmon.dll)
+WININET.dll	A: 0x76BC0000 - 0x76CB5000	(C:\Windows\system32\WININET.dll)
+iertutil.dll	A: 0x75A90000 - 0x75C8B000	(C:\Windows\system32\iertutil.dll)
+OLEAUT32.dll	A: 0x76B30000 - 0x76BBF000	(C:\Windows\system32\OLEAUT32.dll)
+CRYPT32.dll	A: 0x75090000 - 0x751AD000	(C:\Windows\system32\CRYPT32.dll)
+MSASN1.dll	A: 0x74FE0000 - 0x74FEC000	(C:\Windows\system32\MSASN1.dll)
+MSVCR90.dll	A: 0x6FAC0000 - 0x6FB63000	(C:\Windows\WinSxS\x86_microsoft.vc90.crt_1fc8b3b9a1e18e3b_9.0.30729.4974_none_50940634bcb759cb\MSVCR90.dll)
+ntmarta.dll	A: 0x73C50000 - 0x73C71000	(C:\Windows\system32\ntmarta.dll)
+WLDAP32.dll	A: 0x759C0000 - 0x75A05000	(C:\Windows\system32\WLDAP32.dll)
+VERSION.dll	A: 0x74470000 - 0x74479000	(C:\Windows\system32\VERSION.dll)
+uxtheme.dll	A: 0x73C10000 - 0x73C50000	(C:\Windows\system32\uxtheme.dll)
+bdcam.dll	A: 0x644D0000 - 0x645AE000	(C:\Program Files\Bandicam\bdcam.dll)
+dwmapi.dll	A: 0x73D70000 - 0x73D83000	(C:\Windows\system32\dwmapi.dll)
+comctl32.dll	A: 0x73F00000 - 0x7409E000	(C:\Windows\WinSxS\x86_microsoft.windows.common-controls_6595b64144ccf1df_6.0.7601.17514_none_41e6975e2bd6f2b2\comctl32.dll)
+SspiCli.dll	A: 0x74E40000 - 0x74E5B000	(C:\Windows\system32\SspiCli.dll)
+profapi.dll	A: 0x74F70000 - 0x74F7B000	(C:\Windows\system32\profapi.dll)
+iphlpapi.DLL	A: 0x73000000 - 0x7301C000	(C:\Windows\system32\iphlpapi.DLL)
+WINNSI.DLL	A: 0x733B0000 - 0x733B7000	(C:\Windows\system32\WINNSI.DLL)
+RASAPI32.dll	A: 0x73400000 - 0x73452000	(C:\Windows\system32\RASAPI32.dll)
+rasman.dll	A: 0x731C0000 - 0x731D5000	(C:\Windows\system32\rasman.dll)
+rtutils.dll	A: 0x733D0000 - 0x733DD000	(C:\Windows\system32\rtutils.dll)
+sensapi.dll	A: 0x63F30000 - 0x63F36000	(C:\Windows\system32\sensapi.dll)
+CRYPTBASE.dll	A: 0x74EC0000 - 0x74ECC000	(C:\Windows\system32\CRYPTBASE.dll)
+wshtcpip.dll	A: 0x74500000 - 0x74505000	(C:\Windows\System32\wshtcpip.dll)
+Normaliz.dll	A: 0x75ED0000 - 0x75ED3000	(C:\Windows\system32\Normaliz.dll)
+wship6.dll	A: 0x749A0000 - 0x749A6000	(C:\Windows\System32\wship6.dll)
+
+--------------------------
+SA-MP Server: 0.3.7-R2
+
+Exception At Address: 0x77186B0D Module: (ntdll.dll)
+
+Registers:
+EAX: 0x0AB79048	EBX: 0x0AB7F4D8	ECX: 0x00000000	EDX: 0x00000000
+ESI: 0x0AB79040	EDI: 0x01EC0000	EBP: 0x0AB6FCD0	ESP: 0x0AB6FCA8
+EFLAGS: 0x00010246
+
+Stack:
++0000: 0x01EC0000   0x0AB7F4D8   0x00000000   0x001C91C8
++0010: 0x00000000   0x7E00017F   0x00266BB8   0x00000000
++0020: 0x001C00C4   0x01EE0EA0   0x0AB6FDC8   0x77186287
++0030: 0x01EC0000   0x0AB7F4D8   0x0AB6FD98   0x00000000
++0040: 0x7C23E786   0x00000000   0x01EC0000   0x0AB7F4E0
++0050: 0x00250000   0x00000220   0x040C0508   0x0AB6FDF4
++0060: 0x77186594   0x00250138   0x77186570   0x7C23E7BA
++0070: 0x00000000   0x01EC0000   0x01EC0150   0x001C0000
++0080: 0x001C0150   0x701ADCFF   0x00260000   0x001C29D0
++0090: 0x0AB6FD6C   0x00257F88   0x00250150   0x00000207
++00A0: 0x00000003   0x00250150   0x00000003   0x753E69DC
++00B0: 0x00250150   0x02000002   0x00000001   0x44000044
++00C0: 0x00000044   0x2AE565C6   0x01EE0EA0   0x00000003
++00D0: 0x44000044   0x00000000   0x00000044   0x00000000
++00E0: 0xEB0001EA   0x00000044   0x00000000   0x0A209098
++00F0: 0x00000044   0x00000000   0x01000207   0x0025017C
++0100: 0x00000000   0x01010150   0x0AB6FCE8   0x0AB6F8A8
++0110: 0x0AB6FE2C   0x7714E0ED   0x018D0FD6   0x00000000
++0120: 0x0AB6FDE8   0x771865A6   0x0AB7F4D8   0x0AB7F4E0
++0130: 0x0AB7F4E0   0x1022D788   0x7FFD4000   0x0AB7F4D8
+
+--------------------------
+
+Loaded Modules:
+samp-server.exe	A: 0x00400000 - 0x00520000	(D:\LS-RP\samp-server.exe)
+ntdll.dll	A: 0x77130000 - 0x7726C000	(C:\Windows\SYSTEM32\ntdll.dll)
+kernel32.dll	A: 0x76D30000 - 0x76E04000	(C:\Windows\system32\kernel32.dll)
+KERNELBASE.dll	A: 0x753E0000 - 0x7542A000	(C:\Windows\system32\KERNELBASE.dll)
+SHELL32.dll	A: 0x75E10000 - 0x76A5A000	(C:\Windows\system32\SHELL32.dll)
+msvcrt.dll	A: 0x76C80000 - 0x76D2C000	(C:\Windows\system32\msvcrt.dll)
+SHLWAPI.dll	A: 0x76AF0000 - 0x76B47000	(C:\Windows\system32\SHLWAPI.dll)
+GDI32.dll	A: 0x77290000 - 0x772DE000	(C:\Windows\system32\GDI32.dll)
+USER32.dll	A: 0x75BE0000 - 0x75CA9000	(C:\Windows\system32\USER32.dll)
+LPK.dll	A: 0x77270000 - 0x7727A000	(C:\Windows\system32\LPK.dll)
+USP10.dll	A: 0x76BE0000 - 0x76C7D000	(C:\Windows\system32\USP10.dll)
+WSOCK32.dll	A: 0x65660000 - 0x65667000	(C:\Windows\system32\WSOCK32.dll)
+WS2_32.dll	A: 0x75860000 - 0x75895000	(C:\Windows\system32\WS2_32.dll)
+RPCRT4.dll	A: 0x76E10000 - 0x76EB1000	(C:\Windows\system32\RPCRT4.dll)
+NSI.dll	A: 0x772F0000 - 0x772F6000	(C:\Windows\system32\NSI.dll)
+WINMM.dll	A: 0x6DC60000 - 0x6DC92000	(C:\Windows\system32\WINMM.dll)
+IMM32.DLL	A: 0x75580000 - 0x7559F000	(C:\Windows\system32\IMM32.DLL)
+MSCTF.dll	A: 0x77060000 - 0x7712C000	(C:\Windows\system32\MSCTF.dll)
+streamer.DLL	A: 0x73650000 - 0x7368E000	(D:\LS-RP\plugins\streamer.DLL)
+MSVCP100.dll	A: 0x704F0000 - 0x70559000	(D:\LS-RP\MSVCP100.dll)
+MSVCR100.dll	A: 0x70360000 - 0x7041F000	(D:\LS-RP\MSVCR100.dll)
+mysql.DLL	A: 0x70280000 - 0x70354000	(D:\LS-RP\plugins\mysql.DLL)
+LIBMYSQL.dll	A: 0x10000000 - 0x1023E000	(D:\LS-RP\LIBMYSQL.dll)
+ADVAPI32.dll	A: 0x76FC0000 - 0x77060000	(C:\Windows\system32\ADVAPI32.dll)
+sechost.dll	A: 0x75790000 - 0x757A9000	(C:\Windows\SYSTEM32\sechost.dll)
+MSVCP110.dll	A: 0x72270000 - 0x722F5000	(D:\LS-RP\MSVCP110.dll)
+MSVCR110.dll	A: 0x701A0000 - 0x70276000	(D:\LS-RP\MSVCR110.dll)
+NLAapi.dll	A: 0x73900000 - 0x73910000	(C:\Windows\system32\NLAapi.dll)
+napinsp.dll	A: 0x6D910000 - 0x6D920000	(C:\Windows\system32\napinsp.dll)
+pnrpnsp.dll	A: 0x6D8F0000 - 0x6D902000	(C:\Windows\system32\pnrpnsp.dll)
+mswsock.dll	A: 0x74CC0000 - 0x74CFC000	(C:\Windows\System32\mswsock.dll)
+DNSAPI.dll	A: 0x74B80000 - 0x74BC4000	(C:\Windows\system32\DNSAPI.dll)
+winrnr.dll	A: 0x6D8E0000 - 0x6D8E8000	(C:\Windows\System32\winrnr.dll)
+rasadhlp.dll	A: 0x66820000 - 0x66826000	(C:\Windows\system32\rasadhlp.dll)
+sscanf.DLL	A: 0x00360000 - 0x0036C000	(D:\LS-RP\plugins\sscanf.DLL)
+whirlpool.DLL	A: 0x003C0000 - 0x003CC000	(D:\LS-RP\plugins\whirlpool.DLL)
+urlmon.dll	A: 0x758A0000 - 0x759D6000	(C:\Windows\system32\urlmon.dll)
+WININET.dll	A: 0x76EC0000 - 0x76FB5000	(C:\Windows\system32\WININET.dll)
+iertutil.dll	A: 0x759E0000 - 0x75BDB000	(C:\Windows\system32\iertutil.dll)
+OLEAUT32.dll	A: 0x76A60000 - 0x76AEF000	(C:\Windows\system32\OLEAUT32.dll)
+CRYPT32.dll	A: 0x75460000 - 0x7557D000	(C:\Windows\system32\CRYPT32.dll)
+MSASN1.dll	A: 0x752F0000 - 0x752FC000	(C:\Windows\system32\MSASN1.dll)
+MSVCR90.dll	A: 0x71030000 - 0x710D3000	(C:\Windows\WinSxS\x86_microsoft.vc90.crt_1fc8b3b9a1e18e3b_9.0.30729.4940_none_50916076bcb9a742\MSVCR90.dll)
+ntmarta.dll	A: 0x73E10000 - 0x73E31000	(C:\Windows\system32\ntmarta.dll)
+WLDAP32.dll	A: 0x755A0000 - 0x755E5000	(C:\Windows\system32\WLDAP32.dll)
+VERSION.dll	A: 0x74780000 - 0x74789000	(C:\Windows\system32\VERSION.dll)
+uxtheme.dll	A: 0x741A0000 - 0x741E0000	(C:\Windows\system32\uxtheme.dll)
+dwmapi.dll	A: 0x73B10000 - 0x73B23000	(C:\Windows\system32\dwmapi.dll)
+comctl32.dll	A: 0x74320000 - 0x744BE000	(C:\Windows\WinSxS\x86_microsoft.windows.common-controls_6595b64144ccf1df_6.0.7601.17514_none_41e6975e2bd6f2b2\comctl32.dll)
+SspiCli.dll	A: 0x75160000 - 0x7517B000	(C:\Windows\system32\SspiCli.dll)
+profapi.dll	A: 0x75280000 - 0x7528B000	(C:\Windows\system32\profapi.dll)
+iphlpapi.DLL	A: 0x733F0000 - 0x7340C000	(C:\Windows\system32\iphlpapi.DLL)
+WINNSI.DLL	A: 0x733E0000 - 0x733E7000	(C:\Windows\system32\WINNSI.DLL)
+RASAPI32.dll	A: 0x72300000 - 0x72352000	(C:\Windows\system32\RASAPI32.dll)
+rasman.dll	A: 0x73630000 - 0x73645000	(C:\Windows\system32\rasman.dll)
+rtutils.dll	A: 0x73790000 - 0x7379D000	(C:\Windows\system32\rtutils.dll)
+sensapi.dll	A: 0x6FBF0000 - 0x6FBF6000	(C:\Windows\system32\sensapi.dll)
+CRYPTBASE.dll	A: 0x751D0000 - 0x751DC000	(C:\Windows\system32\CRYPTBASE.dll)
+wshtcpip.dll	A: 0x74810000 - 0x74815000	(C:\Windows\System32\wshtcpip.dll)
+Normaliz.dll	A: 0x77280000 - 0x77283000	(C:\Windows\system32\Normaliz.dll)
+wship6.dll	A: 0x74CB0000 - 0x74CB6000	(C:\Windows\System32\wship6.dll)
+CRYPTSP.dll	A: 0x74D00000 - 0x74D16000	(C:\Windows\system32\CRYPTSP.dll)
+
+--------------------------
+SA-MP Server: 0.3.7-R2
+
+Exception At Address: 0x7779C3CB Module: (ntdll.dll)
+
+Registers:
+EAX: 0x2F559E56	EBX: 0x00000000	ECX: 0x01F10000	EDX: 0x00000003
+ESI: 0xFFFFFFF8	EDI: 0x01F10000	EBP: 0x0A99FBBC	ESP: 0x0A99FB80
+EFLAGS: 0x00010206
+
+Stack:
++0000: 0x01F10000   0x00021388   0x01F1012C   0x7779E66F
++0010: 0x01F10000   0x00000000   0x0ABA6428   0x00000000
++0020: 0xFC0103FE   0x777C5DD3   0x7D2B80E8   0x00001FE4
++0030: 0x00000000   0x01F10000   0x01F10150   0x0A99FCB4
++0040: 0x777CA4E3   0x0ABA6428   0x0ABA6428   0x000003FE
++0050: 0x00000000   0x7D2B8024   0x00000000   0x01F10000
++0060: 0x0ABA6430   0x0ABA8420   0x00000038   0x0000007F
++0070: 0x62001577   0x0000007F   0x00000300   0x01F10150
++0080: 0x01F10150   0x0ABA6430   0x01F10000   0x01F10150
++0090: 0x01F19DC8   0x0000007F   0x01F10150   0x00000103
++00A0: 0x00000000   0x0000007F   0x00000000   0x5D00A9F4
++00B0: 0x0AB82008   0x00000003   0x00000000   0x00000002
++00C0: 0x0000000C   0x0ABA8420   0x0ABA8420   0x0ABA841B
++00D0: 0x00000000   0x00000001   0x01F10000   0x01000002
++00E0: 0x0A99FBA8   0x0ABA6430   0x00000000   0x7778E0ED
++00F0: 0x00CE6928   0xFFFFFFFE   0x777C5DD3   0x777C5AE0
++0100: 0x00001FE4   0x000003FE   0x00000000   0x01008418
++0110: 0x00001FE4   0x00000000   0x01012DD6   0x0A99FBD4
++0120: 0x0A99F780   0x0A99FD18   0x7778E0ED   0x00CE6908
++0130: 0x00000000   0x0A99FCD4   0x777C65A6   0x0ABA6428
+
+--------------------------
+
+Loaded Modules:
+samp-server.exe	A: 0x00400000 - 0x00520000	(D:\LS-RP\samp-server.exe)
+ntdll.dll	A: 0x77770000 - 0x778AC000	(C:\Windows\SYSTEM32\ntdll.dll)
+kernel32.dll	A: 0x76E20000 - 0x76EF4000	(C:\Windows\system32\kernel32.dll)
+KERNELBASE.dll	A: 0x75B40000 - 0x75B8A000	(C:\Windows\system32\KERNELBASE.dll)
+SHELL32.dll	A: 0x75BC0000 - 0x7680A000	(C:\Windows\system32\SHELL32.dll)
+msvcrt.dll	A: 0x76940000 - 0x769EC000	(C:\Windows\system32\msvcrt.dll)
+SHLWAPI.dll	A: 0x768E0000 - 0x76937000	(C:\Windows\system32\SHLWAPI.dll)
+GDI32.dll	A: 0x77540000 - 0x7758E000	(C:\Windows\system32\GDI32.dll)
+USER32.dll	A: 0x76810000 - 0x768D9000	(C:\Windows\system32\USER32.dll)
+LPK.dll	A: 0x778B0000 - 0x778BA000	(C:\Windows\system32\LPK.dll)
+USP10.dll	A: 0x76C40000 - 0x76CDD000	(C:\Windows\system32\USP10.dll)
+WSOCK32.dll	A: 0x69980000 - 0x69987000	(C:\Windows\system32\WSOCK32.dll)
+WS2_32.dll	A: 0x76C00000 - 0x76C35000	(C:\Windows\system32\WS2_32.dll)
+RPCRT4.dll	A: 0x769F0000 - 0x76A91000	(C:\Windows\system32\RPCRT4.dll)
+NSI.dll	A: 0x77160000 - 0x77166000	(C:\Windows\system32\NSI.dll)
+WINMM.dll	A: 0x70AF0000 - 0x70B22000	(C:\Windows\system32\WINMM.dll)
+IMM32.DLL	A: 0x778F0000 - 0x7790F000	(C:\Windows\system32\IMM32.DLL)
+MSCTF.dll	A: 0x77470000 - 0x7753C000	(C:\Windows\system32\MSCTF.dll)
+streamer.DLL	A: 0x708E0000 - 0x7091E000	(D:\LS-RP\plugins\streamer.DLL)
+MSVCP100.dll	A: 0x705B0000 - 0x70619000	(D:\LS-RP\MSVCP100.dll)
+MSVCR100.dll	A: 0x70760000 - 0x7081F000	(D:\LS-RP\MSVCR100.dll)
+mysql.DLL	A: 0x704D0000 - 0x705A4000	(D:\LS-RP\plugins\mysql.DLL)
+LIBMYSQL.dll	A: 0x10000000 - 0x1023E000	(D:\LS-RP\LIBMYSQL.dll)
+ADVAPI32.dll	A: 0x776D0000 - 0x77770000	(C:\Windows\system32\ADVAPI32.dll)
+sechost.dll	A: 0x778D0000 - 0x778E9000	(C:\Windows\SYSTEM32\sechost.dll)
+MSVCP110.dll	A: 0x70170000 - 0x701F5000	(D:\LS-RP\MSVCP110.dll)
+MSVCR110.dll	A: 0x70090000 - 0x70166000	(D:\LS-RP\MSVCR110.dll)
+NLAapi.dll	A: 0x74140000 - 0x74150000	(C:\Windows\system32\NLAapi.dll)
+napinsp.dll	A: 0x67E50000 - 0x67E60000	(C:\Windows\system32\napinsp.dll)
+pnrpnsp.dll	A: 0x67E30000 - 0x67E42000	(C:\Windows\system32\pnrpnsp.dll)
+mswsock.dll	A: 0x75300000 - 0x7533C000	(C:\Windows\System32\mswsock.dll)
+DNSAPI.dll	A: 0x751C0000 - 0x75204000	(C:\Windows\system32\DNSAPI.dll)
+winrnr.dll	A: 0x67CA0000 - 0x67CA8000	(C:\Windows\System32\winrnr.dll)
+rasadhlp.dll	A: 0x726B0000 - 0x726B6000	(C:\Windows\system32\rasadhlp.dll)
+sscanf.DLL	A: 0x00630000 - 0x0063C000	(D:\LS-RP\plugins\sscanf.DLL)
+whirlpool.DLL	A: 0x00650000 - 0x0065C000	(D:\LS-RP\plugins\whirlpool.DLL)
+urlmon.dll	A: 0x77590000 - 0x776C6000	(C:\Windows\system32\urlmon.dll)
+WININET.dll	A: 0x77370000 - 0x77465000	(C:\Windows\system32\WININET.dll)
+iertutil.dll	A: 0x77170000 - 0x7736B000	(C:\Windows\system32\iertutil.dll)
+OLEAUT32.dll	A: 0x76D90000 - 0x76E1F000	(C:\Windows\system32\OLEAUT32.dll)
+CRYPT32.dll	A: 0x75A20000 - 0x75B3D000	(C:\Windows\system32\CRYPT32.dll)
+MSASN1.dll	A: 0x75930000 - 0x7593C000	(C:\Windows\system32\MSASN1.dll)
+MSVCR90.dll	A: 0x718B0000 - 0x71953000	(C:\Windows\WinSxS\x86_microsoft.vc90.crt_1fc8b3b9a1e18e3b_9.0.30729.4940_none_50916076bcb9a742\MSVCR90.dll)
+ntmarta.dll	A: 0x74160000 - 0x74181000	(C:\Windows\system32\ntmarta.dll)
+WLDAP32.dll	A: 0x76CE0000 - 0x76D25000	(C:\Windows\system32\WLDAP32.dll)
+VERSION.dll	A: 0x74DC0000 - 0x74DC9000	(C:\Windows\system32\VERSION.dll)
+uxtheme.dll	A: 0x74620000 - 0x74660000	(C:\Windows\system32\uxtheme.dll)
+dwmapi.dll	A: 0x742F0000 - 0x74303000	(C:\Windows\system32\dwmapi.dll)
+comctl32.dll	A: 0x74820000 - 0x749BE000	(C:\Windows\WinSxS\x86_microsoft.windows.common-controls_6595b64144ccf1df_6.0.7601.17514_none_41e6975e2bd6f2b2\comctl32.dll)
+SspiCli.dll	A: 0x757A0000 - 0x757BB000	(C:\Windows\system32\SspiCli.dll)
+profapi.dll	A: 0x758C0000 - 0x758CB000	(C:\Windows\system32\profapi.dll)
+iphlpapi.DLL	A: 0x73960000 - 0x7397C000	(C:\Windows\system32\iphlpapi.DLL)
+WINNSI.DLL	A: 0x73E90000 - 0x73E97000	(C:\Windows\system32\WINNSI.DLL)
+RASAPI32.dll	A: 0x739B0000 - 0x73A02000	(C:\Windows\system32\RASAPI32.dll)
+rasman.dll	A: 0x73990000 - 0x739A5000	(C:\Windows\system32\rasman.dll)
+rtutils.dll	A: 0x73980000 - 0x7398D000	(C:\Windows\system32\rtutils.dll)
+sensapi.dll	A: 0x67710000 - 0x67716000	(C:\Windows\system32\sensapi.dll)
+CRYPTBASE.dll	A: 0x75810000 - 0x7581C000	(C:\Windows\system32\CRYPTBASE.dll)
+wshtcpip.dll	A: 0x74E50000 - 0x74E55000	(C:\Windows\System32\wshtcpip.dll)
+Normaliz.dll	A: 0x77150000 - 0x77153000	(C:\Windows\system32\Normaliz.dll)
+wship6.dll	A: 0x752F0000 - 0x752F6000	(C:\Windows\System32\wship6.dll)
+CRYPTSP.dll	A: 0x75340000 - 0x75356000	(C:\Windows\system32\CRYPTSP.dll)
+
+--------------------------
+SA-MP Server: 0.3.7-R2
+
+Exception At Address: 0x777C6B0D Module: (ntdll.dll)
+
+Registers:
+EAX: 0x0AAC9048	EBX: 0x0AACF428	ECX: 0x00000000	EDX: 0x00000000
+ESI: 0x0AAC9040	EDI: 0x00580000	EBP: 0x0AABFCD0	ESP: 0x0AABFCA8
+EFLAGS: 0x00010246
+
+Stack:
++0000: 0x00580000   0x0AACF428   0x00000000   0x002B91C8
++0010: 0x00000000   0x7E00017F   0x006E6BB8   0x00000000
++0020: 0x002B00C4   0x02190EA0   0x0AABFDC8   0x777C6287
++0030: 0x00580000   0x0AACF428   0x0AABFD98   0x00000000
++0040: 0x7D186E64   0x00000000   0x00580000   0x0AACF430
++0050: 0x01DE0000   0x00000220   0x052F4450   0x0AABFDF4
++0060: 0x777C6594   0x01DE0138   0x777C6570   0x7D186E58
++0070: 0x00000000   0x00580000   0x00580150   0x002B0000
++0080: 0x002B0150   0x6FFDDCFF   0x006E0000   0x002B29D0
++0090: 0x0AABFD6C   0x01CC1C68   0x01DE0150   0x00000207
++00A0: 0x00000003   0x01DE0150   0x00000003   0x75B469DC
++00B0: 0x01DE0150   0x02000002   0x00000001   0x44000044
++00C0: 0x00000044   0x20AD4725   0x02190EA0   0x00000003
++00D0: 0x44000044   0x00000000   0x00000044   0x00000000
++00E0: 0xF90001F8   0x00000044   0x00000000   0x0A162028
++00F0: 0x00000044   0x00000000   0x01000207   0x01DE017C
++0100: 0x00000000   0x01010150   0x0AABFCE8   0x0AABF8A8
++0110: 0x0AABFE2C   0x7778E0ED   0x00CF8634   0x00000000
++0120: 0x0AABFDE8   0x777C65A6   0x0AACF428   0x0AACF430
++0130: 0x0AACF430   0x1022D788   0x7FFDF000   0x0AACF428
+
+--------------------------
+
+Loaded Modules:
+samp-server.exe	A: 0x00400000 - 0x00520000	(D:\LS-RP\samp-server.exe)
+ntdll.dll	A: 0x77770000 - 0x778AC000	(C:\Windows\SYSTEM32\ntdll.dll)
+kernel32.dll	A: 0x76E20000 - 0x76EF4000	(C:\Windows\system32\kernel32.dll)
+KERNELBASE.dll	A: 0x75B40000 - 0x75B8A000	(C:\Windows\system32\KERNELBASE.dll)
+SHELL32.dll	A: 0x75BC0000 - 0x7680A000	(C:\Windows\system32\SHELL32.dll)
+msvcrt.dll	A: 0x76940000 - 0x769EC000	(C:\Windows\system32\msvcrt.dll)
+SHLWAPI.dll	A: 0x768E0000 - 0x76937000	(C:\Windows\system32\SHLWAPI.dll)
+GDI32.dll	A: 0x77540000 - 0x7758E000	(C:\Windows\system32\GDI32.dll)
+USER32.dll	A: 0x76810000 - 0x768D9000	(C:\Windows\system32\USER32.dll)
+LPK.dll	A: 0x778B0000 - 0x778BA000	(C:\Windows\system32\LPK.dll)
+USP10.dll	A: 0x76C40000 - 0x76CDD000	(C:\Windows\system32\USP10.dll)
+WSOCK32.dll	A: 0x69980000 - 0x69987000	(C:\Windows\system32\WSOCK32.dll)
+WS2_32.dll	A: 0x76C00000 - 0x76C35000	(C:\Windows\system32\WS2_32.dll)
+RPCRT4.dll	A: 0x769F0000 - 0x76A91000	(C:\Windows\system32\RPCRT4.dll)
+NSI.dll	A: 0x77160000 - 0x77166000	(C:\Windows\system32\NSI.dll)
+WINMM.dll	A: 0x70AF0000 - 0x70B22000	(C:\Windows\system32\WINMM.dll)
+IMM32.DLL	A: 0x778F0000 - 0x7790F000	(C:\Windows\system32\IMM32.DLL)
+MSCTF.dll	A: 0x77470000 - 0x7753C000	(C:\Windows\system32\MSCTF.dll)
+streamer.DLL	A: 0x708E0000 - 0x7091E000	(D:\LS-RP\plugins\streamer.DLL)
+MSVCP100.dll	A: 0x707B0000 - 0x70819000	(D:\LS-RP\MSVCP100.dll)
+MSVCR100.dll	A: 0x70140000 - 0x701FF000	(D:\LS-RP\MSVCR100.dll)
+mysql.DLL	A: 0x70540000 - 0x70614000	(D:\LS-RP\plugins\mysql.DLL)
+LIBMYSQL.dll	A: 0x10000000 - 0x1023E000	(D:\LS-RP\LIBMYSQL.dll)
+ADVAPI32.dll	A: 0x776D0000 - 0x77770000	(C:\Windows\system32\ADVAPI32.dll)
+sechost.dll	A: 0x778D0000 - 0x778E9000	(C:\Windows\SYSTEM32\sechost.dll)
+MSVCP110.dll	A: 0x700B0000 - 0x70135000	(D:\LS-RP\MSVCP110.dll)
+MSVCR110.dll	A: 0x6FFD0000 - 0x700A6000	(D:\LS-RP\MSVCR110.dll)
+NLAapi.dll	A: 0x74140000 - 0x74150000	(C:\Windows\system32\NLAapi.dll)
+napinsp.dll	A: 0x67E50000 - 0x67E60000	(C:\Windows\system32\napinsp.dll)
+pnrpnsp.dll	A: 0x67E30000 - 0x67E42000	(C:\Windows\system32\pnrpnsp.dll)
+mswsock.dll	A: 0x75300000 - 0x7533C000	(C:\Windows\System32\mswsock.dll)
+DNSAPI.dll	A: 0x751C0000 - 0x75204000	(C:\Windows\system32\DNSAPI.dll)
+winrnr.dll	A: 0x67CA0000 - 0x67CA8000	(C:\Windows\System32\winrnr.dll)
+rasadhlp.dll	A: 0x726B0000 - 0x726B6000	(C:\Windows\system32\rasadhlp.dll)
+sscanf.DLL	A: 0x00540000 - 0x0054C000	(D:\LS-RP\plugins\sscanf.DLL)
+whirlpool.DLL	A: 0x00560000 - 0x0056C000	(D:\LS-RP\plugins\whirlpool.DLL)
+urlmon.dll	A: 0x77590000 - 0x776C6000	(C:\Windows\system32\urlmon.dll)
+WININET.dll	A: 0x77370000 - 0x77465000	(C:\Windows\system32\WININET.dll)
+iertutil.dll	A: 0x77170000 - 0x7736B000	(C:\Windows\system32\iertutil.dll)
+OLEAUT32.dll	A: 0x76D90000 - 0x76E1F000	(C:\Windows\system32\OLEAUT32.dll)
+CRYPT32.dll	A: 0x75A20000 - 0x75B3D000	(C:\Windows\system32\CRYPT32.dll)
+MSASN1.dll	A: 0x75930000 - 0x7593C000	(C:\Windows\system32\MSASN1.dll)
+MSVCR90.dll	A: 0x718B0000 - 0x71953000	(C:\Windows\WinSxS\x86_microsoft.vc90.crt_1fc8b3b9a1e18e3b_9.0.30729.4940_none_50916076bcb9a742\MSVCR90.dll)
+ntmarta.dll	A: 0x74160000 - 0x74181000	(C:\Windows\system32\ntmarta.dll)
+WLDAP32.dll	A: 0x76CE0000 - 0x76D25000	(C:\Windows\system32\WLDAP32.dll)
+VERSION.dll	A: 0x74DC0000 - 0x74DC9000	(C:\Windows\system32\VERSION.dll)
+uxtheme.dll	A: 0x74620000 - 0x74660000	(C:\Windows\system32\uxtheme.dll)
+dwmapi.dll	A: 0x742F0000 - 0x74303000	(C:\Windows\system32\dwmapi.dll)
+comctl32.dll	A: 0x74820000 - 0x749BE000	(C:\Windows\WinSxS\x86_microsoft.windows.common-controls_6595b64144ccf1df_6.0.7601.17514_none_41e6975e2bd6f2b2\comctl32.dll)
+SspiCli.dll	A: 0x757A0000 - 0x757BB000	(C:\Windows\system32\SspiCli.dll)
+profapi.dll	A: 0x758C0000 - 0x758CB000	(C:\Windows\system32\profapi.dll)
+iphlpapi.DLL	A: 0x73960000 - 0x7397C000	(C:\Windows\system32\iphlpapi.DLL)
+WINNSI.DLL	A: 0x73E90000 - 0x73E97000	(C:\Windows\system32\WINNSI.DLL)
+RASAPI32.dll	A: 0x739B0000 - 0x73A02000	(C:\Windows\system32\RASAPI32.dll)
+rasman.dll	A: 0x73990000 - 0x739A5000	(C:\Windows\system32\rasman.dll)
+rtutils.dll	A: 0x73980000 - 0x7398D000	(C:\Windows\system32\rtutils.dll)
+sensapi.dll	A: 0x67710000 - 0x67716000	(C:\Windows\system32\sensapi.dll)
+CRYPTBASE.dll	A: 0x75810000 - 0x7581C000	(C:\Windows\system32\CRYPTBASE.dll)
+wshtcpip.dll	A: 0x74E50000 - 0x74E55000	(C:\Windows\System32\wshtcpip.dll)
+Normaliz.dll	A: 0x77150000 - 0x77153000	(C:\Windows\system32\Normaliz.dll)
+wship6.dll	A: 0x752F0000 - 0x752F6000	(C:\Windows\System32\wship6.dll)
+CRYPTSP.dll	A: 0x75340000 - 0x75356000	(C:\Windows\system32\CRYPTSP.dll)
+
+--------------------------
+SA-MP Server: 0.3.DL-R1
+
+Exception At Address: 0x771A4AE7 Module: (ntdll.dll)
+
+Registers:
+EAX: 0x0283E5E8	EBX: 0x0283E5E0	ECX: 0x0283E880	EDX: 0x00000000
+ESI: 0x00000044	EDI: 0x02830000	EBP: 0x1033FCC0	ESP: 0x1033FB80
+EFLAGS: 0x00010293
+
+Stack:
++0000: 0x762B23C2   0x0283E5E0   0x02830000   0x0283E5E8
++0010: 0x1033FBA8   0x000001FF   0x21000021   0x100C2108
++0020: 0x05000005   0x771A4FA6   0xFF000BF4   0x04D8DC40
++0030: 0x00C60000   0x04D8DC48   0x0E01000F   0xFFFFF41A
++0040: 0x0000000E   0x771A4FA6   0x02000002   0x006FD9A0
++0050: 0xFA0003F9   0x006FD9A8   0x0000003F   0xFFFFF450
++0060: 0x09090101   0x00C70000   0x02000002   0x00006C6C
++0070: 0xCB0001CA   0x02830000   0x00000044   0x00000080
++0080: 0x0283451C   0xFFFFFC4B   0x00C76D70   0x762B2312
++0090: 0x00000044   0x00000001   0x0283E5E0   0x00C60000
++00A0: 0x00000044   0x00000001   0x00000000   0x00000080
++00B0: 0x00000008   0x028303A4   0x00000001   0x006B0000
++00C0: 0x04D8DC40   0x00000000   0x0088697C   0x00000001
++00D0: 0x00000000   0x0283E5E8   0x00000000   0x00C603A4
++00E0: 0x00000001   0x00000000   0x01010044   0x0000003B
++00F0: 0x0283D5E0   0x000000DA   0x88000088   0x02830E20
++0100: 0x00000000   0x00000000   0x00000000   0x00000000
++0110: 0x00000080   0x00000044   0x028344F8   0x028300C0
++0120: 0x01010062   0x00000044   0x113D2B62   0x1033F594
++0130: 0x1033FD40   0x771D2BD0   0x113D2B62   0x00000000
+
+--------------------------
+
+Loaded Modules:
+samp-server.exe	A: 0x00400000 - 0x0051F000	(C:\LS-RP\samp-server.exe)
+ntdll.dll	A: 0x77160000 - 0x772F0000	(F:\Windows\SYSTEM32\ntdll.dll)
+KERNEL32.DLL	A: 0x74AA0000 - 0x74B80000	(F:\Windows\System32\KERNEL32.DLL)
+KERNELBASE.dll	A: 0x74E70000 - 0x75054000	(F:\Windows\System32\KERNELBASE.dll)
+SHELL32.dll	A: 0x754B0000 - 0x767FA000	(F:\Windows\System32\SHELL32.dll)
+msvcrt.dll	A: 0x76FB0000 - 0x7706F000	(F:\Windows\System32\msvcrt.dll)
+cfgmgr32.dll	A: 0x749A0000 - 0x749D9000	(F:\Windows\System32\cfgmgr32.dll)
+ucrtbase.dll	A: 0x76E90000 - 0x76FAE000	(F:\Windows\System32\ucrtbase.dll)
+shcore.dll	A: 0x769A0000 - 0x76A28000	(F:\Windows\System32\shcore.dll)
+RPCRT4.dll	A: 0x74740000 - 0x74800000	(F:\Windows\System32\RPCRT4.dll)
+SspiCli.dll	A: 0x73A20000 - 0x73A40000	(F:\Windows\System32\SspiCli.dll)
+CRYPTBASE.dll	A: 0x73A10000 - 0x73A1A000	(F:\Windows\System32\CRYPTBASE.dll)
+bcryptPrimitives.dll	A: 0x74930000 - 0x74988000	(F:\Windows\System32\bcryptPrimitives.dll)
+sechost.dll	A: 0x751F0000 - 0x75234000	(F:\Windows\System32\sechost.dll)
+combase.dll	A: 0x74C00000 - 0x74E5C000	(F:\Windows\System32\combase.dll)
+windows.storage.dll	A: 0x73A40000 - 0x73FFA000	(F:\Windows\System32\windows.storage.dll)
+advapi32.dll	A: 0x746C0000 - 0x74738000	(F:\Windows\System32\advapi32.dll)
+shlwapi.dll	A: 0x76A30000 - 0x76A75000	(F:\Windows\System32\shlwapi.dll)
+GDI32.dll	A: 0x74900000 - 0x74922000	(F:\Windows\System32\GDI32.dll)
+gdi32full.dll	A: 0x75340000 - 0x754A4000	(F:\Windows\System32\gdi32full.dll)
+msvcp_win.dll	A: 0x76AB0000 - 0x76B2D000	(F:\Windows\System32\msvcp_win.dll)
+USER32.dll	A: 0x75060000 - 0x751ED000	(F:\Windows\System32\USER32.dll)
+win32u.dll	A: 0x74000000 - 0x74017000	(F:\Windows\System32\win32u.dll)
+kernel.appcore.dll	A: 0x74990000 - 0x7499F000	(F:\Windows\System32\kernel.appcore.dll)
+profapi.dll	A: 0x76D00000 - 0x76D18000	(F:\Windows\System32\profapi.dll)
+powrprof.dll	A: 0x749F0000 - 0x74A35000	(F:\Windows\System32\powrprof.dll)
+FLTLIB.DLL	A: 0x749E0000 - 0x749E8000	(F:\Windows\System32\FLTLIB.DLL)
+WSOCK32.dll	A: 0x70F40000 - 0x70F48000	(F:\Windows\SYSTEM32\WSOCK32.dll)
+WS2_32.dll	A: 0x752D0000 - 0x75337000	(F:\Windows\System32\WS2_32.dll)
+WINMM.dll	A: 0x73350000 - 0x73374000	(F:\Windows\SYSTEM32\WINMM.dll)
+winmmbase.dll	A: 0x73320000 - 0x73343000	(F:\Windows\SYSTEM32\winmmbase.dll)
+IMM32.DLL	A: 0x76A80000 - 0x76AA6000	(F:\Windows\System32\IMM32.DLL)
+streamer.DLL	A: 0x686C0000 - 0x686FE000	(C:\LS-RP\plugins\streamer.DLL)
+MSVCR100.dll	A: 0x67E50000 - 0x67F0F000	(C:\LS-RP\MSVCR100.dll)
+MSVCP100.dll	A: 0x68570000 - 0x685D9000	(C:\LS-RP\MSVCP100.dll)
+mysql.DLL	A: 0x67D70000 - 0x67E44000	(C:\LS-RP\plugins\mysql.DLL)
+LIBMYSQL.dll	A: 0x10000000 - 0x1023E000	(C:\LS-RP\LIBMYSQL.dll)
+MSVCP110.dll	A: 0x67CE0000 - 0x67D65000	(C:\LS-RP\MSVCP110.dll)
+MSVCR110.dll	A: 0x67C00000 - 0x67CD6000	(C:\LS-RP\MSVCR110.dll)
+napinsp.dll	A: 0x73820000 - 0x73831000	(F:\Windows\system32\napinsp.dll)
+pnrpnsp.dll	A: 0x73800000 - 0x73816000	(F:\Windows\system32\pnrpnsp.dll)
+NLAapi.dll	A: 0x737E0000 - 0x737F3000	(F:\Windows\system32\NLAapi.dll)
+mswsock.dll	A: 0x73780000 - 0x737D6000	(F:\Windows\System32\mswsock.dll)
+DNSAPI.dll	A: 0x736F0000 - 0x7377E000	(F:\Windows\SYSTEM32\DNSAPI.dll)
+NSI.dll	A: 0x74E60000 - 0x74E67000	(F:\Windows\System32\NSI.dll)
+IPHLPAPI.DLL	A: 0x736C0000 - 0x736F0000	(F:\Windows\SYSTEM32\IPHLPAPI.DLL)
+winrnr.dll	A: 0x736B0000 - 0x736BC000	(F:\Windows\System32\winrnr.dll)
+rasadhlp.dll	A: 0x711F0000 - 0x711F8000	(F:\Windows\System32\rasadhlp.dll)
+sscanf.DLL	A: 0x02740000 - 0x0274C000	(C:\LS-RP\plugins\sscanf.DLL)
+whirlpool.DLL	A: 0x02760000 - 0x0276C000	(C:\LS-RP\plugins\whirlpool.DLL)
+urlmon.dll	A: 0x6EF70000 - 0x6F10D000	(F:\Windows\SYSTEM32\urlmon.dll)
+MSVCR90.dll	A: 0x67B50000 - 0x67BF3000	(F:\Windows\WinSxS\x86_microsoft.vc90.crt_1fc8b3b9a1e18e3b_9.0.30729.9415_none_508df7e2bcbccb90\MSVCR90.dll)
+iertutil.dll	A: 0x6D570000 - 0x6D798000	(F:\Windows\SYSTEM32\iertutil.dll)
+uxtheme.dll	A: 0x72B80000 - 0x72BFC000	(F:\Windows\system32\uxtheme.dll)
+dwmapi.dll	A: 0x712F0000 - 0x71313000	(F:\Windows\system32\dwmapi.dll)
+OLEAUT32.dll	A: 0x745C0000 - 0x74656000	(F:\Windows\System32\OLEAUT32.dll)
+WININET.dll	A: 0x72C80000 - 0x730D4000	(F:\Windows\SYSTEM32\WININET.dll)
+ondemandconnroutehelper.dll	A: 0x6C6D0000 - 0x6C6E1000	(F:\Windows\SYSTEM32\ondemandconnroutehelper.dll)
+winhttp.dll	A: 0x6EEB0000 - 0x6EF61000	(F:\Windows\SYSTEM32\winhttp.dll)
+WINNSI.DLL	A: 0x72B30000 - 0x72B38000	(F:\Windows\SYSTEM32\WINNSI.DLL)
+bcrypt.dll	A: 0x730F0000 - 0x73109000	(F:\Windows\SYSTEM32\bcrypt.dll)
